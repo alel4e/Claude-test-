@@ -1,0 +1,53 @@
+
+1. ANSWER POSITIONS (single-answer questions, simulated displays)
+  2273 single-answer displays across 120 sessions of 40.
+  3 options (74 shown): A 33.8%  B 32.4%  C 33.8%
+  4 options (2074 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
+  5 options (125 shown): A 20.0%  B 20.0%  C 20.0%  D 20.0%  E 20.0%
+  Correct letter same as the previous question: 0 times.
+  Questions shown again: 2178; answer in the same spot as last time: 0.
+  True/false shown: 887; longest run of identical true/false answers: 2.
+
+2. TRUE/FALSE BALANCE PER TOPIC
+  Antepartum care: 12 statements, 50% true
+  Intrapartum care: 12 statements, 50% true
+  High-risk OB: 12 statements, 50% true
+  Antepartum care: longest streak of identical true/false answers in 200 sessions: 2
+  Intrapartum care: longest streak of identical true/false answers in 200 sessions: 2
+  High-risk OB: longest streak of identical true/false answers in 200 sessions: 2
+
+3. SESSIONS IN A ROW (single topics and all topics mixed)
+  session  1 (Antepartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  2 (Intrapartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  3 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  4 (High-risk OB): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session  5 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  6 (Antepartum care+Intrapartum care): 20 questions, 1 from the previous session (0 high ROI, 1 consistently missed)
+  session  7 (Intrapartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  8 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  9 (High-risk OB): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
+  session 10 (Antepartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 11 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 12 (Intrapartum care+High-risk OB): 20 questions, 2 from the previous session (1 high ROI, 1 consistently missed)
+  session 13 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 14 (Antepartum care): 20 questions, 1 from the previous session (0 high ROI, 1 consistently missed)
+  session 15 (High-risk OB): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 16 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  Came back from the previous session: 7; not high ROI or consistently missed: 0.
+  A 60-question session asks 60 distinct questions (each exactly once).
+
+4. PRE-TEST
+  9 questions: Antepartum care 3, Intrapartum care 3, High-risk OB 3; formats cloze, tf, fill, sata, mc, blanks
+  Last-pass questions in the pre-test: 0
+  Same topic twice in a row: 0
+  Ran all 9; levels saved: Antepartum care 100% Strong, Intrapartum care 67% Okay, High-risk OB 83% Strong
+  200 random pre-tests: 0 last-pass questions, 0 topic repeats.
+
+5. TIMED MIXED PLANS (with saved history and misses)
+  30 min at 50 s/question: 36 questions. Weak topic(s): High-risk OB. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
+  45 min at 50 s/question: 54 questions. Weak topic(s): High-risk OB. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
+
+6. DEVICE MERGE
+  Newest answer wins per question; stars go by toggle time: OK
+
+All checks passed.

@@ -1,0 +1,58 @@
+{
+  "title": "Maternal Newborn Unit 3 Drill",
+  "eyebrow": "NUR 343 · Unit 3 exam · 50 questions · Antepartum, Intrapartum, High-risk OB",
+  "storage_key": "nur343-mn-unit3-v1",
+  "units": [
+    "Antepartum care",
+    "Intrapartum care",
+    "High-risk OB"
+  ],
+  "out": "../../dist/mn3-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-mn3.py"
+  ],
+  "explanations": [
+    "explanations-mn3.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "deck_overrides": [],
+  "row_stems": [
+    "row-stems-mn3.py"
+  ],
+  "numeric": [
+    "numeric-mn3.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-mn3.py"
+  ],
+  "misconceptions": [
+    "misconceptions-mn3.py"
+  ],
+  "high_roi_units": [
+    "High-risk OB"
+  ],
+  "last_pass": [
+    "last-pass-mn3.py"
+  ],
+  "last_pass_tags": [
+    "(study guide)",
+    "(High Risk OB quiz)",
+    "(L&D worksheet)"
+  ],
+  "last_pass_note": "Every question built from the instructor's test review (study guide), the graded High Risk OB quiz and the Labor and Delivery worksheet answers.",
+  "guide": {
+    "title": "Maternal Newborn Unit 3 Mastery Guide",
+    "parts": [
+      "guide-mn3-1-antepartum.html",
+      "guide-mn3-2-intrapartum.html",
+      "guide-mn3-3-high-risk.html"
+    ],
+    "out": "../../dist/mn3-guide.html",
+    "url": "https://claude.ai/artifact/Fx3zfdWXpupcMH8LWtk4Ck",
+    "drill_url": "https://claude.ai/artifact/2ErX7c2eJPwQhFtAbpVRiF",
+    "links": "guide-links-mn3.py"
+  }
+}

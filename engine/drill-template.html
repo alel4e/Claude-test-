@@ -1,0 +1,1026 @@
+<title>{{TITLE}}</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: one centred reading column; sticky header; cards only for the setup blocks. White page, black text. */
+:root{
+  --bg:#ffffff; --fg:#111111; --muted:#5b5f66; --line:#d9dce1; --soft:#f4f5f7; --press:#e6e8ec;
+  --ok:#17803d; --ok-bg:#e9f6ee; --bad:#c4291c; --bad-bg:#fcebea; --part:#a86400; --part-bg:#fdf3e1;
+  --solid:#17803d; --once:#7cc596; --shaky:#c4291c; --new:#c9ccd2;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button,input,select,label{font:inherit;color:inherit;touch-action:manipulation}
+button{cursor:pointer}
+a{color:var(--fg)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:12px 64px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .in{max-width:760px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:8px}
+header.top .ttl{font-family:var(--serif);font-weight:650;font-size:17px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:30px} h2{font-size:22px} h3{font-size:18px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)} .small{font-size:14px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.start{border:2px solid var(--fg)}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--fg);border-radius:99px;padding:1px 8px;vertical-align:middle}
+.btn{border:1px solid var(--fg);background:var(--bg);border-radius:8px;padding:9px 14px;font-weight:600;line-height:1.2}
+.btn.primary{background:var(--fg);color:var(--bg)}
+.btn.small{padding:6px 10px;font-size:14px}
+.btn.link{border:0;padding:4px 2px;text-decoration:underline;font-weight:400;background:none}
+.btn:active{background:var(--press)} .btn.primary:active{background:#333}
+.btn[disabled]{opacity:.4;cursor:default}
+@media (hover:hover){.btn:hover{background:var(--soft)}.btn.primary:hover{background:#333}.opt:hover{background:var(--soft)}.chip:hover{background:var(--soft)}}
+.chip{border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:var(--bg)}
+.chip.on{border-color:var(--fg);background:var(--fg);color:var(--bg)}
+.chip:active{background:var(--press)}
+.check{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:#111}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--new)}
+.bar span{display:block;height:100%}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:baseline}
+.q-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}
+.tag{border:1px solid var(--fg);color:var(--fg);border-radius:4px;padding:0 6px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.stem{font-size:19px;line-height:1.5;white-space:pre-line}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);border-radius:8px;padding:11px 12px;background:var(--bg)}
+.opt:active{background:var(--press)}
+.opt .k{flex:none;width:26px;height:26px;border:1px solid var(--fg);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.opt.sq .k{border-radius:5px}
+.opt.sel{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+.opt.sel .k{background:var(--fg);color:var(--bg)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)} .opt.right .k{border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)} .opt.wrong .k{border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.think{border:1px dashed var(--fg);border-radius:8px;padding:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.think .n{font-family:var(--serif);font-size:28px;font-weight:650;min-width:2ch;font-variant-numeric:tabular-nums}
+.verdict{border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:72px}
+.verdict.ok{background:var(--ok-bg);border:1px solid var(--ok)} .verdict.bad{background:var(--bad-bg);border:1px solid var(--bad)} .verdict.part{background:var(--part-bg);border:1px solid var(--part)}
+.verdict .head{font-family:var(--serif);font-size:22px;font-weight:650}
+.verdict.ok .head{color:var(--ok)} .verdict.bad .head{color:var(--bad)} .verdict.part .head{color:var(--part)}
+.sect-label{font-weight:700}
+.concept{border:1px solid var(--fg);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.concept ul,.keybox ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.keybox{background:var(--soft);border-radius:8px;padding:10px 12px}
+.sel-row{display:flex;flex-direction:column;gap:6px;border-bottom:1px solid var(--line);padding-block:8px}
+.sel-row select{width:100%;padding:9px;border:1px solid var(--fg);border-radius:8px;background:var(--bg)}
+.sel-row.right select{border-color:var(--ok);background:var(--ok-bg)} .sel-row.wrong select{border-color:var(--bad);background:var(--bad-bg)}
+.sentence{font-size:19px;line-height:2.1}
+.sentence select{font-size:16px;padding:4px 6px;border:1px solid var(--fg);border-radius:6px;background:var(--bg);max-width:100%}
+.sentence select.right{border-color:var(--ok);background:var(--ok-bg)} .sentence select.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.orderlist{display:flex;flex-direction:column;gap:6px;counter-reset:o}
+.typed{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.typed input{width:9em;padding:9px;border:1px solid var(--fg);border-radius:8px;font-size:18px}
+.footer-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+.num{font-variant-numeric:tabular-nums}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+.tscroll{overflow-x:auto}
+.ans-item{border-bottom:1px solid var(--line);padding-block:12px;display:flex;flex-direction:column;gap:6px}
+.okc{color:var(--ok);font-weight:700} .badc{color:var(--bad);font-weight:700} .partc{color:var(--part);font-weight:700}
+.readme h2{margin-top:10px} .readme p,.readme li{max-width:65ch}
+.sync{font-size:12px;color:var(--muted)}
+input[type=number]{padding:6px 8px;border:1px solid var(--fg);border-radius:8px;width:6em}
+:focus-visible{outline:3px solid #111;outline-offset:2px}
+@media (max-width:480px){h1{font-size:25px}.stem,.sentence{font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header class="top"><div class="in">
+  <span class="ttl" id="hdrTitle">{{TITLE}}</span>
+  <span class="sync" id="syncNote"></span>
+  <button class="btn small" id="hdrMain" data-act="main" hidden>Main screen</button>
+  <button class="btn small" data-act="readme">Read me</button>
+</div></header>
+<main class="wrap" id="app"><p>Loading the drill...</p></main>
+
+<script>const EXAM = /*__EXAM__*/null;</script>
+<script>
+"use strict";
+// ======================= CORE-START (pure logic, no DOM; tests/sim.js runs this) =======================
+const H18 = 18 * 3600e3;
+let R = Math.random;
+function setRng(f) { R = f; }
+function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
+function range(n) { return [...Array(n).keys()]; }
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function weightedOrder(ids, wf) { return ids.map(id => [Math.pow(R(), 1 / Math.max(1e-6, wf(id))), id]).sort((a, b) => b[0] - a[0]).map(x => x[1]); }
+function weightedPick(ids, wf) { let tot = 0; const w = ids.map(id => (tot += Math.max(0, wf(id)))); if (!ids.length) return null; const r = R() * tot; for (let i = 0; i < ids.length; i++) if (r < w[i]) return ids[i]; return ids[ids.length - 1]; }
+function IT(id) { return EXAM.items[id]; }
+function newState() {
+  return { v: 2, clock: 0, recs: {}, stars: {}, misses: [], secs: { sum: 0, n: 0 }, letters: {}, pos: {}, lastTF: [],
+    lastSession: [], sessionsDone: 0, pre: { last: null, cur: null, curT: 0 }, cur: null, curT: 0, think: true, thinkT: 0,
+    fixes: {}, fixedCount: 0, updatedAt: 0, resetAt: 0, parked: null, ui: {} };
+}
+function fullH(r) { return r ? r.h.filter(e => !e.row) : []; }
+function countingH(r) { return r ? r.h.filter(e => !e.row || !e.ok) : []; }
+function lastE(S, id) { const r = S.recs[id]; return r && r.h.length ? r.h[r.h.length - 1] : null; }
+function status(S, id) {
+  const r = S.recs[id]; if (!r || !r.h.length) return "new";
+  const f = fullH(r), c = countingH(r);
+  if (!f.length) return c.length ? "shaky" : "new";
+  const last = c[c.length - 1];
+  if (!last.ok || last.g) return "shaky";
+  const need = IT(id).t === "tf" ? 3 : 2, tail = c.slice(-need);
+  if (tail.length === need && tail.every(e => !e.row && e.ok && !e.g)) return "solid";
+  return "once";
+}
+function wrongStreak(S, id) { const c = countingH(S.recs[id]); let n = 0; for (let i = c.length - 1; i >= 0; i--) { if (!c[i].ok) n++; else break; } return n; }
+function everMissed(S, id) { const r = S.recs[id]; return !!(r && r.h.some(e => !e.ok)); }
+function isStar(S, id) { return !!(S.stars[id] && S.stars[id].on); }
+function hiROI(S, id) { const it = IT(id); return isStar(S, id) || !!it.lp || EXAM.hi.includes(it.u); }
+function restLen(S, id, n) {
+  const ws = wrongStreak(S, id), st = status(S, id);
+  if (ws >= 2) return clamp(Math.round(0.1 * n), 6, 25);
+  if (st === "shaky") return clamp(Math.round(0.25 * n), 10, 60);
+  let b = clamp(Math.round(0.7 * n), 12, 300); if (st === "solid") b = Math.round(b * 1.5);
+  if (hiROI(S, id)) b = clamp(Math.round(0.4 * b), 8, 120);
+  return b;
+}
+function isReady(S, id, n, now) { const e = lastE(S, id); if (!e) return true; return (S.clock - e.c) >= restLen(S, id, n) || (now - e.t) >= H18; }
+function poolIds(units) { return EXAM.items.filter(i => units.includes(i.u)).map(i => i.id); }
+function counts(S, ids) { const c = { solid: 0, once: 0, shaky: 0, new: 0 }; ids.forEach(id => c[status(S, id)]++); return c; }
+
+function tfOkAt(seq, S) { // true if no 3 identical true/false answers in a row among the tf questions of seq
+  const h = S.lastTF.slice(-2); for (const e of seq) { const it = IT(e.id !== undefined ? e.id : e); if (it.t !== "tf" || e.row !== undefined && e.row !== null) continue; h.push(it.a); const L = h.length; if (L >= 3 && h[L - 1] === h[L - 2] && h[L - 2] === h[L - 3]) return false; } return true;
+}
+// ---- true/false answer runs: never 3 identical answers in a row ----
+function tfGreedy(S, answers) {
+  const h = S.lastTF.slice(-2); const c = [answers.filter(a => a === 0).length, answers.filter(a => a === 1).length]; const out = [];
+  const bad = a => h.length >= 2 && h[h.length - 1] === a && h[h.length - 2] === a;
+  while (c[0] + c[1]) { const pref = c[0] >= c[1] ? 0 : 1; let a = pref; if (!c[a] || bad(a)) { a = 1 - pref; if (!c[a] || bad(a)) return null; } out.push(a); h.push(a); c[a]--; }
+  return out;
+}
+function tfBalance(S, ids, replacer) {
+  ids = ids.slice(); let guard = 0;
+  while (guard++ < 20) {
+    const tf = ids.filter(id => IT(id).t === "tf"); if (tfGreedy(S, tf.map(id => IT(id).a))) return ids;
+    const n0 = tf.filter(id => IT(id).a === 0).length, n1 = tf.length - n0; const excess = n0 >= n1 ? 0 : 1;
+    const victim = tf.filter(id => IT(id).a === excess).pop(); const rep = replacer(victim, 1 - excess, new Set(ids));
+    if (rep === null || rep === undefined) return ids; ids[ids.indexOf(victim)] = rep;
+  }
+  return ids;
+}
+function tfReorder(S, ids, strictUnit) {
+  const slots = [], tfs = []; ids.forEach((id, i) => { if (IT(id).t === "tf") { slots.push(i); tfs.push(id); } });
+  if (tfs.length < 2) return ids; const order = tfGreedy(S, tfs.map(id => IT(id).a)); if (!order) return ids;
+  const out = ids.slice(); const pool = tfs.slice();
+  slots.forEach((pos, k) => {
+    let cands = pool.filter(id => IT(id).a === order[k]);
+    if (strictUnit) { const nb = []; if (pos > 0) nb.push(IT(out[pos - 1]).u); if (pos + 1 < out.length && IT(out[pos + 1]).t !== "tf") nb.push(IT(out[pos + 1]).u); const ok = cands.filter(id => !nb.includes(IT(id).u)); if (ok.length) cands = ok; }
+    const id = cands[0]; pool.splice(pool.indexOf(id), 1); out[pos] = id;
+  });
+  return out;
+}
+function seqValid(S, ids) {
+  const h = S.lastTF.slice(-2);
+  for (let i = 0; i < ids.length; i++) {
+    const it = IT(ids[i]); if (i > 0 && IT(ids[i - 1]).u === it.u) return false;
+    if (it.t === "tf") { h.push(it.a); const L = h.length; if (L >= 3 && h[L - 1] === h[L - 2] && h[L - 2] === h[L - 3]) return false; }
+  }
+  return true;
+}
+function tfAssignStrict(S, ids, tries) { // shuffle the tf items among tf slots until topics never repeat and tf never runs 3
+  if (seqValid(S, ids)) return ids;
+  const slots = [], tfs = []; ids.forEach((id, i) => { if (IT(id).t === "tf") { slots.push(i); tfs.push(id); } });
+  for (let t = 0; t < (tries || 300); t++) { const p = shuffle(tfs); const out = ids.slice(); slots.forEach((pos, k) => out[pos] = p[k]); if (seqValid(S, out)) return out; }
+  return null;
+}
+function tfReplacer(S, P, okFn, sameUnit) {
+  return (victim, want, used) => {
+    const u = IT(victim).u; const base = P.filter(id => !used.has(id) && okFn(id) && (!sameUnit || IT(id).u === u));
+    return base.find(id => IT(id).t === "tf" && IT(id).a === want) ?? base.find(id => IT(id).t !== "tf") ?? null;
+  };
+}
+// Re-order so the same topic / format is not repeated and true/false answers never run 3 alike.
+function sequence(S, ids) {
+  const rem = ids.slice(), out = []; const tf = S.lastTF.slice(-2);
+  while (rem.length) {
+    let best = 0, bestS = 1e9; const W = Math.min(rem.length, 10);
+    for (let k = 0; k < W; k++) {
+      const it = IT(rem[k]); let s = k * 0.15;
+      const a = out.length ? IT(out[out.length - 1]) : null, b = out.length > 1 ? IT(out[out.length - 2]) : null;
+      if (a && a.t === it.t) s += 2; if (b && b.t === it.t && a && a.t === it.t) s += 4;
+      if (a && a.u === it.u) { s += 1; if (b && b.u === it.u) s += 5; }
+      if (it.t === "tf" && tf.length >= 2 && tf[tf.length - 1] === it.a && tf[tf.length - 2] === it.a) s += 60;
+      if (s < bestS) { bestS = s; best = k; }
+    }
+    const id = rem.splice(best, 1)[0]; out.push(id); if (IT(id).t === "tf") tf.push(IT(id).a);
+  }
+  return tfReorder(S, out, false);
+}
+// Strict: never the same topic twice in a row (when the counts make it possible).
+function arrangeNoRepeat(S, ids) {
+  const g = new Map(); ids.forEach(id => { const u = IT(id).u; if (!g.has(u)) g.set(u, []); g.get(u).push(id); });
+  const out = []; let last = -1; const tf = S.lastTF.slice(-2);
+  while (out.length < ids.length) {
+    let cands = [...g.keys()].filter(u => g.get(u).length && u !== last);
+    if (!cands.length) cands = [...g.keys()].filter(u => g.get(u).length);
+    const mx = Math.max(...cands.map(u => g.get(u).length)); const top = cands.filter(u => g.get(u).length === mx);
+    const u = top[Math.floor(R() * top.length)]; const list = g.get(u);
+    let k = 0; // within the unit, avoid a 3rd identical tf answer and a repeated format
+    for (let j = 0; j < Math.min(list.length, 6); j++) {
+      const it = IT(list[j]); const prev = out.length ? IT(out[out.length - 1]) : null;
+      const tfBad = it.t === "tf" && tf.length >= 2 && tf[tf.length - 1] === it.a && tf[tf.length - 2] === it.a;
+      if (!tfBad && (!prev || prev.t !== it.t)) { k = j; break; }
+      if (!tfBad && k === 0 && j === 0) k = 0;
+    }
+    const id = list.splice(k, 1)[0]; out.push(id); last = u; if (IT(id).t === "tf") tf.push(IT(id).a);
+  }
+  return out;
+}
+
+function buildLimited(S, units, L, now) {
+  const P = poolIds(units), n = P.length, prev = new Set(S.lastSession);
+  const elig = id => !prev.has(id) || hiROI(S, id) || wrongStreak(S, id) >= 2;
+  const never = P.filter(id => !lastE(S, id));
+  const ready = P.filter(id => lastE(S, id) && elig(id) && isReady(S, id, n, now));
+  const rMiss = ready.filter(id => status(S, id) === "shaky").sort((a, b) => wrongStreak(S, b) - wrongStreak(S, a) || lastE(S, a).t - lastE(S, b).t);
+  const rRight = ready.filter(id => status(S, id) !== "shaky").sort((a, b) => (hiROI(S, b) - hiROI(S, a)) || lastE(S, a).t - lastE(S, b).t);
+  const pick = [], used = new Set(), parts = { miss: 0, review: 0, new: 0, rested: 0, recent: 0 };
+  const take = (arr, k, part) => { for (const id of arr) { if (k <= 0 || pick.length >= L) break; if (used.has(id)) continue; used.add(id); pick.push(id); parts[part]++; k--; } };
+  take(rMiss, Math.floor(L / 4), "miss");
+  take(rRight, Math.floor(L / 5), "review");
+  take(weightedOrder(never, id => hiROI(S, id) ? 2.5 : 1), L, "new");
+  take(rMiss.concat(rRight).sort((a, b) => lastE(S, a).t - lastE(S, b).t), L, "rested");
+  take(P.filter(id => !used.has(id)).sort((a, b) => (lastE(S, a) || { t: 0 }).t - (lastE(S, b) || { t: 0 }).t), L, "recent");
+  const bal = tfBalance(S, pick, tfReplacer(S, P, id => elig(id) && isReady(S, id, n, now), false));
+  return { ids: sequence(S, bal), parts, n };
+}
+function filterSets(S, units) {
+  const P = poolIds(units);
+  return { missed: P.filter(id => everMissed(S, id) && status(S, id) !== "solid"), starred: P.filter(id => isStar(S, id)),
+    lastpass: P.filter(id => IT(id).lp), never: P.filter(id => !lastE(S, id)) };
+}
+function filteredPool(S, units, filters, overlap) {
+  const sets = filterSets(S, units); const on = Object.keys(filters).filter(k => filters[k]);
+  if (!on.length) return null;
+  let ids = overlap ? sets[on[0]].filter(id => on.every(k => sets[k].includes(id))) : [...new Set(on.flatMap(k => sets[k]))];
+  return ids;
+}
+function buildFiltered(S, units, ids, L, now) {
+  const n = poolIds(units).length;
+  const sorted = ids.slice().sort((a, b) => {
+    const ra = isReady(S, a, n, now) ? 0 : 1, rb = isReady(S, b, n, now) ? 0 : 1;
+    return ra - rb || wrongStreak(S, b) - wrongStreak(S, a) || (lastE(S, a) || { t: 0 }).t - (lastE(S, b) || { t: 0 }).t;
+  });
+  const take = L ? sorted.slice(0, L) : sorted; const notReady = take.filter(id => !isReady(S, id, n, now)).length;
+  return { ids: sequence(S, take), parts: { filtered: take.length, recent: notReady }, n };
+}
+function nextEndless(S, poolList, units, recent, now) {
+  const n = poolIds(units).length; const rec = new Set(recent);
+  let ready = poolList.filter(id => !rec.has(id) && isReady(S, id, n, now));
+  if (!ready.length) ready = poolList.filter(id => !rec.has(id)).sort((a, b) => (lastE(S, a) || { t: 0 }).t - (lastE(S, b) || { t: 0 }).t).slice(0, 5);
+  if (!ready.length) ready = poolList.slice();
+  const last = recent.length ? IT(recent[recent.length - 1]) : null;
+  const tf = S.lastTF.slice(-2);
+  return weightedPick(ready, id => {
+    const it = IT(id); let w = status(S, id) === "shaky" ? 3 : 1; if (hiROI(S, id)) w *= 1.5;
+    if (last && last.u === it.u) w *= 0.35; if (last && last.t === it.t) w *= 0.5;
+    if (it.t === "tf" && tf.length >= 2 && tf[1] === it.a && tf[0] === it.a) w *= 0.001;
+    return w;
+  });
+}
+function unitLevels(S, units) {
+  const out = {};
+  units.forEach(u => { const ids = poolIds([u]); let s = 0, n = 0; ids.forEach(id => { const f = fullH(S.recs[id]); if (f.length) { s += f[f.length - 1].sc; n++; } }); out[u] = { pct: n ? Math.round(100 * s / n) : null, n }; });
+  return out;
+}
+function levelName(p) { return p == null ? null : p >= 80 ? "Strong" : p >= 60 ? "Okay" : "Weak"; }
+function avgSecs(S) { return S.secs.n >= 5 ? S.secs.sum / S.secs.n : 45; }
+function buildTimed(S, units, minutes, now) {
+  const N = Math.max(5, Math.floor(minutes * 60 / avgSecs(S)));
+  const P = poolIds(units), n = P.length, prev = new Set(S.lastSession);
+  const elig = id => !prev.has(id) || hiROI(S, id) || wrongStreak(S, id) >= 2;
+  const lv = unitLevels(S, units);
+  const byPct = units.slice().sort((a, b) => (lv[a].pct == null ? 50 : lv[a].pct) - (lv[b].pct == null ? 50 : lv[b].pct));
+  let weak = byPct.filter(u => (lv[u].pct == null ? 50 : lv[u].pct) < 60);
+  if (!weak.length) weak = byPct.slice(0, 1);
+  if (units.length > 1 && weak.length >= units.length) weak = byPct.slice(0, Math.max(1, units.length - 1));
+  const used = new Set(), pick = [], parts = { weak: 0, review: 0, new: 0, extra: 0 };
+  const take = (arr, k, part) => { for (const id of arr) { if (k <= 0 || pick.length >= N) break; if (used.has(id)) continue; used.add(id); pick.push(id); parts[part]++; k--; } };
+  const rdy = id => isReady(S, id, n, now) && elig(id);
+  const oldest = (a, b) => (lastE(S, a) || { t: 0 }).t - (lastE(S, b) || { t: 0 }).t;
+  const wIds = P.filter(id => weak.includes(IT(id).u));
+  const wOrder = [].concat(
+    wIds.filter(id => lastE(S, id) && rdy(id) && status(S, id) === "shaky"),
+    weightedOrder(wIds.filter(id => !lastE(S, id)), id => hiROI(S, id) ? 2 : 1),
+    wIds.filter(id => lastE(S, id) && rdy(id)).sort(oldest),
+    wIds.filter(id => lastE(S, id) && !rdy(id)).sort(oldest));
+  const nW = Math.ceil(0.5 * N), nR = Math.round(0.3 * N), nF = N - nW - nR;
+  take(wOrder, nW, "weak");
+  const rv = P.filter(id => !used.has(id) && lastE(S, id) && rdy(id) && (status(S, id) === "shaky" || status(S, id) === "once" || status(S, id) === "solid"))
+    .sort((a, b) => ((status(S, b) === "shaky") - (status(S, a) === "shaky")) || (hiROI(S, b) - hiROI(S, a)) || oldest(a, b));
+  const nonWeakFirst = arr => arr.filter(id => !weak.includes(IT(id).u)).concat(arr.filter(id => weak.includes(IT(id).u)));
+  take(nonWeakFirst(rv), nR, "review");
+  const fr = [].concat(weightedOrder(P.filter(id => !used.has(id) && !lastE(S, id)), id => hiROI(S, id) ? 2 : 1), P.filter(id => !used.has(id) && status(S, id) === "once" && rdy(id)).sort(oldest));
+  take(nonWeakFirst(fr), nF, "new");
+  take(P.filter(id => !used.has(id) && rdy(id)).sort(oldest), N, "extra");
+  take(P.filter(id => !used.has(id)).sort(oldest), N, "extra");
+  const bal = tfBalance(S, pick, tfReplacer(S, P, id => rdy(id), true));
+  let ids = null, first = null;
+  for (let t = 0; t < 40 && !ids; t++) { const arr = arrangeNoRepeat(S, bal); if (!first) first = arr; ids = tfAssignStrict(S, arr, 200); }
+  return { ids: ids || first, parts, n, N, weak };
+}
+function buildPretest(S) {
+  const per = EXAM.units.length > 10 ? 2 : 3;
+  const order = range(EXAM.units.length).sort((a, b) => (EXAM.hi.includes(b) - EXAM.hi.includes(a)) || a - b);
+  const lists = order.map(u => {
+    const c = shuffle(EXAM.items.filter(i => i.u === u && !i.lp).map(i => i.id)).sort((a, b) => isStar(S, b) - isStar(S, a));
+    const out = [], types = new Set();
+    for (const id of c) { if (out.length >= per) break; if (!types.has(IT(id).t)) { out.push(id); types.add(IT(id).t); } }
+    for (const id of c) { if (out.length >= per) break; if (!out.includes(id)) out.push(id); }
+    return out;
+  });
+  const ids = []; let more = true;
+  for (let k = 0; more; k++) { more = false; lists.forEach(l => { if (l[k] !== undefined) { ids.push(l[k]); more = true; } }); }
+  const P = EXAM.items.map(i => i.id);
+  const bal = tfBalance(S, ids, tfReplacer(S, P, id => !IT(id).lp, true));
+  return tfAssignStrict(S, bal, 300) || bal;
+}
+function buildLastPass(S, limit) {
+  const lp = EXAM.items.filter(i => i.lp).map(i => i.id);
+  const rank = { shaky: 0, new: 1, once: 2, solid: 3 };
+  const groups = [[], [], [], []];
+  shuffle(lp).sort((a, b) => wrongStreak(S, b) - wrongStreak(S, a)).forEach(id => groups[rank[status(S, id)]].push(id));
+  let ids = [].concat(...groups.map(g => sequence(S, g)));
+  if (limit) ids = ids.slice(0, limit);
+  return ids;
+}
+// ---- option order ----
+function makePerm(S, it, prevSlot) {
+  const pos = S.pos[it.id] || {};
+  if (it.t === "mc" || it.t === "fill") {
+    const k = it.o.length, key = "n" + k; const L = S.letters[key] || (S.letters[key] = Array(k).fill(0));
+    let slots = range(k).filter(s => s !== prevSlot && s !== pos.lp); if (!slots.length) slots = range(k).filter(s => s !== prevSlot);
+    const mn = Math.min(...slots.map(s => L[s])); const best = slots.filter(s => L[s] === mn);
+    const slot = best[Math.floor(R() * best.length)];
+    const perm = shuffle(range(k).filter(i => i !== it.a)); perm.splice(slot, 0, it.a);
+    return { perm, slot };
+  }
+  if (it.t === "tf") return { perm: [0, 1], slot: it.a };
+  if (it.t === "sata" || it.t === "order") {
+    const k = it.o.length; let p, tries = 0;
+    do { p = shuffle(range(k)); tries++; } while (tries < 30 && ((pos.perm && pos.perm.join() === p.join()) || (it.t === "order" && p.every((x, i) => x === i))));
+    return { perm: p, slot: null };
+  }
+  if (it.t === "cloze") {
+    const choices = it.o.map(r => r[1]).concat(it.a); const uniq = [...new Set(choices)]; let p, tries = 0;
+    do { p = shuffle(range(uniq.length)); tries++; } while (tries < 30 && pos.perm && pos.perm.join() === p.join());
+    return { perm: p, choices: uniq, slot: null };
+  }
+  if (it.t === "blanks") {
+    let ps, tries = 0;
+    do { ps = it.o.map(ch => shuffle(range(ch.length))); tries++; }
+    while (tries < 50 && (new Set(ps.map((p, b) => p.indexOf(it.a[b]))).size === 1 || (pos.perm && JSON.stringify(pos.perm) === JSON.stringify(ps))));
+    return { perm: ps, slot: null };
+  }
+  return { perm: null, slot: null };
+}
+function notePerm(S, it, pp) {
+  const pos = S.pos[it.id] || (S.pos[it.id] = {}); pos.perm = pp.perm;
+  if (pp.slot !== null && pp.slot !== undefined && (it.t === "mc" || it.t === "fill")) { pos.lp = pp.slot; const key = "n" + it.o.length; (S.letters[key] || (S.letters[key] = Array(it.o.length).fill(0)))[pp.slot]++; }
+}
+// ---- numbers typed by the student ----
+function parseNum(s) {
+  s = String(s || "").trim().replace(/,/g, ""); if (!s) return null;
+  let m = s.match(/^(-?\d+)\s+(\d+)\/(\d+)$/); if (m) return +m[1] + (+m[2]) / (+m[3]);
+  m = s.match(/^(-?\d*\.?\d+)\/(\d*\.?\d+)$/); if (m) return (+m[1]) / (+m[2]);
+  m = s.match(/^-?(\d+\.?\d*|\.\d+)$/); if (m) return +s;
+  return null;
+}
+// ---- grading ----
+function grade(it, pick, row) {
+  if (row !== null && row !== undefined) { const ok = pick === it.o[row][1]; return { ok, sc: ok ? 1 : 0 }; }
+  if (it.num) {
+    const v = parseNum(pick); const ans = +it.num.answer; const ok = v !== null && Math.abs(v - ans) < 1e-9; const notes = [];
+    const raw = String(pick || "").trim();
+    if (ok && /^\./.test(raw)) notes.push("Write a leading zero (" + "0" + raw + "): a bare decimal point is easy to miss and can cause a tenfold error.");
+    if (ok && /\.\d*0$/.test(raw) && !(raw in (it.num.accept || {}))) notes.push("Drop the trailing zero (write " + ans + "): a trailing zero can be misread as ten times the dose.");
+    if (raw in (it.num.accept || {})) notes.push(it.num.accept[raw]);
+    let wrongWhy = null; if (!ok) { for (const k in (it.num.wrong || {})) { const kv = parseNum(k); if (kv !== null && v !== null && Math.abs(kv - v) < 1e-9) wrongWhy = it.num.wrong[k]; } }
+    return { ok, sc: ok ? 1 : 0, notes, wrongWhy, value: v };
+  }
+  if (it.t === "mc" || it.t === "fill" || it.t === "tf") { const ok = pick === it.a; return { ok, sc: ok ? 1 : 0 }; }
+  if (it.t === "sata") {
+    const p = pick || []; const right = p.filter(x => it.a.includes(x)).length, wrong = p.length - right;
+    const sc = Math.max(0, right - wrong) / it.a.length; return { ok: right === it.a.length && wrong === 0, sc, right, wrong };
+  }
+  if (it.t === "order") { const p = pick || []; const ok = p.length === it.o.length && p.every((x, i) => x === i); return { ok, sc: ok ? 1 : 0 }; }
+  if (it.t === "cloze") { const p = pick || []; const r = it.o.filter((row, k) => p[k] === row[1]).length; return { ok: r === it.o.length, sc: r / it.o.length, right: r }; }
+  if (it.t === "blanks") { const p = pick || []; const r = it.a.filter((a, k) => p[k] === a).length; return { ok: r === it.a.length, sc: r / it.a.length, right: r }; }
+  return { ok: false, sc: 0 };
+}
+function record(S, id, g, opt) {
+  const now = opt.now || Date.now(); S.clock++;
+  const r = S.recs[id] || (S.recs[id] = { h: [] });
+  r.h.push({ t: now, c: S.clock, ok: g.ok ? 1 : 0, sc: +(+g.sc).toFixed(3), g: 0, row: opt.row !== null && opt.row !== undefined ? 1 : 0 });
+  if (r.h.length > 8) r.h.splice(0, r.h.length - 8);
+  if (!g.ok) { S.misses.push({ id, t: now, p: opt.label || "", m: opt.misc || "", row: opt.row !== null && opt.row !== undefined ? 1 : 0 }); if (S.misses.length > 400) S.misses.splice(0, S.misses.length - 400); }
+  const it = IT(id); if (it.t === "tf" && (opt.row === null || opt.row === undefined)) { S.lastTF.push(it.a); if (S.lastTF.length > 4) S.lastTF.shift(); }
+  // fix tracking
+  if (!g.ok && it.c && !opt.fu) S.fixes[id] = { c: it.c, fu: 0, t: now };
+  if (g.ok && S.fixes[id] && !opt.fu && S.fixes[id].fu) { delete S.fixes[id]; S.fixedCount++; }
+  S.updatedAt = now;
+}
+// ---- merge two saved states (device sync) ----
+function mergeStates(a, b) {
+  if (!a) return b; if (!b) return a;
+  const m = newState(); const newer = (a.updatedAt || 0) >= (b.updatedAt || 0) ? a : b;
+  const lt = r => r && r.h && r.h.length ? r.h[r.h.length - 1].t : -1;
+  new Set([...Object.keys(a.recs || {}), ...Object.keys(b.recs || {})]).forEach(id => { const x = a.recs[id], y = b.recs[id]; m.recs[id] = lt(x) >= lt(y) ? x : y; });
+  new Set([...Object.keys(a.stars || {}), ...Object.keys(b.stars || {})]).forEach(id => { const x = a.stars[id], y = b.stars[id]; m.stars[id] = !y || (x && x.t >= y.t) ? x : y; });
+  const seen = new Set(); m.misses = [].concat(a.misses || [], b.misses || []).filter(e => { const k = e.id + ":" + e.t; if (seen.has(k)) return false; seen.add(k); return true; }).sort((x, y) => x.t - y.t).slice(-400);
+  m.clock = Math.max(a.clock || 0, b.clock || 0);
+  m.secs = (a.secs || {}).n >= (b.secs || {}).n ? a.secs : b.secs;
+  m.letters = {}; new Set([...Object.keys(a.letters || {}), ...Object.keys(b.letters || {})]).forEach(k => { const x = (a.letters || {})[k] || [], y = (b.letters || {})[k] || []; m.letters[k] = range(Math.max(x.length, y.length)).map(i => Math.max(x[i] || 0, y[i] || 0)); });
+  m.pos = Object.assign({}, b.pos || {}, a.pos || {});
+  const curSrc = (a.curT || 0) >= (b.curT || 0) ? a : b; m.cur = curSrc.cur; m.curT = curSrc.curT || 0; m.parked = curSrc.parked || null;
+  m.resetAt = Math.max(a.resetAt || 0, b.resetAt || 0);
+  if (m.resetAt) { Object.keys(m.recs).forEach(id => { if (lt(m.recs[id]) < m.resetAt) delete m.recs[id]; }); m.misses = m.misses.filter(e => e.t >= m.resetAt); Object.keys(m.fixes).forEach(id => { if ((m.fixes[id].t || 0) < m.resetAt) delete m.fixes[id]; }); if (m.pre.last && m.pre.last.t < m.resetAt) m.pre.last = null; }
+  const pa = a.pre || {}, pb = b.pre || {};
+  m.pre = { last: (!pb.last || (pa.last && pa.last.t >= pb.last.t)) ? pa.last || null : pb.last, cur: null, curT: 0 };
+  const pc = (pa.curT || 0) >= (pb.curT || 0) ? pa : pb; m.pre.cur = pc.cur || null; m.pre.curT = pc.curT || 0;
+  const th = (a.thinkT || 0) >= (b.thinkT || 0) ? a : b; m.think = th.think !== false; m.thinkT = th.thinkT || 0;
+  m.lastSession = newer.lastSession || []; m.sessionsDone = Math.max(a.sessionsDone || 0, b.sessionsDone || 0);
+  m.lastTF = newer.lastTF || [];
+  m.fixes = Object.assign({}, b.fixes || {}, a.fixes || {}); m.fixedCount = Math.max(a.fixedCount || 0, b.fixedCount || 0);
+  m.ui = a.ui || b.ui || {};
+  m.updatedAt = Math.max(a.updatedAt || 0, b.updatedAt || 0);
+  return m;
+}
+// ======================= CORE-END =======================
+
+// ======================= STORAGE + SYNC =======================
+const KEY = "drill:" + EXAM.key;
+let S = newState();
+const WRITER = Math.random().toString(36).slice(2);
+function loadLocal() { try { const s = localStorage.getItem(KEY); if (s) return Object.assign(newState(), JSON.parse(s)); } catch (e) {} return null; }
+function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+const sync = { ref: null, busy: null, dirty: false, lastRev: null, status: "" };
+function syncNote(t) { sync.status = t; const el = document.getElementById("syncNote"); if (el) el.textContent = t; }
+function cloudBody() { // the saved session log keeps only what the drill can't look up again
+  const c = JSON.parse(JSON.stringify(S)); delete c.ui; return c;
+}
+async function pushCloud() {
+  if (!sync.ref) return; sync.dirty = true; if (sync.busy) return sync.busy;
+  sync.busy = (async () => {
+    while (sync.dirty) {
+      sync.dirty = false; const rev = WRITER + ":" + Date.now(); sync.lastRev = rev;
+      try { await sync.ref.set({ state: JSON.stringify(cloudBody()), rev, build: EXAM.build }); syncNote("Synced to your account"); }
+      catch (e) { if (e && e.code === "unavailable") { await new Promise(r => setTimeout(r, 800 + Math.random() * 800)); try { await sync.ref.set({ state: JSON.stringify(cloudBody()), rev, build: EXAM.build }); } catch (e2) { syncNote("Saved on this device"); } } else syncNote("Saved on this device"); }
+    }
+    sync.busy = null;
+  })();
+  return sync.busy;
+}
+async function startSync() {
+  if (!window.claude || !window.claude.use) { syncNote("Saved on this device"); return; }
+  let db = null, user = null;
+  try { [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]); } catch (e) {}
+  if (!db || !user) { syncNote("Saved on this device"); return; }
+  let uid = null; try { uid = await user.id(); } catch (e) {}
+  if (!uid) { syncNote("Saved on this device"); return; }
+  try {
+    sync.ref = db.doc("data/users/" + uid + "/" + EXAM.key.replace(/[^A-Za-z0-9_\-.~:@+]/g, "-"));
+    const snap = await sync.ref.get();
+    if (snap.exists) { const remote = JSON.parse(snap.data().state || "null"); if (remote) { S = mergeStates(S, Object.assign(newState(), remote)); saveLocal(); } }
+    await pushCloud(); rerenderIfIdle();
+    sync.ref.onSnapshot(sn => {
+      if (!sn.exists) return; const d = sn.data(); if (d.rev && d.rev === sync.lastRev) return; // our own write coming back
+      if (d.rev && d.rev.split(":")[0] === WRITER) return;
+      try { const remote = JSON.parse(d.state); S = mergeStates(S, Object.assign(newState(), remote)); saveLocal(); rerenderIfIdle(); syncNote("Synced to your account"); } catch (e) {}
+    }, () => syncNote("Saved on this device"));
+  } catch (e) { syncNote("Saved on this device"); }
+}
+function persist(cloud) { const now = Date.now(); S.updatedAt = now; if (S.cur) { S.cur.updatedAt = now; S.curT = now; if (S.cur.pre) { S.pre.cur = S.cur; S.pre.curT = now; } } saveLocal(); if (cloud) pushCloud(); }
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") { saveLocal(); pushCloud(); } });
+window.addEventListener("pagehide", () => { saveLocal(); pushCloud(); });
+
+// ======================= UI =======================
+const $app = document.getElementById("app");
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LET = "ABCDEFGH";
+let view = "main", viewArg = null, thinkTimer = null, timedTimer = null, resetArmed = false, stopArmed = false;
+const UI = () => S.ui || (S.ui = {});
+function uiDefaults() { const u = UI(); if (!u.units) u.units = range(EXAM.units.length); if (!u.filters) u.filters = {}; if (!u.len) u.len = 20; if (u.custom == null) u.custom = 25; }
+function setView(v, arg) { view = v; viewArg = arg; render(); window.scrollTo(0, 0); }
+function rerenderIfIdle() { if (view === "main" || view === "fix" || view === "readme") render(); }
+function fmtDate(t) { try { return new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric" }); } catch (e) { return ""; } }
+function statusBar(c, total) {
+  const T = total || 1; const seg = (k, col) => c[k] ? `<span style="width:${100 * c[k] / T}%;background:var(${col})"></span>` : "";
+  return `<div class="bar" role="img" aria-label="${c.solid} solid, ${c.once} right once, ${c.shaky} shaky, ${c.new} not answered yet">${seg("solid", "--solid")}${seg("once", "--once")}${seg("shaky", "--shaky")}${seg("new", "--new")}</div>
+  <div class="legend"><span><i style="background:var(--solid)"></i>${c.solid} solid</span><span><i style="background:var(--once)"></i>${c.once} right once</span><span><i style="background:var(--shaky)"></i>${c.shaky} shaky</span><span><i style="background:var(--new)"></i>${c.new} not answered yet</span></div>`;
+}
+function guideLink(c, label) { if (!EXAM.guideUrl || !c || !c.sec) return ""; return `<a href="${esc(EXAM.guideUrl)}#${esc(c.sec)}" target="_blank" rel="noopener">${esc(label || "Open “" + (c.secTitle || c.title) + "” in the study guide")}</a>`; }
+function conceptOf(id) { const it = IT(id); return it.c ? EXAM.concepts.find(c => c.id === it.c) : null; }
+function conceptCard(c) {
+  if (!c) return "";
+  return `<div class="concept"><div class="eyebrow">Concept card</div><h3>${esc(c.title)}</h3><ul>${c.points.map(p => `<li>${p}</li>`).join("")}</ul><div class="small muted">Source: ${esc(c.source)}</div>
+  ${c.key && c.key.length ? `<div class="keybox"><div class="sect-label">Key ideas: ${esc(c.secTitle || "")}</div><ul>${c.key.map(k => `<li>${k}</li>`).join("")}</ul></div>` : ""}
+  <div class="small">${guideLink(c)}</div></div>`;
+}
+
+// ---------- main screen ----------
+function describeLen() {
+  const u = UI(); const units = u.units; if (!units.length) return { text: "Tick at least one topic.", ok: false };
+  const fp = filteredPool(S, units, u.filters, u.overlap); const now = Date.now();
+  const L = u.len === "custom" ? clamp(+u.custom || 5, 5, 500) : u.len;
+  const names = units.map(k => EXAM.units[k]).join(", ");
+  if (fp) {
+    if (!fp.length) return { text: "No questions match these filters in the ticked topics.", ok: false };
+    const on = Object.keys(u.filters).filter(k => u.filters[k]).map(k => ({ missed: "what you've missed", starred: "starred", lastpass: "last pass", never: "never practiced" }[k]));
+    const how = on.length > 1 ? (u.overlap ? "only the overlap of " + on.join(" and ") : "one mixed set of " + on.join(" + ")) : on[0];
+    if (L === "endless") return { text: `Endless: questions from ${how} (${fp.length}), rested ones first, misses weighted up.`, ok: true };
+    if (typeof L === "string" && L.endsWith("min")) return { text: `Timed plans use all ticked questions; untick the filters to plan by time.`, ok: false };
+    const b = buildFiltered(S, units, fp, L, now);
+    return { text: `${b.ids.length} questions from ${how} in ${names}, each asked once, rested ones first${b.parts.recent ? `; ${b.parts.recent} of them were answered recently (not enough rested ones)` : ""}.`, ok: true };
+  }
+  if (L === "endless") return { text: `Endless: only rested questions from ${names}, weighted toward your misses; high-ROI questions are 1.5 times as likely. Stop whenever you like.`, ok: true };
+  if (L === "30min" || L === "45min") {
+    const m = parseInt(L); const b = buildTimed(S, units, m, now); const wk = b.weak.map(k => EXAM.units[k]).join(" and ");
+    return { text: `${m}-minute plan: about ${b.ids.length} questions at ${Math.round(avgSecs(S))} s each${S.secs.n >= 5 ? " (your average)" : " (default until you have history)"}. ${b.parts.weak} from your weakest topic${b.weak.length > 1 ? "s" : ""} (${wk}), ${b.parts.review} rested misses and review checks, ${b.parts.new} never practiced or right once${b.parts.extra ? `, ${b.parts.extra} extra to fill` : ""}. Topics alternate; a countdown runs.`, ok: true };
+  }
+  const b = buildLimited(S, units, L, now); const p = b.parts; const bits = [];
+  if (p.miss) bits.push(`${p.miss} rested misses`); if (p.review) bits.push(`${p.review} review checks of ones you got right`); if (p.new) bits.push(`${p.new} you have never answered`); if (p.rested) bits.push(`${p.rested} more rested ones`);
+  let t = `${b.ids.length} questions from ${names}, each asked once: ${bits.join(", ") || "none ready"}.`;
+  if (p.recent) t += ` These topics ran out of rested questions, so ${p.recent} recent ones are included, longest ago first.`;
+  if (b.ids.length < L) t += ` (Only ${b.ids.length} questions in these topics.)`;
+  return { text: t, ok: b.ids.length > 0 };
+}
+function renderMain() {
+  uiDefaults(); const u = UI(); const all = EXAM.items.map(i => i.id); const c = counts(S, all);
+  const hasAnswers = Object.keys(S.recs).some(id => S.recs[id].h.length);
+  const lp = EXAM.items.filter(i => i.lp).map(i => i.id); const lpc = counts(S, lp);
+  const pre = buildPretest(S); const preN = S.pre.cur ? S.pre.cur.queue.length : pre.length;
+  const fs = filterSets(S, u.units);
+  const d = describeLen();
+  const lens = [5, 10, 20, 40, "endless", "30min", "45min"];
+  const lensLbl = { endless: "Endless", "30min": "30 min", "45min": "45 min" };
+  let h = `<div class="stack">
+  <div><div class="eyebrow">${esc(EXAM.eyebrow)}</div><h1>${esc(EXAM.title)}</h1></div>`;
+  const normal = S.cur && !S.cur.pre ? S.cur : S.parked;
+  if (normal) {
+    const k = Object.keys(normal.ans).length;
+    h += `<div class="card start"><h2>Resume where I left off</h2><p class="muted small">${esc(normal.label)}: ${k} answered${normal.L ? ` of ${normal.queue.length}` : ""}. Same question, same option order, your picks kept.</p>
+    <div class="row"><button class="btn primary" data-act="resume">Resume where I left off</button><button class="btn" data-act="fresh">Start fresh instead</button></div></div>`;
+  }
+  const preLast = S.pre.last;
+  h += `<div class="card ${!hasAnswers ? "start" : ""}"><div class="row"><h2 style="flex:1">Pre-test - ${preN} questions</h2>${!hasAnswers ? `<span class="badge">Start here</span>` : ""}</div>
+    <p class="small muted">The level check: ${EXAM.units.length > 10 ? 2 : 3} questions from every topic, mixed formats, never a last-pass question, so the last pass stays fresh for afterwards. It tells you which topics are Strong, Okay or Weak.</p>`;
+  if (S.pre.cur) h += `<div class="row"><button class="btn primary" data-act="preResume">Resume pre-test - ${Object.keys(S.pre.cur.ans).length} of ${S.pre.cur.queue.length} done</button><button class="btn link" data-act="preStart">Retake pre-test</button></div>`;
+  else if (preLast) h += `<div class="small">Last pre-test: ${fmtDate(preLast.t)}, ${preLast.score}</div><div class="row"><button class="btn link" data-act="preStart">Retake pre-test</button><button class="btn link" data-act="preResults">See levels</button></div>`;
+  else h += `<div class="row"><button class="btn primary" data-act="preStart">Start pre-test</button></div>`;
+  h += `</div>`;
+  h += `<div class="card"><h2>Last pass - ${lp.length} questions</h2><p class="small muted">${esc(EXAM.lpNote)}</p>${statusBar(lpc, lp.length)}
+    <div class="row"><button class="btn primary" data-act="lp">Start last pass - all ${lp.length}</button><button class="btn" data-act="lp20">Just the 20 weakest</button></div></div>`;
+  h += `<div class="card"><h2>Build a session</h2>
+    <div><div class="sect-label">Topics</div>${EXAM.units.map((n, k) => `<label class="check"><input type="checkbox" id="u${k}" data-act="unit" data-k="${k}" ${u.units.includes(k) ? "checked" : ""}><span>${esc(n)} <span class="muted small">(${poolIds([k]).length})</span>${EXAM.hi.includes(k) ? ` <span class="tag">High ROI</span>` : ""}</span></label>`).join("")}</div>
+    <div><div class="sect-label">Filters inside the ticked topics</div>
+    ${[["missed", "Only what I've missed"], ["starred", "Only starred"], ["lastpass", "Last pass only"], ["never", "Only never practiced"]].map(([k, l]) => `<label class="check"><input type="checkbox" id="f-${k}" data-act="filter" data-k="${k}" ${u.filters[k] ? "checked" : ""}><span>${l} <span class="muted small">(${fs[k].length})</span></span></label>`).join("")}
+    ${Object.values(u.filters).filter(Boolean).length > 1 ? `<label class="check"><input type="checkbox" id="f-overlap" data-act="overlap" ${u.overlap ? "checked" : ""}><span>Only the overlap <span class="muted small">(default: drill them together as one mixed set)</span></span></label>` : ""}</div>
+    <div><div class="sect-label">Session length</div><div class="row">${lens.map(L => `<button class="chip ${u.len === L ? "on" : ""}" data-act="len" data-v="${L}">${lensLbl[L] || L}</button>`).join("")}
+      <button class="chip ${u.len === "custom" ? "on" : ""}" data-act="len" data-v="custom">Custom</button>${u.len === "custom" ? `<input type="number" id="customLen" min="5" max="500" value="${u.custom}" aria-label="Number of questions (5 to 500)">` : ""}</div></div>
+    <p class="small" id="lenDesc">${esc(d.text)}</p>
+    <label class="check"><input type="checkbox" id="thinkSw" data-act="think" ${S.think ? "checked" : ""}><span>Think first: each question shows without its choices for 10-15 s so you recall before you recognise</span></label>
+    <div class="row"><button class="btn primary" data-act="start" ${d.ok ? "" : "disabled"}>Start session</button></div></div>`;
+  h += `<p class="small num">All questions: ${all.length} · solid ${c.solid} · right once ${c.once} · shaky ${c.shaky} · not answered yet ${c.new}</p>
+  <div class="row"><button class="btn" data-act="fix">Fix my misses</button><button class="btn" data-act="readme">Read me</button>${EXAM.guideUrl ? `<a class="btn" href="${esc(EXAM.guideUrl)}" target="_blank" rel="noopener" style="text-decoration:none">Open the study guide</a>` : ""}</div>
+  <div class="row">${resetArmed ? `<span class="small">This clears every answer and miss on all your devices (stars stay).</span><button class="btn small" data-act="reset2" style="border-color:var(--bad);color:var(--bad)">Tap again to reset all progress</button><button class="btn link small" data-act="reset0">Cancel</button>` : `<button class="btn link small" data-act="reset1">Reset all progress</button>`}</div>
+  </div>`;
+  $app.innerHTML = h;
+}
+
+// ---------- sessions ----------
+function startSession(mode, ids, opts) {
+  const now = Date.now();
+  if (opts.pre && S.cur && !S.cur.pre) S.parked = S.cur;
+  S.cur = Object.assign({ mode, label: opts.label, units: opts.units || range(EXAM.units.length), L: opts.L || null, queue: ids.map(id => (typeof id === "object" ? id : { id })), idx: 0, ans: {}, picks: {}, perms: {}, reveal: {}, checked: {}, startT: now, endAt: opts.minutes ? now + opts.minutes * 60e3 : null, timeUp: false, fu: 0, n: opts.n || poolIds(opts.units || range(EXAM.units.length)).length, lastSlot: null, pre: !!opts.pre, pool: opts.pool || null, updatedAt: now }, {});
+  if (opts.pre) { S.pre.cur = S.cur; S.pre.curT = now; } else { S.curT = now; S.parked = null; }
+  persist(true); setView("q");
+}
+function cur() { return view === "q" && S.cur ? S.cur : S.cur; }
+function startFromSetup() {
+  const u = UI(); const units = u.units; const now = Date.now();
+  const L = u.len === "custom" ? clamp(+u.custom || 5, 5, 500) : u.len;
+  const fp = filteredPool(S, units, u.filters, u.overlap);
+  const names = units.length === EXAM.units.length ? "All topics" : units.map(k => EXAM.units[k]).join(" + ");
+  if (fp) {
+    if (L === "endless") return startSession("endless", [nextEndless(S, fp, units, [], now)], { label: names + " (filtered, endless)", units, pool: fp });
+    const b = buildFiltered(S, units, fp, L, now); return startSession("limited", b.ids, { label: names + " (filtered)", units, L: b.ids.length });
+  }
+  if (L === "endless") { const P = poolIds(units); return startSession("endless", [nextEndless(S, P, units, [], now)], { label: names + " (endless)", units, pool: P }); }
+  if (L === "30min" || L === "45min") { const m = parseInt(L); const b = buildTimed(S, units, m, now); return startSession("timed", b.ids, { label: `${names} (${m}-min plan)`, units, L: b.ids.length, minutes: m }); }
+  const b = buildLimited(S, units, L, now); startSession("limited", b.ids, { label: names, units, L: b.ids.length });
+}
+function entry() { const c = S.cur; return c ? c.queue[c.idx] : null; }
+function isCardEntry(e) { return e && e.card; }
+function permFor(c, idx) {
+  if (!c.perms[idx]) {
+    const e = c.queue[idx]; const it = IT(e.id);
+    if (e.row !== undefined && e.row !== null) { const ch = [...new Set(it.o.map(r => r[1]).concat(it.a))]; const pp = { perm: shuffle(range(ch.length)), choices: ch, slot: null }; c.perms[idx] = pp; }
+    else { const pp = makePerm(S, it, c.lastSlot); notePerm(S, it, pp); c.perms[idx] = pp; }
+  }
+  return c.perms[idx];
+}
+function thinkSecs(it) { if (it.num) return 0; if (it.t === "tf") return 10; const len = it.q.length + (Array.isArray(it.o) ? it.o.flat().join(" ").length : 0); return len < 140 ? 10 : 15; }
+function renderQ() {
+  const c = S.cur; if (!c) return setView("main");
+  if (c.idx >= c.queue.length) { if (c.mode === "endless") { pushEndless(); } else return finishSession(); }
+  const e = entry(); if (isCardEntry(e)) return renderCardEntry(e);
+  const it = IT(e.id); const row = e.row !== undefined && e.row !== null ? e.row : null; const pp = permFor(c, c.idx);
+  const checked = !!c.checked[c.idx]; const pick = c.picks[c.idx];
+  const secs = thinkSecs(it);
+  if (!checked && !c.reveal[c.idx] && !(S.think && c.thinkOn !== false && secs > 0)) c.reveal[c.idx] = Date.now();
+  const revealed = !!c.reveal[c.idx];
+  const total = c.mode === "endless" ? null : c.queue.length;
+  let h = `<div class="stack"><div class="q-meta"><span class="num">${c.pre ? "Pre-test · " : ""}${total ? `Question ${c.idx + 1} of ${total}` : `Question ${c.idx + 1} · Endless`}</span><span>${esc(EXAM.units[it.u])}</span>${it.lp ? `<span class="tag">Last pass</span>` : ""}${e.fu ? `<span class="tag">Fix my misses</span>` : ""}${row !== null ? `<span class="tag">Practice row</span>` : ""}
+    ${c.endAt ? `<span class="num" id="countdown"></span>` : ""}
+    <span style="flex:1"></span><button class="btn small" data-act="star" aria-pressed="${isStar(S, it.id)}">${isStar(S, it.id) ? "★ Starred" : "☆ Star"}</button>
+    <button class="btn small" data-act="timer">Timer: ${S.think ? "on" : "off"}</button></div>`;
+  const stem = row !== null ? it.rs[row] : it.t === "blanks" ? it.q.replace(/\{\d\}/g, "_____") : it.q;
+  h += `<div class="stem" id="stem">${esc(stem)}</div>`;
+  if (it.t === "sata" && row === null && !/select all that apply/i.test(stem)) h += `<div class="small">Select all that apply.</div>`;
+  if (!revealed) {
+    h += `<div class="think"><span class="n" id="thinkN">${secs}</span><span style="flex:1;min-width:12em">Think first: recall the answer before the choices appear.</span><button class="btn" data-act="reveal">Show choices now</button></div>`;
+  } else h += renderAnswerArea(it, pp, pick, checked, row);
+  if (checked) h += renderVerdict(it, pp, pick, row, c.ans[c.idx]);
+  else h += `<div class="row"><button class="btn primary" data-act="check" ${revealed && hasPick(it, pick, row) ? "" : "disabled"}>Check</button></div>`;
+  h += `<div class="footer-btns"><button class="btn small" data-act="sofar">Check my answers so far</button><button class="btn small" data-act="submitAsk">${c.pre ? "Stop pre-test" : "Submit session"}</button></div></div>`;
+  $app.innerHTML = h;
+  if (!revealed) startThink(secs);
+  if (c.endAt) tickCountdown();
+}
+function hasPick(it, pick, row) {
+  if (row !== null) return pick != null; if (it.num) return String(pick || "").trim() !== "";
+  if (it.t === "sata") return Array.isArray(pick) && pick.length > 0; if (it.t === "order") return Array.isArray(pick) && pick.length === it.o.length;
+  if (it.t === "cloze") return Array.isArray(pick) && it.o.every((r, k) => pick[k]); if (it.t === "blanks") return Array.isArray(pick) && it.a.every((a, k) => pick[k] !== undefined && pick[k] !== null && pick[k] !== "");
+  return pick !== undefined && pick !== null;
+}
+function renderAnswerArea(it, pp, pick, checked, row) {
+  const dis = checked ? "disabled" : "";
+  if (row !== null) {
+    const ch = pp.choices; return `<div class="opts">${pp.perm.map((ci, k) => { const v = ch[ci]; let cls = pick === v ? " sel" : ""; if (checked) { if (v === it.o[row][1]) cls = " right"; else if (pick === v) cls = " wrong"; } return `<button class="opt${cls}" data-act="pickRow" data-v="${esc(v)}" ${dis}><span class="k">${k + 1}</span><span>${esc(v)}</span></button>`; }).join("")}</div>`;
+  }
+  if (it.num) return `<div class="typed"><input id="numIn" inputmode="decimal" autocomplete="off" value="${esc(pick || "")}" ${dis} aria-label="Your answer"><span>${esc(it.num.unit)}</span></div><div class="small muted">Type the number. Fractions like 1 1/2 or 3/2 are accepted.</div>`;
+  if (it.t === "mc" || it.t === "fill" || it.t === "tf") {
+    return `<div class="opts">${pp.perm.map((oi, k) => { let cls = pick === oi ? " sel" : ""; if (checked) { if (oi === it.a) cls = " right"; else if (pick === oi) cls = " wrong"; } return `<button class="opt${cls}" data-act="pick" data-v="${oi}" ${dis}><span class="k">${it.t === "tf" ? k + 1 : LET[k]}</span><span>${esc(it.o[oi])}</span></button>`; }).join("")}</div>`;
+  }
+  if (it.t === "sata") {
+    const p = pick || []; return `<div class="opts">${pp.perm.map((oi, k) => { const on = p.includes(oi); let cls = on ? " sel" : ""; if (checked) { if (it.a.includes(oi)) cls = on ? " right" : " right"; else if (on) cls = " wrong"; } return `<button class="opt sq${cls}" data-act="tick" data-v="${oi}" aria-pressed="${on}" ${dis}><span class="k">${checked ? (it.a.includes(oi) ? "✓" : on ? "✗" : "") : on ? "✓" : LET[k]}</span><span>${esc(it.o[oi])}${checked && it.a.includes(oi) && !on ? ` <span class="small muted">(you left this out)</span>` : ""}</span></button>`; }).join("")}</div>`;
+  }
+  if (it.t === "order") {
+    const p = pick || []; const left = pp.perm.filter(oi => !p.includes(oi));
+    let h = `<div class="sect-label">Your order${checked ? "" : " (tap a step to remove it)"}</div><div class="orderlist">${p.map((oi, k) => { let cls = ""; if (checked) cls = oi === k ? " right" : " wrong"; return `<button class="opt${cls}" data-act="unorder" data-v="${oi}" ${dis}><span class="k">${k + 1}</span><span>${esc(it.o[oi])}</span></button>`; }).join("") || `<p class="small muted">Tap the steps below in order.</p>`}</div>`;
+    if (!checked) h += `<div class="sect-label">Steps</div><div class="opts">${left.map((oi, k) => `<button class="opt" data-act="order" data-v="${oi}"><span class="k">${k + 1}</span><span>${esc(it.o[oi])}</span></button>`).join("")}</div>`;
+    return h;
+  }
+  if (it.t === "cloze") {
+    const p = pick || []; const ch = pp.choices;
+    return `<div>${it.o.map((r, k) => { let cls = ""; if (checked) cls = p[k] === r[1] ? " right" : " wrong"; return `<div class="sel-row${cls}"><label for="row${k}">${esc(r[0])}</label><select id="row${k}" data-act="row" data-k="${k}" ${dis}><option value="">Choose...</option>${pp.perm.map(ci => `<option ${p[k] === ch[ci] ? "selected" : ""}>${esc(ch[ci])}</option>`).join("")}</select>${checked && p[k] !== r[1] ? `<div class="small">Right answer: <b>${esc(r[1])}</b></div>` : ""}</div>`; }).join("")}</div>`;
+  }
+  if (it.t === "blanks") {
+    const p = pick || []; let k = -1;
+    const s = esc(it.q).replace(/\{(\d)\}/g, (m, b) => { b = +b; const ch = it.o[b]; let cls = ""; if (checked) cls = p[b] === it.a[b] ? "right" : "wrong"; return `<select class="${cls}" data-act="blank" data-k="${b}" aria-label="Blank ${b + 1}" ${dis}><option value="">choose</option>${pp.perm[b].map(ci => `<option value="${ci}" ${p[b] === ci ? "selected" : ""}>${esc(ch[ci])}</option>`).join("")}</select>`; });
+    return `<div class="sentence">${s}</div>`;
+  }
+  return "";
+}
+function pickLabel(it, pick, row) {
+  if (row !== null || it.num) return String(pick); if (it.t === "mc" || it.t === "fill" || it.t === "tf") return it.o[pick];
+  if (it.t === "sata") return (pick || []).filter(x => !it.a.includes(x)).map(x => it.o[x]).join("; ");
+  if (it.t === "cloze") return (pick || []).filter((v, k) => v !== it.o[k][1]).join("; ");
+  if (it.t === "blanks") return (pick || []).map((ci, b) => ci !== it.a[b] ? it.o[b][ci] : null).filter(Boolean).join("; ");
+  return "order";
+}
+function wrongLabels(it, pick, row) { // [{opt, why, misc}]
+  const ex = it.ex || {}, mc = it.mc || {}; const out = [];
+  if (row !== null) { if (pick !== it.o[row][1]) { const owner = it.o.find(r => r[1] === pick); out.push({ opt: pick, why: ex[pick] || (owner ? `${pick} goes with “${owner[0]}”.` : ""), misc: mc[pick] }); } return out; }
+  if (it.t === "mc" || it.t === "fill" || it.t === "tf") { if (pick !== it.a) out.push({ opt: it.o[pick], why: ex[it.o[pick]], misc: mc[it.o[pick]] }); }
+  if (it.t === "sata") (pick || []).filter(x => !it.a.includes(x)).forEach(x => out.push({ opt: it.o[x], why: ex[it.o[x]], misc: mc[it.o[x]] }));
+  if (it.t === "cloze") (pick || []).forEach((v, k) => { if (v && v !== it.o[k][1]) { const owner = it.o.find(r => r[1] === v); out.push({ opt: v, why: ex[v] || (owner ? `${v} goes with “${owner[0]}”, not “${it.o[k][0]}”.` : ""), misc: mc[v] }); } });
+  if (it.t === "blanks") (pick || []).forEach((ci, b) => { if (ci !== it.a[b] && ci !== undefined && ci !== null && ci !== "") { const o = it.o[b][ci]; out.push({ opt: o, why: ex[o], misc: mc[o] }); } });
+  return out;
+}
+function rightAnswerText(it, row) {
+  if (row !== null) return it.o[row][1]; if (it.num) return `${it.num.answer} ${it.num.unit}`;
+  if (it.t === "mc" || it.t === "fill" || it.t === "tf") return it.o[it.a];
+  if (it.t === "sata") return it.a.map(k => it.o[k]).join("; ");
+  if (it.t === "order") return it.o.map((s, k) => `${k + 1}. ${s}`).join("  ");
+  if (it.t === "cloze") return it.o.map(r => `${r[0]} → ${r[1]}`).join("; ");
+  if (it.t === "blanks") return it.a.map((a, b) => it.o[b][a]).join(" / ");
+  return "";
+}
+function renderVerdict(it, pp, pick, row, a) {
+  const g = a.g; const partial = !g.ok && g.sc > 0 && (it.t === "sata" || it.t === "cloze" || it.t === "blanks") && row === null;
+  const cls = g.ok ? "ok" : partial ? "part" : "bad";
+  let head = g.ok ? "Correct" : partial ? (it.t === "sata" ? `Partly correct: ${Math.round(g.sc * it.a.length)} of ${it.a.length}` : `Partly correct: ${g.right} of ${it.t === "cloze" ? it.o.length : it.a.length}`) : "Not quite";
+  let h = `<div class="verdict ${cls}" id="verdict"><div class="head">${head}</div>`;
+  if (!g.ok) {
+    if (it.num) { if (g.wrongWhy) h += `<div><span class="sect-label">Why ${esc(pick)} is wrong:</span> ${esc(g.wrongWhy)}</div>`; else h += `<div><span class="sect-label">Why ${esc(pick)} is wrong:</span> it does not match the worked setup below.</div>`; }
+    else wrongLabels(it, pick, row).forEach(w => { h += `<div><span class="sect-label">Why “${esc(w.opt)}” is wrong:</span> ${esc(w.why || "")}${w.misc ? ` <span class="small muted">(${esc(w.misc)})</span>` : ""}</div>`; });
+    if (it.t === "sata" && row === null) { const miss = it.a.filter(k => !(pick || []).includes(k)); if (miss.length) h += `<div><span class="sect-label">Right ones you left out:</span> ${miss.map(k => esc(it.o[k])).join("; ")}</div>`; }
+    if (it.t === "order" && row === null) h += `<div class="small">Steps in the wrong place are marked red above.</div>`;
+  }
+  if (g.notes && g.notes.length) h += g.notes.map(n => `<div>${esc(n)}</div>`).join("");
+  h += `<div><span class="sect-label">Right answer:</span> ${esc(rightAnswerText(it, row))}</div>`;
+  if (it.num && it.num.setup) h += `<div><span class="sect-label">Worked setup:</span> ${esc(it.num.setup)}</div>`;
+  h += `<div><span class="sect-label">The key idea:</span> ${esc(it.w)}</div></div>`;
+  if (!g.ok) h += conceptCard(conceptOf(it.id));
+  if (g.ok && !a.guessed) h += `<div class="row"><button class="btn primary" data-act="next">Knew it - Next</button><button class="btn" data-act="guess">I guessed</button><span class="small muted">Enter · G</span></div>`;
+  else h += `<div class="row"><button class="btn primary" data-act="next">Next</button>${a.guessed ? `<span class="small muted">Marked as guessed: it comes back sooner.</span>` : ""}</div>`;
+  return h;
+}
+function startThink(secs) {
+  clearInterval(thinkTimer); let left = secs; const c = S.cur; const idx = c.idx;
+  thinkTimer = setInterval(() => { left--; const n = document.getElementById("thinkN"); if (n) n.textContent = left; if (left <= 0 || !S.cur || S.cur.idx !== idx || view !== "q") { clearInterval(thinkTimer); if (S.cur && S.cur.idx === idx && view === "q" && !S.cur.reveal[idx]) { S.cur.reveal[idx] = Date.now(); saveLocal(); render(); } } }, 1000);
+}
+function tickCountdown() {
+  clearInterval(timedTimer); const upd = () => { const c = S.cur; const el = document.getElementById("countdown"); if (!c || !c.endAt) return clearInterval(timedTimer); const ms = c.endAt - Date.now(); if (ms <= 0) { c.timeUp = true; if (el) el.textContent = "Time is up: finish this question"; clearInterval(timedTimer); return; } const m = Math.floor(ms / 60e3), s = Math.floor(ms / 1e3) % 60; if (el) el.textContent = `${m}:${String(s).padStart(2, "0")} left`; };
+  upd(); timedTimer = setInterval(upd, 1000);
+}
+function doCheck() {
+  const c = S.cur; const e = entry(); const it = IT(e.id); const row = e.row !== undefined && e.row !== null ? e.row : null;
+  if (it.num) { const inp = document.getElementById("numIn"); if (inp) c.picks[c.idx] = inp.value; }
+  const pick = c.picks[c.idx]; if (!hasPick(it, pick, row) || c.checked[c.idx]) return;
+  const g = grade(it, pick, row); const now = Date.now();
+  const wl = g.ok ? [] : wrongLabels(it, pick, row);
+  c.ans[c.idx] = { id: it.id, row, ok: g.ok ? 1 : 0, sc: g.sc, g: { ok: g.ok, sc: g.sc, right: g.right, notes: g.notes, wrongWhy: g.wrongWhy }, fu: e.fu ? 1 : 0 };
+  c.checked[c.idx] = now;
+  const shown = c.reveal[c.idx] || now; const secs = (now - shown) / 1000; if (secs > 1 && secs < 300) { S.secs.sum += secs + (S.think ? thinkSecs(it) : 0); S.secs.n++; }
+  record(S, it.id, g, { now, row, label: pickLabel(it, pick, row), misc: wl.map(w => w.misc).filter(Boolean).join("; "), fu: e.fu });
+  if (e.fu && g.ok && e.fixOf !== undefined && S.fixes[e.fixOf]) S.fixes[e.fixOf].fu = 1;
+  if (it.t === "mc" || it.t === "fill") c.lastSlot = (c.perms[c.idx] || {}).slot; else if (it.t === "tf") c.lastSlot = it.a; else c.lastSlot = null;
+  if (!g.ok && !c.pre) scheduleFollowup(it, e);
+  c.updatedAt = now; persist(true); render();
+  requestAnimationFrame(() => { const v = document.getElementById("verdict"); if (v) { const hh = document.querySelector("header.top").getBoundingClientRect().height; window.scrollTo({ top: v.getBoundingClientRect().top + window.scrollY - hh - 8 }); } });
+}
+function scheduleFollowup(it, e) {
+  const c = S.cur; if (!it.c) return;
+  const answeredN = Object.keys(c.ans).length; const base = c.L || Math.max(answeredN, 3);
+  if (c.fu + 1 > Math.floor((c.L ? c.L : base + 1) / 3)) return;
+  const con = EXAM.concepts.find(k => k.id === it.c); if (!con) return;
+  const asked = new Set(c.queue.slice(0, c.idx + 1).map(q => q.id)); const ahead = c.queue.slice(c.idx + 1);
+  let cand = con.items.filter(id => id !== it.id && !asked.has(id));
+  if (!cand.length && it.t === "cloze" && it.rs && Object.keys(it.rs).length) { cand = [{ id: it.id, row: +Object.keys(it.rs)[Math.floor(R() * Object.keys(it.rs).length)] }]; }
+  if (!cand.length) return;
+  let pickC = cand[0]; if (typeof pickC === "number") { pickC = cand.slice().sort((a, b) => (status(S, a) === "shaky") - (status(S, b) === "shaky"))[0]; }
+  const fuE = typeof pickC === "object" ? Object.assign({ fu: 1, fixOf: e.fu ? e.fixOf : it.id }, pickC) : { id: pickC, fu: 1, fixOf: e.fu ? e.fixOf : it.id };
+  const existing = ahead.findIndex(q => q.id === fuE.id && (q.row === undefined || q.row === null));
+  if (existing >= 0 && fuE.row === undefined) c.queue.splice(c.idx + 1 + existing, 1);
+  const gap = 3 + Math.floor(R() * 4);
+  let at = Math.min(c.idx + gap, c.queue.length);
+  for (let g = gap; g <= 6; g++) { const t = c.queue.slice(); const pos = Math.min(c.idx + g, t.length); t.splice(pos, 0, fuE); if (tfOkAt(t.slice(c.idx + 1), S)) { at = pos; break; } }
+  c.queue.splice(at, 0, fuE); c.fu++;
+}
+function pushEndless() {
+  const c = S.cur; const recent = c.queue.slice(-8).map(q => q.id);
+  const id = nextEndless(S, c.pool || poolIds(c.units), c.units, recent, Date.now()); if (id !== null && id !== undefined) c.queue.push({ id });
+}
+function doNext() {
+  const c = S.cur; if (!c) return; if (!c.checked[c.idx] && !isCardEntry(entry())) return;
+  c.idx++; c.updatedAt = Date.now();
+  if (c.timeUp || (c.endAt && Date.now() >= c.endAt)) { c.timeUp = true; persist(true); return finishSession(); }
+  if (c.idx >= c.queue.length) { if (c.mode === "endless") pushEndless(); else { persist(true); return finishSession(); } }
+  persist(true); setView("q");
+}
+function finishSession(submitted) {
+  const c = S.cur; if (!c) return setView("main");
+  clearInterval(timedTimer); clearInterval(thinkTimer);
+  const answered = Object.values(c.ans);
+  const res = { mode: c.mode, label: c.label, units: c.units, pre: c.pre, ans: answered, queueLen: c.queue.length, L: c.L, t: Date.now(), lp: c.mode === "lastpass" };
+  if (answered.length) { S.lastSession = [...new Set(answered.map(a => a.id))]; S.sessionsDone++; }
+  if (c.pre) {
+    const reached = [...new Set(answered.map(a => IT(a.id).u))]; const lv = unitLevels(S, reached);
+    const sc = answered.reduce((s, a) => s + a.sc, 0);
+    S.pre.last = { t: Date.now(), score: `${Math.round(sc * 10) / 10} of ${answered.length}${answered.length < c.queue.length ? ` (stopped at ${answered.length} of ${c.queue.length})` : ""}`, levels: lv, reached };
+    S.pre.cur = null; S.pre.curT = Date.now(); S.cur = S.parked || null; S.parked = null; S.curT = Date.now();
+    persist(true); return setView("preResults");
+  }
+  S.cur = null; S.curT = Date.now(); persist(true); setView("results", res);
+}
+function renderCardEntry(e) {
+  const c = S.cur; const con = EXAM.concepts.find(k => k.id === e.card);
+  $app.innerHTML = `<div class="stack"><div class="q-meta"><span class="num">Step ${c.idx + 1} of ${c.queue.length}</span><span>Re-teach</span></div>${conceptCard(con)}<div class="row"><button class="btn primary" data-act="cardNext">Got it - ask me a question</button></div>
+  <div class="footer-btns"><span></span><button class="btn small" data-act="submitAsk">Submit session</button></div></div>`;
+}
+
+// ---------- other screens ----------
+function renderSoFar() {
+  const c = S.cur; const items = Object.keys(c.ans).map(Number).sort((a, b) => a - b);
+  let h = `<div class="stack"><h2>Your answers so far</h2><p class="small muted">${items.length} answered.</p>`;
+  items.forEach(k => { const a = c.ans[k]; const it = IT(a.id); const row = a.row; const pick = c.picks[k];
+    const partial = !a.ok && a.sc > 0;
+    h += `<div class="ans-item"><div class="small muted">${esc(EXAM.units[it.u])}</div><div>${esc(row !== null && row !== undefined ? it.rs[row] : it.q.replace(/\{\d\}/g, "_____"))}</div>
+    <div><span class="${a.ok ? "okc" : partial ? "partc" : "badc"}">${a.ok ? "Correct" : partial ? "Partly correct" : "Not quite"}</span> · Your answer: ${esc(it.t === "order" && row == null ? (pick || []).map(x => it.o[x]).join(" → ") : it.t === "sata" && row == null ? (pick || []).map(x => it.o[x]).join("; ") : it.t === "blanks" && row == null ? (pick || []).map((ci, b) => it.o[b][ci]).join(" / ") : it.t === "cloze" && row == null ? (pick || []).join("; ") : row != null || it.num ? pick : it.o[pick])}</div>
+    <div>Right answer: ${esc(rightAnswerText(it, row == null ? null : row))}</div>
+    ${a.ok ? "" : wrongLabels(it, pick, row == null ? null : row).map(w => `<div class="small"><b>Why “${esc(w.opt)}” is wrong:</b> ${esc(w.why || "")}</div>`).join("")}
+    <div class="small"><b>The key idea:</b> ${esc(it.w)}</div></div>`; });
+  h += `<div class="row"><button class="btn primary" data-act="back">Back to the question</button></div></div>`;
+  $app.innerHTML = h;
+}
+function renderSubmitAsk() {
+  const c = S.cur; const n = Object.keys(c.ans).length; const total = c.mode === "endless" ? null : c.queue.length; const un = total ? total - n : 0;
+  if (c.pre) {
+    $app.innerHTML = `<div class="stack"><h2>Stop pre-test?</h2><p>You answered ${n} of ${total}. Topics the pre-test has not reached yet get no level. Your answers so far are saved, and this cannot be undone.</p><div class="row"><button class="btn primary" data-act="back">Keep going</button><button class="btn" data-act="submitNow">Stop pre-test</button></div></div>`;
+    return;
+  }
+  $app.innerHTML = `<div class="stack"><h2>Submit this session?</h2><p>You answered ${n}${total ? ` of ${total}` : ""} question${n === 1 ? "" : "s"}.${un ? ` The ${un} unanswered will not be graded and will not count toward your progress.` : ""} This cannot be undone.</p><div class="row"><button class="btn primary" data-act="back">Keep going</button><button class="btn" data-act="submitNow">Submit now</button></div></div>`;
+}
+function topicBars(ids) {
+  const units = [...new Set(ids.map(id => IT(id).u))].sort((a, b) => a - b);
+  return units.map(u => { const p = ids.filter(id => IT(id).u === u); const c = counts(S, p); return `<div><div class="small"><b>${esc(EXAM.units[u])}</b> <span class="muted">(${p.length})</span></div>${statusBar(c, p.length)}</div>`; }).join("");
+}
+function renderResults(res) {
+  if (!res) return setView("main");
+  const a = res.ans; const n = a.length; const sc = a.reduce((s, x) => s + x.sc, 0); const pct = n ? Math.round(100 * sc / n) : 0;
+  let msg = "";
+  // weakest topic this session
+  const byU = {}; a.forEach(x => { const u = IT(x.id).u; (byU[u] = byU[u] || { s: 0, n: 0 }); byU[u].s += x.sc; byU[u].n++; });
+  const weak = Object.keys(byU).map(Number).filter(u => byU[u].n >= 3 && byU[u].s / byU[u].n < 0.8).sort((x, y) => byU[x].s / byU[x].n - byU[y].s / byU[y].n)[0];
+  const missedC = {}; a.filter(x => !x.ok).forEach(x => { const c = IT(x.id).c; if (c) missedC[c] = (missedC[c] || 0) + 1; });
+  const topC = Object.keys(missedC).sort((x, y) => missedC[y] - missedC[x])[0]; const topCon = topC ? EXAM.concepts.find(k => k.id === topC) : null;
+  if (pct >= 90) msg = "Exam-ready. Keep the last pass fresh and come back after a rest.";
+  else if (pct >= 80) msg = "Strong. A few spaced reviews will turn these into solid.";
+  else if (pct >= 70) msg = topCon ? `Next step: open Fix my misses and fix “${topCon.title}”, then drill ${weak !== undefined ? EXAM.units[weak] : "these topics"} again.` : "Next step: open Fix my misses and re-learn the concept you missed most.";
+  else msg = topCon ? `Next step: re-learn “${topCon.title}” in the study guide, then use Fix my misses on it before drilling again.` : "Next step: re-learn the missed concepts in the study guide, then use Fix my misses.";
+  const ids = res.lp ? EXAM.items.filter(i => i.lp).map(i => i.id) : poolIds(res.units);
+  let h = `<div class="stack"><div class="eyebrow">${esc(res.label)}</div><h1 class="num">${Math.round(sc * 10) / 10} of ${n} · ${pct}%</h1><p>${esc(msg)}</p>`;
+  if (weak !== undefined) h += `<p>Weakest topic this session: <b>${esc(EXAM.units[weak])}</b> (${Math.round(100 * byU[weak].s / byU[weak].n)}% on ${byU[weak].n}).</p>`;
+  if (n < 10) h += `<p class="small muted">This session had fewer than 10 questions, so treat the score as a rough sign.</p>`;
+  h += `<div class="card"><h3>${res.lp ? "Last pass status" : "Status for these topics"}</h3>${statusBar(counts(S, ids), ids.length)}<p class="small muted">One session can only make a question “right once”. It turns solid when you get it right again in a later session, after it has rested.</p></div>`;
+  h += `<div class="card"><h3>By topic</h3>${topicBars(ids)}</div>`;
+  h += `<div class="row"><button class="btn primary" data-act="again">Drill again</button><button class="btn" data-act="resAnswers">Check my answers</button><button class="btn" data-act="main">Change topics</button><button class="btn" data-act="fix">Fix my misses</button></div>
+  <div class="row">${resetArmed ? `<button class="btn small" data-act="reset2" style="border-color:var(--bad);color:var(--bad)">Tap again to reset all progress</button><button class="btn link small" data-act="reset0">Cancel</button>` : `<button class="btn link small" data-act="reset1">Reset all progress</button>`}</div></div>`;
+  $app.innerHTML = h; lastResults = res;
+}
+let lastResults = null;
+function renderResAnswers() {
+  const res = lastResults; if (!res) return setView("main");
+  let h = `<div class="stack"><h2>Your answers</h2>`;
+  res.ans.forEach(a => { const it = IT(a.id); const partial = !a.ok && a.sc > 0; h += `<div class="ans-item"><div>${esc(a.row != null ? it.rs[a.row] : it.q.replace(/\{\d\}/g, "_____"))}</div><div><span class="${a.ok ? "okc" : partial ? "partc" : "badc"}">${a.ok ? "Correct" : partial ? "Partly correct" : "Not quite"}</span></div><div>Right answer: ${esc(rightAnswerText(it, a.row == null ? null : a.row))}</div><div class="small"><b>The key idea:</b> ${esc(it.w)}</div></div>`; });
+  h += `<div class="row"><button class="btn" data-act="resBack">Back to results</button></div></div>`; $app.innerHTML = h;
+}
+function renderPreResults() {
+  const p = S.pre.last; if (!p) return setView("main");
+  const lv = unitLevels(S, p.reached || []); // pre-test plus saved answers
+  const rows = range(EXAM.units.length).map(u => { const l = (p.reached || []).includes(u) ? lv[u] : null; return { u, pct: l ? l.pct : null, name: l ? levelName(l.pct) : null }; });
+  const weakest = rows.filter(r => r.pct != null).sort((a, b) => a.pct - b.pct).filter(r => r.pct < 80);
+  let h = `<div class="stack"><div class="eyebrow">Pre-test results</div><h1>Your level by topic</h1><p class="small">Score: ${esc(p.score)}. Levels combine the pre-test with your saved answers: Strong 80%+, Okay 60-79%, Weak under 60%.</p>
+  <div class="card"><table><tr><th>Topic</th><th>Level</th><th class="num">%</th></tr>${rows.map(r => `<tr><td>${esc(EXAM.units[r.u])}</td><td>${r.name ? `<b style="color:${r.name === "Weak" ? "var(--bad)" : r.name === "Strong" ? "var(--ok)" : "var(--fg)"}">${r.name}</b>` : `<span class="muted">No level (not reached)</span>`}</td><td class="num">${r.pct != null ? r.pct : "-"}</td></tr>`).join("")}</table></div>
+  <p><b>Next step: the last pass.</b> ${weakest.length ? `Then work on your weakest topic${weakest.length > 1 ? "s" : ""}: ${weakest.map(r => EXAM.units[r.u]).join(", ")}.` : "Every topic you reached is Strong."}</p>
+  <div class="row"><button class="btn primary" data-act="lp">Start last pass</button>${weakest.length ? `<button class="btn" data-act="weakTopics" data-v="${weakest.map(r => r.u).join(",")}">Drill my weakest topics</button>` : ""}<button class="btn" data-act="main">Main screen</button></div></div>`;
+  $app.innerHTML = h;
+}
+function kindOf(it) {
+  const q = it.q.toLowerCase();
+  if (/first|priority|immediate/.test(q)) return "Priority / first action";
+  if (/teaching|statement by the client|understands|indicates/.test(q)) return "Teaching / client statement";
+  if (/finding|report|follow-up|notify|assessment/.test(q)) return "Recognize cues / findings";
+  if (/response by the nurse|best response|nurse say/.test(q)) return "Therapeutic response";
+  return "Apply / decide";
+}
+function renderFix() {
+  const all = EXAM.items.map(i => i.id); const shaky = all.filter(id => status(S, id) === "shaky");
+  const labels = {}; S.misses.forEach(m => (m.m || "").split("; ").filter(Boolean).forEach(l => labels[l] = (labels[l] || 0) + 1));
+  const top = Object.keys(labels).sort((a, b) => labels[b] - labels[a]).slice(0, 8);
+  const groups = EXAM.concepts.map(c => ({ c, ids: c.items.filter(id => shaky.includes(id)) })).filter(g => g.ids.length);
+  let h = `<div class="stack"><h1>Fix my misses</h1>`;
+  h += `<div class="card"><h2>The mistakes I keep making</h2>${top.length ? `<ul>${top.map(l => `<li>${esc(l)} <span class="muted">×${labels[l]}</span></li>`).join("")}</ul>` : `<p class="small muted">No labelled mistakes yet. Wrong picks you make are saved here with the misconception behind them.</p>`}</div>`;
+  h += `<div class="card"><div class="row"><h2 style="flex:1">Shaky questions by concept</h2>${groups.length ? `<button class="btn primary" data-act="fixAll">Fix all</button>` : ""}</div>
+  <p class="small muted">Fix re-teaches the concept, then asks a different question on it. A missed question counts as fixed once that different question and the missed one itself are both right. Fixed so far: ${S.fixedCount}.</p>
+  ${groups.length ? groups.map(g => `<div class="ans-item"><div class="row"><b style="flex:1">${esc(g.c.title)}</b><button class="btn small" data-act="fixOne" data-v="${esc(g.c.id)}">Fix this</button></div><div class="small muted">${esc(EXAM.units[g.c.u])} · ${g.ids.length} shaky</div><ul class="small">${g.ids.map(id => `<li>${esc(IT(id).q.replace(/\{\d\}/g, "_____").slice(0, 140))}${IT(id).q.length > 140 ? "…" : ""}</li>`).join("")}</ul></div>`).join("") : `<p>No shaky questions right now.</p>`}</div>`;
+  // detailed miss rates
+  const rate = keyf => { const t = {}; all.forEach(id => { const r = S.recs[id]; if (!r) return; const k = keyf(IT(id)); t[k] = t[k] || { a: 0, m: 0 }; r.h.forEach(e => { t[k].a++; if (!e.ok) t[k].m++; }); }); return Object.keys(t).sort().map(k => `<tr><td>${esc(k)}</td><td class="num">${t[k].a}</td><td class="num">${t[k].a ? Math.round(100 * t[k].m / t[k].a) : 0}%</td></tr>`).join(""); };
+  const FMT = { mc: "Multiple choice", fill: "Fill in (word bank)", tf: "True/false", sata: "Select all", order: "Put in order", cloze: "Matching table", blanks: "Sentence blanks" };
+  const tbl = (title, rows) => `<h3>${title}</h3><div class="tscroll"><table><tr><th></th><th class="num">Answers</th><th class="num">Missed</th></tr>${rows || `<tr><td colspan="3" class="muted">No answers yet</td></tr>`}</table></div>`;
+  h += `<details><summary>Detailed miss rates</summary><div class="stack" style="margin-top:10px">${tbl("By kind of question", rate(kindOf))}${tbl("By topic", rate(it => EXAM.units[it.u]))}${tbl("By format", rate(it => it.num ? "Typed dosage" : FMT[it.t]))}${tbl("By source", rate(it => it.src))}</div></details>`;
+  h += `<div class="row"><button class="btn" data-act="main">Main screen</button></div></div>`;
+  $app.innerHTML = h;
+}
+function fixQueue(conceptIds) {
+  const q = []; const shaky = new Set(EXAM.items.map(i => i.id).filter(id => status(S, id) === "shaky"));
+  conceptIds.forEach(cid => {
+    const c = EXAM.concepts.find(k => k.id === cid); if (!c) return;
+    const missed = c.items.filter(id => shaky.has(id)); const diff = c.items.filter(id => !shaky.has(id));
+    q.push({ card: cid });
+    const pickId = diff.length ? diff.sort((a, b) => (lastE(S, a) || { t: 0 }).t - (lastE(S, b) || { t: 0 }).t)[0] : missed[missed.length - 1];
+    if (pickId !== undefined) q.push({ id: pickId, fu: 1, fixOf: missed[0] });
+  });
+  return q;
+}
+function renderReadme() {
+  $app.innerHTML = `<div class="stack readme">${EXAM.readme || "<p>No read me.</p>"}<div class="row"><button class="btn" data-act="main">Main screen</button></div></div>`;
+}
+function render() {
+  document.getElementById("hdrMain").hidden = view === "main";
+  if (view !== "q") { clearInterval(thinkTimer); }
+  if (view === "main") return renderMain();
+  if (view === "q") return renderQ();
+  if (view === "sofar") return renderSoFar();
+  if (view === "submitAsk") return renderSubmitAsk();
+  if (view === "results") return renderResults(viewArg);
+  if (view === "resAnswers") return renderResAnswers();
+  if (view === "preResults") return renderPreResults();
+  if (view === "fix") return renderFix();
+  if (view === "readme") return renderReadme();
+}
+
+// ---------- events ----------
+function curIt() { const e = entry(); return e && !isCardEntry(e) ? IT(e.id) : null; }
+function onPickChange() { S.cur.updatedAt = Date.now(); saveLocal(); /* device only until Check */ }
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-act]"); if (!b || b.disabled) return; const act = b.dataset.act; const u = UI();
+  if (b.tagName === "INPUT" || b.tagName === "SELECT") return; // handled by change
+  const c = S.cur;
+  switch (act) {
+    case "main": resetArmed = false; return setView("main");
+    case "readme": return setView("readme");
+    case "resume": if (!(S.cur && !S.cur.pre)) { S.cur = S.parked; S.parked = null; } return setView("q");
+    case "fresh": if (S.cur && !S.cur.pre) S.cur = null; S.parked = null; S.curT = Date.now(); persist(true); return render();
+    case "preStart": { const ids = buildPretest(S); return startSession("pretest", ids, { label: "Pre-test", pre: true }); }
+    case "preResume": if (S.cur && !S.cur.pre) S.parked = S.cur; S.cur = S.pre.cur; return setView("q");
+    case "preResults": return setView("preResults");
+    case "lp": case "lp20": { const ids = buildLastPass(S, act === "lp20" ? 20 : 0); return startSession("lastpass", ids, { label: act === "lp20" ? "Last pass - 20 weakest" : "Last pass", L: ids.length }); }
+    case "weakTopics": { u.units = b.dataset.v.split(",").map(Number); u.filters = {}; u.len = 20; persist(false); return setView("main"); }
+    case "len": u.len = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v; persist(false); return render();
+    case "start": return startFromSetup();
+    case "fix": return setView("fix");
+    case "fixAll": case "fixOne": {
+      const shaky = EXAM.items.map(i => i.id).filter(id => status(S, id) === "shaky");
+      const cids = act === "fixOne" ? [b.dataset.v] : EXAM.concepts.filter(k => k.items.some(id => shaky.includes(id))).map(k => k.id);
+      const q = fixQueue(cids); return startSession("fix", q, { label: act === "fixOne" ? "Fix: " + EXAM.concepts.find(k => k.id === b.dataset.v).title : "Fix all", L: q.length });
+    }
+    case "reset1": resetArmed = true; return render();
+    case "reset0": resetArmed = false; return render();
+    case "reset2": { const stars = S.stars, ui = S.ui, think = S.think; const t = Date.now(); S = newState(); S.stars = stars; S.ui = ui; S.think = think; S.updatedAt = t; S.curT = t; S.pre.curT = t;
+      // a reset must win over older records on other devices: stamp it
+      S.resetAt = t; resetArmed = false; saveLocal(); if (sync.ref) { sync.lastRev = WRITER + ":" + t; sync.ref.set({ state: JSON.stringify(cloudBody()), rev: sync.lastRev, build: EXAM.build, resetAt: t }).catch(() => {}); } return setView("main"); }
+    case "again": { const r = lastResults; if (r && r.lp) { const ids = buildLastPass(S, 0); return startSession("lastpass", ids, { label: "Last pass", L: ids.length }); } return startFromSetup(); }
+    case "resAnswers": return setView("resAnswers");
+    case "resBack": return setView("results", lastResults);
+  }
+  if (!c) return;
+  const it = curIt(); const k = c.idx;
+  switch (act) {
+    case "reveal": c.reveal[k] = Date.now(); saveLocal(); return render();
+    case "timer": S.think = !S.think; S.thinkT = Date.now(); if (!S.think && !c.reveal[k]) c.reveal[k] = Date.now(); persist(false); return render();
+    case "star": { const id = it.id; S.stars[id] = { on: !isStar(S, id), t: Date.now() }; persist(true); return render(); }
+    case "pick": if (c.checked[k]) return; c.picks[k] = +b.dataset.v; onPickChange(); return render();
+    case "pickRow": if (c.checked[k]) return; c.picks[k] = b.dataset.v; onPickChange(); return render();
+    case "tick": { if (c.checked[k]) return; const v = +b.dataset.v; const p = (c.picks[k] || []).slice(); const i = p.indexOf(v); if (i >= 0) p.splice(i, 1); else p.push(v); c.picks[k] = p; onPickChange(); return render(); }
+    case "order": { if (c.checked[k]) return; const p = (c.picks[k] || []).slice(); p.push(+b.dataset.v); c.picks[k] = p; onPickChange(); return render(); }
+    case "unorder": { if (c.checked[k]) return; c.picks[k] = (c.picks[k] || []).filter(x => x !== +b.dataset.v); onPickChange(); return render(); }
+    case "check": return doCheck();
+    case "next": return doNext();
+    case "guess": { const a = c.ans[k]; if (!a || !a.ok) return; a.guessed = 1; const r = S.recs[a.id]; if (r && r.h.length) r.h[r.h.length - 1].g = 1; persist(true); return render(); }
+    case "cardNext": c.checked[k] = Date.now(); return doNext();
+    case "sofar": return setView("sofar");
+    case "back": return setView("q");
+    case "submitAsk": return setView("submitAsk");
+    case "submitNow": return finishSession(true);
+  }
+});
+document.addEventListener("change", ev => {
+  const t = ev.target; const act = t.dataset && t.dataset.act; const u = UI();
+  if (t.id === "customLen") { u.custom = clamp(+t.value || 5, 5, 500); t.value = u.custom; persist(false); return render(); }
+  if (!act) return;
+  if (act === "unit") { const k = +t.dataset.k; u.units = t.checked ? [...new Set(u.units.concat(k))].sort() : u.units.filter(x => x !== k); persist(false); return render(); }
+  if (act === "filter") { u.filters[t.dataset.k] = t.checked; persist(false); return render(); }
+  if (act === "overlap") { u.overlap = t.checked; persist(false); return render(); }
+  if (act === "think") { S.think = t.checked; S.thinkT = Date.now(); persist(true); return render(); }
+  const c = S.cur; if (!c || c.checked[c.idx]) return;
+  if (act === "row") { const p = (c.picks[c.idx] || []).slice(); p[+t.dataset.k] = t.value; c.picks[c.idx] = p; onPickChange(); return render(); }
+  if (act === "blank") { const p = (c.picks[c.idx] || []).slice(); p[+t.dataset.k] = t.value === "" ? null : +t.value; c.picks[c.idx] = p; onPickChange(); return render(); }
+});
+document.addEventListener("input", ev => { if (ev.target.id === "numIn" && S.cur) { S.cur.picks[S.cur.idx] = ev.target.value; saveLocal(); const b = document.querySelector('[data-act="check"]'); if (b) b.disabled = !ev.target.value.trim(); } });
+document.addEventListener("keydown", ev => {
+  if (view !== "q" || !S.cur) return; const tag = (ev.target.tagName || "").toLowerCase();
+  const c = S.cur; const e = entry(); if (!e) return;
+  if (isCardEntry(e)) { if (ev.key === "Enter") { ev.preventDefault(); c.checked[c.idx] = Date.now(); doNext(); } return; }
+  const it = IT(e.id);
+  if (ev.key === "Enter") { ev.preventDefault(); if (c.checked[c.idx]) doNext(); else doCheck(); return; }
+  if (tag === "input" || tag === "select") return;
+  const key = ev.key.toLowerCase();
+  if (key === "s") { S.stars[it.id] = { on: !isStar(S, it.id), t: Date.now() }; persist(true); return render(); }
+  if (key === "g" && c.checked[c.idx]) { const btn = document.querySelector('[data-act="guess"]'); if (btn) btn.click(); return; }
+  if (/^[1-8]$/.test(ev.key) && !c.checked[c.idx] && c.reveal[c.idx]) { const btns = [...document.querySelectorAll('.opts [data-act="pick"],.opts [data-act="tick"],.opts [data-act="order"],.opts [data-act="pickRow"]')]; const b = btns[+ev.key - 1]; if (b) b.click(); }
+});
+
+// ---------- boot ----------
+(function boot() {
+  const local = loadLocal(); if (local) S = local; uiDefaults();
+  render(); startSync();
+})();
+</script>
