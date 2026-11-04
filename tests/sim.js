@@ -86,7 +86,7 @@ log("\n5. TIMED MIXED PLANS (with saved history and misses)");
 {
   const S = api.newState();
   // history: weak in High-risk OB, okay in Intrapartum, strong in Antepartum
-  const okBy = [0.9, 0.7, 0.45];
+  const okBy = U.map((_, k) => [0.9, 0.7, 0.45, 0.85, 0.75][k % 5]);
   for (let r = 0; r < 2; r++) { EXAM.items.forEach(it => answer(S, it.id, okBy[it.u])); NOW += 20 * 3600e3; }
   S.secs = { sum: 50 * 40, n: 40 };
   [30, 45].forEach(m => {

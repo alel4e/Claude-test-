@@ -118,6 +118,7 @@ def main():
     concepts = load_py(cfg.get("concepts"), "CONCEPTS", [])
     misc = load_py(cfg.get("misconceptions"), "MISC", {})
     last_pass = load_py(cfg.get("last_pass"), "LAST_PASS", [])
+    keywords = load_py(cfg.get("keywords"), "KEYWORDS", {})
     links = {}
     if cfg.get("guide", {}).get("links"):
         links = load_py([cfg["guide"]["links"]], "LINKS", {})
@@ -276,6 +277,12 @@ def main():
             err(f"numeric answer {d['answer']} does not equal the keyed option {it['o'][it['a']]!r} in {q[:60]!r}")
         it["num"] = {"answer": d["answer"], "unit": d.get("unit", ""), "accept": d.get("accept", {}), "wrong": d.get("wrong", {}), "setup": d.get("setup", "")}
 
+    for q, kw in keywords.items():
+        it = match(q, "keywords")
+        if it:
+            if kw.lower() not in it["q"].lower():
+                err(f"key word {kw!r} does not appear in the question {q[:60]!r}")
+            it["kw"] = kw
     lp_set = set()
     for q in last_pass:
         it = match(q, "last_pass")
@@ -366,6 +373,7 @@ def main():
     if covered < len(out):
         print("    not in a concept: " + "; ".join(i["q"][:50] for i in out if "c" not in i))
     print(f"  last pass {len(lp_set)} questions")
+    print(f"  key words marked: {sum(1 for i in out if 'kw' in i)} of {len(out)} questions")
     print(f"  numeric (typed) questions: {sum(1 for i in out if 'num' in i)}; matching rows with stems: {sum(len(i.get('rs', {})) for i in out)}")
     print(f"  sources: {dict(Counter(i['src'] for i in out))}")
 

@@ -87,6 +87,7 @@ summary{cursor:pointer;font-weight:600}
 table{border-collapse:collapse;width:100%;font-size:15px}
 td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
 .tscroll{overflow-x:auto}
+mark.kw{background:#fff1a8;color:var(--fg);padding:0 2px;border-radius:2px;font-weight:700}
 .ans-item{border-bottom:1px solid var(--line);padding-block:12px;display:flex;flex-direction:column;gap:6px}
 .okc{color:var(--ok);font-weight:700} .badc{color:var(--bad);font-weight:700} .partc{color:var(--part);font-weight:700}
 .readme h2{margin-top:10px} .readme p,.readme li{max-width:65ch}
@@ -650,7 +651,7 @@ function renderQ() {
     <span style="flex:1"></span><button class="btn small" data-act="star" aria-pressed="${isStar(S, it.id)}">${isStar(S, it.id) ? "★ Starred" : "☆ Star"}</button>
     <button class="btn small" data-act="timer">Timer: ${S.think ? "on" : "off"}</button></div>`;
   const stem = row !== null ? it.rs[row] : it.t === "blanks" ? it.q.replace(/\{\d\}/g, "_____") : it.q;
-  h += `<div class="stem" id="stem">${esc(stem)}</div>`;
+  h += `<div class="stem" id="stem">${checked && it.kw && row === null ? markKw(esc(stem), it.kw) : esc(stem)}</div>`;
   if (it.t === "sata" && row === null && !/select all that apply/i.test(stem)) h += `<div class="small">Select all that apply.</div>`;
   if (!revealed) {
     h += `<div class="think"><span class="n" id="thinkN">${secs}</span><span style="flex:1;min-width:12em">Think first: recall the answer before the choices appear.</span><button class="btn" data-act="reveal">Show choices now</button></div>`;
@@ -709,7 +710,7 @@ function wrongLabels(it, pick, row) { // [{opt, why, misc}]
   if (row !== null) { if (pick !== it.o[row][1]) { const owner = it.o.find(r => r[1] === pick); out.push({ opt: pick, why: ex[pick] || (owner ? `${pick} goes with “${owner[0]}”.` : ""), misc: mc[pick] }); } return out; }
   if (it.t === "mc" || it.t === "fill" || it.t === "tf") { if (pick !== it.a) out.push({ opt: it.o[pick], why: ex[it.o[pick]], misc: mc[it.o[pick]] }); }
   if (it.t === "sata") (pick || []).filter(x => !it.a.includes(x)).forEach(x => out.push({ opt: it.o[x], why: ex[it.o[x]], misc: mc[it.o[x]] }));
-  if (it.t === "cloze") (pick || []).forEach((v, k) => { if (v && v !== it.o[k][1]) { const owner = it.o.find(r => r[1] === v); out.push({ opt: v, why: ex[v] || (owner ? `${v} goes with “${owner[0]}”, not “${it.o[k][0]}”.` : ""), misc: mc[v] }); } });
+  if (it.t === "cloze") { const matrix = new Set(it.o.map(r => r[1])).size < it.o.length; (pick || []).forEach((v, k) => { if (v && v !== it.o[k][1]) { const owner = it.o.find(r => r[1] === v); out.push({ opt: `${it.o[k][0]}: ${v}`, why: ex[v] || (matrix ? `“${it.o[k][0]}” is ${it.o[k][1]}, not ${v}.` : owner ? `${v} goes with “${owner[0]}”, not “${it.o[k][0]}”.` : ""), misc: mc[v] }); } }); }
   if (it.t === "blanks") (pick || []).forEach((ci, b) => { if (ci !== it.a[b] && ci !== undefined && ci !== null && ci !== "") { const o = it.o[b][ci]; out.push({ opt: o, why: ex[o], misc: mc[o] }); } });
   return out;
 }
@@ -722,6 +723,13 @@ function rightAnswerText(it, row) {
   if (it.t === "blanks") return it.a.map((a, b) => it.o[b][a]).join(" / ");
   return "";
 }
+function markKw(escStem, kw) { const k = esc(kw); const i = escStem.toLowerCase().indexOf(k.toLowerCase()); return i < 0 ? escStem : escStem.slice(0, i) + `<mark class="kw">` + escStem.slice(i, i + k.length) + `</mark>` + escStem.slice(i + k.length); }
+function quoteOpt(o) { o = String(o); return /^[“"]/.test(o) ? esc(o) : `“${esc(o)}”`; }
+function explainWrong(it, why) { // a TRUE statement picked on a "which is incorrect / needs teaching" question
+  why = why || ""; const m = why.match(/^This is correct(?: [a-z ]+)?[:.]?\s*(.*)$/s);
+  if (!m) return why; const k = it.kw ? ` the “${it.kw}”` : " this";
+  const rest = m[1] ? m[1].charAt(0).toUpperCase() + m[1].slice(1) : ""; return `It is a correct statement or action, so it is not the answer to${k} question. ${rest}`.trim();
+}
 function renderVerdict(it, pp, pick, row, a) {
   const g = a.g; const partial = !g.ok && g.sc > 0 && (it.t === "sata" || it.t === "cloze" || it.t === "blanks") && row === null;
   const cls = g.ok ? "ok" : partial ? "part" : "bad";
@@ -729,13 +737,14 @@ function renderVerdict(it, pp, pick, row, a) {
   let h = `<div class="verdict ${cls}" id="verdict"><div class="head">${head}</div>`;
   if (!g.ok) {
     if (it.num) { if (g.wrongWhy) h += `<div><span class="sect-label">Why ${esc(pick)} is wrong:</span> ${esc(g.wrongWhy)}</div>`; else h += `<div><span class="sect-label">Why ${esc(pick)} is wrong:</span> it does not match the worked setup below.</div>`; }
-    else wrongLabels(it, pick, row).forEach(w => { h += `<div><span class="sect-label">Why “${esc(w.opt)}” is wrong:</span> ${esc(w.why || "")}${w.misc ? ` <span class="small muted">(${esc(w.misc)})</span>` : ""}</div>`; });
+    else wrongLabels(it, pick, row).forEach(w => { h += `<div><span class="sect-label">Why ${quoteOpt(w.opt)} is wrong:</span> ${esc(explainWrong(it, w.why))}${w.misc ? ` <span class="small muted">(${esc(w.misc)})</span>` : ""}</div>`; });
     if (it.t === "sata" && row === null) { const miss = it.a.filter(k => !(pick || []).includes(k)); if (miss.length) h += `<div><span class="sect-label">Right ones you left out:</span> ${miss.map(k => esc(it.o[k])).join("; ")}</div>`; }
     if (it.t === "order" && row === null) h += `<div class="small">Steps in the wrong place are marked red above.</div>`;
   }
   if (g.notes && g.notes.length) h += g.notes.map(n => `<div>${esc(n)}</div>`).join("");
   h += `<div><span class="sect-label">Right answer:</span> ${esc(rightAnswerText(it, row))}</div>`;
   if (it.num && it.num.setup) h += `<div><span class="sect-label">Worked setup:</span> ${esc(it.num.setup)}</div>`;
+  if (it.kw && row === null) h += `<div><span class="sect-label">Key word:</span> “${esc(it.kw)}” (highlighted in the question). Read it first: it decides which answer is right.</div>`;
   h += `<div><span class="sect-label">The key idea:</span> ${esc(it.w)}</div></div>`;
   if (!g.ok) h += conceptCard(conceptOf(it.id));
   if (g.ok && !a.guessed) h += `<div class="row"><button class="btn primary" data-act="next">Knew it - Next</button><button class="btn" data-act="guess">I guessed</button><span class="small muted">Enter · G</span></div>`;

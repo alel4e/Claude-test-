@@ -1,0 +1,61 @@
+{
+  "title": "Peds Unit 4 Drill",
+  "eyebrow": "NUR 333 · Unit 4 exam · 65 questions · Musculoskeletal, Heme/Onc, Endocrine, Abuse, Dying child",
+  "storage_key": "nur333-peds-unit4-v1",
+  "units": [
+    "Musculoskeletal",
+    "Hematologic & oncologic",
+    "Endocrine, metabolic & genetic",
+    "Child abuse & neglect",
+    "Care of the dying child"
+  ],
+  "out": "../../dist/peds4-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-peds4.py"
+  ],
+  "explanations": [
+    "explanations-peds4.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "row_stems": [
+    "row-stems-peds4.py"
+  ],
+  "numeric": [
+    "numeric-peds4.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-peds4.py"
+  ],
+  "misconceptions": [
+    "misconceptions-peds4.py"
+  ],
+  "keywords": [
+    "keywords-peds4.py"
+  ],
+  "high_roi_units": [
+    "Musculoskeletal",
+    "Hematologic & oncologic",
+    "Endocrine, metabolic & genetic"
+  ],
+  "last_pass": [
+    "last-pass-peds4.py"
+  ],
+  "last_pass_tags": [],
+  "last_pass_note": "The key-word traps: questions where one word (first, expected, further teaching, most common, requires intervention) flips the answer, covering every subtopic on the blueprint.",
+  "guide": {
+    "title": "Peds Unit 4 Mastery Guide",
+    "parts": [
+      "guide-peds4-1-msk.html",
+      "guide-peds4-2-heme-onc.html",
+      "guide-peds4-3-endocrine.html",
+      "guide-peds4-4-abuse-dying.html"
+    ],
+    "out": "../../dist/peds4-guide.html",
+    "url": "https://claude.ai/artifact/KppBjEoH8N79U4sn4UeToF",
+    "drill_url": "https://claude.ai/artifact/5NTym34NupbqRNcj3aMFuh",
+    "links": "guide-links-peds4.py"
+  }
+}

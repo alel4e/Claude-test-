@@ -3,7 +3,7 @@ const { chromium } = require("playwright");
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true });
   const errs = []; p.on("pageerror", e => errs.push(e.message)); p.on("console", m => { if (m.type() === "error" && !/fonts|ERR_/.test(m.text())) errs.push(m.text()); });
-  await p.goto("file://" + process.cwd() + "/dist/mn3-drill-offline.html");
+  await p.goto("file://" + process.cwd() + "/" + (process.argv[2] || "dist/mn3-drill-offline.html"));
   const shot = n => p.screenshot({ path: `tests/shots/${n}.png`, fullPage: false });
   require("fs").mkdirSync("tests/shots", { recursive: true });
   await shot("01-main");
@@ -21,7 +21,7 @@ const { chromium } = require("playwright");
   }
   await p.click('[data-act="preStart"]');
   const verdicts = [];
-  for (let i = 0; i < 9; i++) { verdicts.push(await answerOne()); if (i === 0) await shot("02-verdict"); const n = await p.$('[data-act="next"]'); await n.click(); }
+  for (let i = 0; i < 40; i++) { verdicts.push(await answerOne()); if (i === 0) await shot("02-verdict"); const n = await p.$('[data-act="next"]'); await n.click(); if (await p.$("table")) break; }
   await shot("03-preresults");
   const lvl = await p.$$eval("table tr", r => r.slice(1).map(x => x.textContent.trim()));
   console.log("pre-test verdicts:", verdicts.join(" | ")); console.log("levels:", lvl);
