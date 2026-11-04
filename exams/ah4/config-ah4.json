@@ -1,0 +1,69 @@
+{
+  "title": "Adult Health Unit 4 Drill",
+  "eyebrow": "NUR 253 · Unit 4 exam · 50 questions · Liver, Thyroid & Parathyroid, HIV/AIDS, Allergies",
+  "storage_key": "nur253-ah-unit4-v1",
+  "units": [
+    "Hepatitis",
+    "Cirrhosis & liver failure",
+    "Hypothyroidism",
+    "Hyperthyroidism",
+    "Hypoparathyroidism",
+    "Hyperparathyroidism",
+    "HIV",
+    "AIDS",
+    "Allergies & anaphylaxis"
+  ],
+  "out": "../../dist/ah4-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-ah4.py"
+  ],
+  "explanations": [
+    "explanations-ah4.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "row_stems": [
+    "row-stems-ah4.py"
+  ],
+  "numeric": [
+    "numeric-ah4.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-ah4.py"
+  ],
+  "misconceptions": [
+    "misconceptions-ah4.py"
+  ],
+  "keywords": [
+    "keywords-ah4.py"
+  ],
+  "high_roi_units": [
+    "Cirrhosis & liver failure",
+    "Hypothyroidism",
+    "Hyperthyroidism",
+    "HIV",
+    "Allergies & anaphylaxis"
+  ],
+  "last_pass": [
+    "last-pass-ah4.py"
+  ],
+  "last_pass_tags": [
+    "(Jeopardy review)",
+    "(slide practice question)"
+  ],
+  "last_pass_note": "Every question from the instructor's two Jeopardy reviews and the practice questions inside your slides (Connection Checks and numbered Questions).",
+  "guide": {
+    "title": "Adult Health Unit 4 Mastery Guide",
+    "parts": [
+      "guide-ah4-1-liver.html",
+      "guide-ah4-2-thyroid.html",
+      "guide-ah4-3-immune.html"
+    ],
+    "out": "../../dist/ah4-guide.html",
+    "url": "https://claude.ai/artifact/4LWNEkgjU43mdaDj7axsA8",
+    "drill_url": "https://claude.ai/artifact/U4BGRqhnmdEjkPKr9AnG7r",
+    "links": "guide-links-ah4.py"
+  }
+}
