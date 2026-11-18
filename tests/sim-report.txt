@@ -1,61 +1,72 @@
 
 1. ANSWER POSITIONS (single-answer questions, simulated displays)
-  2330 single-answer displays across 120 sessions of 40.
-  4 options (2330 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
+  2240 single-answer displays across 120 sessions of 40.
+  4 options (2240 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
   Correct letter same as the previous question: 0 times.
-  Questions shown again: 2245; answer in the same spot as last time: 0.
-  True/false shown: 1217; longest run of identical true/false answers: 2.
+  Questions shown again: 2167; answer in the same spot as last time: 0.
+  True/false shown: 1834; longest run of identical true/false answers: 2.
 
 2. TRUE/FALSE BALANCE PER TOPIC
-  Hepatitis: 4 statements, 50% true
-  Cirrhosis & liver failure: 6 statements, 50% true
-  Hypothyroidism: 6 statements, 50% true
-  Hyperthyroidism: 6 statements, 50% true
-  Hypoparathyroidism: 2 statements, 50% true
-  Hyperparathyroidism: 2 statements, 50% true
-  HIV: 6 statements, 50% true
-  AIDS: 4 statements, 50% true
-  Allergies & anaphylaxis: 8 statements, 50% true
-  Hepatitis: longest streak of identical true/false answers in 200 sessions: 1
-  Cirrhosis & liver failure: longest streak of identical true/false answers in 200 sessions: 1
-  Hypothyroidism: longest streak of identical true/false answers in 200 sessions: 1
-  Hyperthyroidism: longest streak of identical true/false answers in 200 sessions: 1
-  Hypoparathyroidism: longest streak of identical true/false answers in 200 sessions: 1
-  Hyperparathyroidism: longest streak of identical true/false answers in 200 sessions: 1
-  HIV: longest streak of identical true/false answers in 200 sessions: 1
-  AIDS: longest streak of identical true/false answers in 200 sessions: 1
-  Allergies & anaphylaxis: longest streak of identical true/false answers in 200 sessions: 1
+  Medication math: 0 statements, NaN% true
+  IPV & trauma-informed care: 2 statements, 50% true
+  Contraception & abortion care: 8 statements, 50% true
+  Infertility & genetics: 8 statements, 50% true
+  Sexuality, anatomy & communication: 8 statements, 50% true
+  Inclusive & special populations: 4 statements, 50% true
+  Adolescent pregnancy: 2 statements, 50% true
+  Pregnancy loss & bereavement: 4 statements, 50% true
+  Prenatal & antepartum assessment: 4 statements, 50% true
+  Postpartum care & education: 4 statements, 50% true
+  Perimenopause & menopause: 4 statements, 50% true
+  STI screening & teaching: 4 statements, 50% true
+  Women's health screening: 4 statements, 50% true
+  Reproductive health conditions: 4 statements, 50% true
+  Medication math: longest streak of identical true/false answers in 200 sessions: 0
+  IPV & trauma-informed care: longest streak of identical true/false answers in 200 sessions: 1
+  Contraception & abortion care: longest streak of identical true/false answers in 200 sessions: 1
+  Infertility & genetics: longest streak of identical true/false answers in 200 sessions: 1
+  Sexuality, anatomy & communication: longest streak of identical true/false answers in 200 sessions: 1
+  Inclusive & special populations: longest streak of identical true/false answers in 200 sessions: 1
+  Adolescent pregnancy: longest streak of identical true/false answers in 200 sessions: 1
+  Pregnancy loss & bereavement: longest streak of identical true/false answers in 200 sessions: 1
+  Prenatal & antepartum assessment: longest streak of identical true/false answers in 200 sessions: 1
+  Postpartum care & education: longest streak of identical true/false answers in 200 sessions: 1
+  Perimenopause & menopause: longest streak of identical true/false answers in 200 sessions: 1
+  STI screening & teaching: longest streak of identical true/false answers in 200 sessions: 1
+  Women's health screening: longest streak of identical true/false answers in 200 sessions: 1
+  Reproductive health conditions: longest streak of identical true/false answers in 200 sessions: 1
 
 3. SESSIONS IN A ROW (single topics and all topics mixed)
-  session  1 (Hepatitis): 13 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  2 (Cirrhosis & liver failure): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  single-topic sessions use the 3 largest topics: Infertility & genetics, Contraception & abortion care, Sexuality, anatomy & communication
+  session  1 (Infertility & genetics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  2 (Contraception & abortion care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session  3 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  4 (Hypothyroidism): 20 questions, 3 from the previous session (3 high ROI, 0 consistently missed)
+  session  4 (Sexuality, anatomy & communication): 15 questions, 6 from the previous session (6 high ROI, 0 consistently missed), 2 recent fill-ins
   session  5 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  6 (Hepatitis+Cirrhosis & liver failure): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
-  session  7 (Cirrhosis & liver failure): 20 questions, 6 from the previous session (6 high ROI, 0 consistently missed)
-  session  8 (all topics): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
-  session  9 (Hypothyroidism): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 10 (Hepatitis): 13 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 11 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 12 (Cirrhosis & liver failure+Hypothyroidism): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
-  session 13 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 14 (Hepatitis): 13 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 15 (Hypothyroidism): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  6 (Infertility & genetics+Contraception & abortion care): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session  7 (Contraception & abortion care): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session  8 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  9 (Sexuality, anatomy & communication): 15 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session 10 (Infertility & genetics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 11 (all topics): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session 12 (Contraception & abortion care+Sexuality, anatomy & communication): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 13 (all topics): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
+  session 14 (Infertility & genetics): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
+  session 15 (Sexuality, anatomy & communication): 15 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session 16 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  Came back from the previous session: 13; not high ROI or consistently missed: 0.
+  Came back from the previous session: 16; not high ROI or consistently missed: 0.
   A 60-question session asks 60 distinct questions (each exactly once).
 
 4. PRE-TEST
-  27 questions: Hepatitis 3, Cirrhosis & liver failure 3, Hypothyroidism 3, Hyperthyroidism 3, Hypoparathyroidism 3, Hyperparathyroidism 3, HIV 3, AIDS 3, Allergies & anaphylaxis 3; formats tf, mc, sata, order, cloze
+  28 questions: Medication math 2, IPV & trauma-informed care 2, Contraception & abortion care 2, Infertility & genetics 2, Sexuality, anatomy & communication 2, Inclusive & special populations 2, Adolescent pregnancy 2, Pregnancy loss & bereavement 2, Prenatal & antepartum assessment 2, Postpartum care & education 2, Perimenopause & menopause 2, STI screening & teaching 2, Women's health screening 2, Reproductive health conditions 2; formats tf, mc, cloze, sata
   Last-pass questions in the pre-test: 0
   Same topic twice in a row: 0
-  Ran all 27; levels saved: Hepatitis 67% Okay, Cirrhosis & liver failure 67% Okay, Hypothyroidism 100% Strong, Hyperthyroidism 50% Weak, Hypoparathyroidism 83% Strong, Hyperparathyroidism 67% Okay, HIV 100% Strong, AIDS 67% Okay, Allergies & anaphylaxis 50% Weak
+  Ran all 28; levels saved: Medication math 100% Strong, IPV & trauma-informed care 100% Strong, Contraception & abortion care 100% Strong, Infertility & genetics 100% Strong, Sexuality, anatomy & communication 50% Weak, Inclusive & special populations 25% Weak, Adolescent pregnancy 100% Strong, Pregnancy loss & bereavement 0% Weak, Prenatal & antepartum assessment 50% Weak, Postpartum care & education 100% Strong, Perimenopause & menopause 100% Strong, STI screening & teaching 100% Strong, Women's health screening 100% Strong, Reproductive health conditions 100% Strong
   200 random pre-tests: 0 last-pass questions, 0 topic repeats.
 
 5. TIMED MIXED PLANS (with saved history and misses)
-  30 min at 50 s/question: 36 questions. Weak topic(s): AIDS, Hypothyroidism. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
-  45 min at 50 s/question: 54 questions. Weak topic(s): AIDS, Hypothyroidism. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
+  30 min at 50 s/question: 36 questions. Weak topic(s): Pregnancy loss & bereavement, Women's health screening, Contraception & abortion care. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
+  45 min at 50 s/question: 54 questions. Weak topic(s): Pregnancy loss & bereavement, Women's health screening, Contraception & abortion care. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
 
 6. DEVICE MERGE
   Newest answer wins per question; stars go by toggle time: OK

@@ -1,0 +1,71 @@
+{
+  "title": "Mother-Baby Unit 4 Drill",
+  "eyebrow": "NUR 343 · Unit 4 exam · 50 questions · Women's Health, Special Needs, Sexuality & Family Planning",
+  "storage_key": "nur343-mb-unit4-v1",
+  "units": [
+    "Medication math",
+    "IPV & trauma-informed care",
+    "Contraception & abortion care",
+    "Infertility & genetics",
+    "Sexuality, anatomy & communication",
+    "Inclusive & special populations",
+    "Adolescent pregnancy",
+    "Pregnancy loss & bereavement",
+    "Prenatal & antepartum assessment",
+    "Postpartum care & education",
+    "Perimenopause & menopause",
+    "STI screening & teaching",
+    "Women's health screening",
+    "Reproductive health conditions"
+  ],
+  "out": "../../dist/mb4-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-mb4.py"
+  ],
+  "explanations": [
+    "explanations-mb4.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "row_stems": [
+    "row-stems-mb4.py"
+  ],
+  "numeric": [
+    "numeric-mb4.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-mb4.py"
+  ],
+  "misconceptions": [
+    "misconceptions-mb4.py"
+  ],
+  "keywords": [
+    "keywords-mb4.py"
+  ],
+  "high_roi_units": [
+    "Infertility & genetics",
+    "Contraception & abortion care",
+    "Sexuality, anatomy & communication",
+    "Inclusive & special populations",
+    "STI screening & teaching"
+  ],
+  "last_pass": [
+    "last-pass-mb4.py"
+  ],
+  "last_pass_tags": [],
+  "last_pass_note": "Every question from the instructor's Test 4 practice quiz and the practice questions inside your slides.",
+  "guide": {
+    "title": "Mother-Baby Unit 4 Mastery Guide",
+    "parts": [
+      "guide-mb4-1-womens-health.html",
+      "guide-mb4-2-special-needs.html",
+      "guide-mb4-3-family-planning.html"
+    ],
+    "out": "../../dist/mb4-guide.html",
+    "url": "https://claude.ai/artifact/KabsnouQbmMaVmQhbid6be",
+    "drill_url": "https://claude.ai/artifact/KaeYuJDmy4Y4GfacAA2Rbs",
+    "links": "guide-links-mb4.py"
+  }
+}

@@ -53,7 +53,11 @@ U.forEach((u, k) => { const tf = EXAM.items.filter(i => i.u === k && i.t === "tf
 // ---------- 3. repeats between sessions ----------
 log("\n3. SESSIONS IN A ROW (single topics and all topics mixed)");
 {
-  const S = api.newState(); const plan = [[0], [1], ALL, [2], ALL, [0, 1], [1], ALL, [2], [0], ALL, [1, 2], ALL, [0], [2], ALL];
+  const S = api.newState();
+  // Use the three largest topics: a topic with fewer questions than a session must refill with recent ones.
+  const big = U.map((_, k) => k).sort((a, b) => EXAM.items.filter(i => i.u === b).length - EXAM.items.filter(i => i.u === a).length).slice(0, 3);
+  const [t0, t1, t2] = big; log(`  single-topic sessions use the 3 largest topics: ${big.map(k => U[k]).join(", ")}`);
+  const plan = [[t0], [t1], ALL, [t2], ALL, [t0, t1], [t1], ALL, [t2], [t0], ALL, [t1, t2], ALL, [t0], [t2], ALL];
   let prev = new Set(), totalBack = 0, bad = 0;
   plan.forEach((units, n) => {
     const b = api.buildLimited(S, units, 20, NOW); const back = b.ids.filter(id => prev.has(id));
@@ -84,6 +88,7 @@ log("\n4. PRE-TEST");
 // ---------- 5. timed plans ----------
 log("\n5. TIMED MIXED PLANS (with saved history and misses)");
 {
+  seed = 12345; // each section starts from the same random state, so sections do not affect each other
   const S = api.newState();
   // history: weak in High-risk OB, okay in Intrapartum, strong in Antepartum
   const okBy = U.map((_, k) => [0.9, 0.7, 0.45, 0.85, 0.75][k % 5]);
