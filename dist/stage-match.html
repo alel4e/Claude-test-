@@ -54,6 +54,11 @@ button,select,input{font:inherit;color:inherit}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .cat{justify-self:center;font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
 .stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.stages.m8{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tl{display:grid;gap:10px}
+.tl h3{font-size:1rem;margin-bottom:4px}
+.tl ul{margin:0;padding-left:20px}
+.tl li{margin-bottom:3px}
 .stage{border:2px solid transparent;border-radius:14px;padding:12px 6px;cursor:pointer;font-weight:800;display:grid;gap:2px;justify-items:center;text-align:center;min-height:78px}
 .stage small{font-weight:700;font-size:.74rem;opacity:.85}
 .stage .k{font-size:.7rem;opacity:.6}
@@ -74,15 +79,15 @@ th{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.
 .pair.matched{border-color:var(--good);background:var(--good-soft);cursor:default;opacity:.75}
 .pair.wrongf{border-color:var(--bad);background:var(--bad-soft);animation:shake .3s}
 .legend{display:flex;gap:6px;flex-wrap:wrap}
-@media (max-width:560px){.stages{grid-template-columns:repeat(3,minmax(0,1fr))}.deal .txt{font-size:1.12rem}.cols{gap:8px}.pair{font-size:.9rem;padding:10px}}
+@media (max-width:560px){.stages{grid-template-columns:repeat(3,minmax(0,1fr))}.stages.m8{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{min-height:64px}.deal .txt{font-size:1.12rem}.cols{gap:8px}.pair{font-size:.9rem;padding:10px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
 <div class="wrap">
   <div class="top">
     <h1>Stage Match</h1>
-    <div class="tabs" role="group" aria-label="Game mode"><button id="mSort" aria-pressed="true">Sort by stage</button><button id="mPairs" aria-pressed="false">Theory pairs</button></div>
-    <p>NUR 333 developmental stages, from your Concepts, Health Promotion and Hospitalized Child outlines and the Dying Child slides.</p>
+    <div class="tabs" role="group" aria-label="Game mode"><button id="mMonth" aria-pressed="false">By month</button><button id="mSort" aria-pressed="true">By stage</button><button id="mPairs" aria-pressed="false">Pairs</button></div>
+    <p>NUR 333 developmental milestones by month and by stage, from your Concepts, Health Promotion and Hospitalized Child outlines and the Dying Child slides.</p>
   </div>
   <div id="app"></div>
 </div>
@@ -154,6 +159,68 @@ const CARDS = [
  ["Knows death is permanent; curious about the body after death", 3, "Concept of death", "School-age: by 8-10 years; may have death anxiety.", DC],
  ["Feels invincible; worries about hair loss and losing friends", 4, "Concept of death", "Adolescent: hard to accept own death; may show anger.", DC],
 ];
+
+const MONTHS = [["Birth–1 mo","newborn"],["2–3 mo","infant"],["4–6 mo","infant"],["6–8 mo","infant"],["8–10 mo","infant"],["10–12 mo","infant"],["1–2 yr","toddler"],["2–3 yr","toddler"]];
+const MCLS = i => i < 6 ? "st0" : "st1";
+// Every infant and toddler milestone in the Concepts outline, in the outline's own month band. [text, band, type, why, source]
+const MCARDS = [
+ ["Opens fingers slightly at rest", 0, "Fine motor", "Birth to 1 month.", CO],
+ ["Arms and legs move together", 0, "Gross motor", "Birth to 1 month.", CO],
+ ["Holds chin up when lying on stomach", 0, "Gross motor", "Birth to 1 month. (By 2-3 months the head AND chest come up.)", CO],
+ ["Opens and closes hands to grasp a toy, like holding a rattle", 1, "Fine motor", "2-3 months.", CO],
+ ["Eyes follow objects to midline", 1, "Senses & language", "2-3 months.", CO],
+ ["Blows bubbles and raspberries", 1, "Senses & language", "2-3 months.", CO],
+ ["Turns from side to back and returns", 1, "Gross motor", "2-3 months. Rolling from abdomen to back comes at 4 months.", CO],
+ ["Turns head to look for sounds", 1, "Senses & language", "2-3 months. (Responding well to sounds and to own name is 6-8 months.)", CO],
+ ["Holds head and chest up and supports weight on arms when prone", 1, "Gross motor", "2-3 months. (Newborn: chin only.)", CO],
+ ["Stretches legs out and kicks on stomach or back", 1, "Gross motor", "2-3 months.", CO],
+ ["Holds own bottle", 2, "Fine motor", "4-6 months.", CO],
+ ["Manipulates objects", 2, "Fine motor", "4-6 months. Transferring hand to hand comes at 6-8 months.", CO],
+ ["No head lag when pulled to sitting; holds head steady", 2, "Gross motor", "4-6 months.", CO],
+ ["Supports some weight when held standing", 2, "Gross motor", "4-6 months. Bouncing on legs when held up is 6-8 months.", CO],
+ ["Rolls from abdomen to back", 2, "Gross motor", "At 4 months (front to back comes first).", CO],
+ ["Rolls from back to abdomen", 2, "Gross motor", "At 6 months; the outline lists it in the 4-6 month band.", CO],
+ ["Sits WITH support", 2, "Gross motor", "By 6 months. Sitting WITHOUT support is 7-8 months.", CO],
+ ["Transfers objects from one hand to the other", 3, "Fine motor", "6-8 months.", CO],
+ ["Bounces on legs when held up", 3, "Gross motor", "6-8 months.", CO],
+ ["Responds well to sounds", 3, "Senses & language", "6-8 months.", CO],
+ ["Recognizes and responds to own name", 3, "Senses & language", "6-8 months.", CO],
+ ["Sits WITHOUT support", 3, "Gross motor", "By 7-8 months.", CO],
+ ["Uses a pincer grasp well to pick up small objects", 4, "Fine motor", "8-10 months.", CO],
+ ["Crawls or creeps", 4, "Gross motor", "8-10 months.", CO],
+ ["Says mama, dada and one other word", 4, "Senses & language", "8-10 months. Several words come at 10-12 months.", CO],
+ ["Pulls self to standing", 4, "Gross motor", "By 9-10 months. Standing ALONE is 10-12 months.", CO],
+ ["Places objects in a container through holes", 5, "Fine motor", "10-12 months.", CO],
+ ["Stands alone", 5, "Gross motor", "10-12 months.", CO],
+ ["Sits down from standing", 5, "Gross motor", "10-12 months.", CO],
+ ["Walks holding on to furniture", 5, "Gross motor", "10-12 months (the outline calls it creeping).", CO],
+ ["Holds a pencil or crayon and marks on paper", 5, "Fine motor", "10-12 months. Scribbling is 1-2 years.", CO],
+ ["Speaks several words", 5, "Senses & language", "10-12 months.", CO],
+ ["Walks with ease", 6, "Gross motor", "1-2 years; walks up and down stairs a few months later.", CO],
+ ["Scribbles on paper", 6, "Fine motor", "1-2 years. Drawing a circle is by age 3.", CO],
+ ["Undresses self", 6, "Fine motor", "1-2 years. Dressing AND undressing is by age 3.", CO],
+ ["Throws a ball", 6, "Gross motor", "1-2 years. Overhand throw is by age 4 (preschool).", CO],
+ ["Likes push-pull toys", 6, "Gross motor", "1-2 years.", CO],
+ ["Starts with 4-6 words", 6, "Senses & language", "Start of the 1-2 year period.", CO],
+ ["Uses 15-20 words", 6, "Senses & language", "At 18 months.", CO],
+ ["Runs and jumps", 6, "Gross motor", "By age 2.", CO],
+ ["Builds a tower of 4 blocks", 6, "Fine motor", "By age 2.", CO],
+ ["Learns to pour", 7, "Fine motor", "2-3 years.", CO],
+ ["Kicks a ball", 7, "Gross motor", "2-3 years.", CO],
+ ["Draws a circle and other shapes", 7, "Fine motor", "By age 3.", CO],
+ ["Dresses and undresses self", 7, "Fine motor", "By age 3.", CO],
+ ["500-900 words; short noun + verb sentences", 7, "Senses & language", "By age 3.", CO],
+];
+const MCATS = ["Gross motor", "Fine motor", "Senses & language"];
+// Exact-month facts; key groups answers that are the same age so a round never shows two identical answers.
+const EXACT = [
+ ["Rolls abdomen to back", "4 months", 4, CO], ["Rolls back to abdomen", "6 months", 6, CO], ["Sits with support", "By 6 months", 6, CO],
+ ["Sits without support", "7-8 months", 7, CO], ["Object permanence (peek-a-boo)", "8-9 months", 8, CO], ["Pulls to standing", "9-10 months", 9, CO],
+ ["Uses 15-20 words", "18 months", 18, CO], ["Stranger anxiety begins", "6 months", 6, HO], ["Weight doubles", "By 6 months", 6, HP],
+ ["Weight triples", "By 1 year", 12, HP], ["First 2 front teeth", "Around 6 months", 6, HP], ["First dentist visit", "By 1 year", 12, HP],
+ ["Runs, jumps, tower of 4 blocks", "By 2 years", 24, CO], ["20 teeth", "By 2 years", 24, HP], ["500-900 words, short sentences", "By 3 years", 36, CO],
+ ["Starts with 4-6 words", "1 year", 12, CO], ["Holds chin up on stomach", "Birth-1 month", 0, CO], ["Blows bubbles, turns head to sounds", "2-3 months", 2, CO],
+];
 const CATS = ["Milestones","Theories","Hospital","Health visit","Safety","Concept of death"];
 const PAIRS = {
   "Erikson": { src: CO, p: [["Infant","Trust vs mistrust"],["Toddler","Autonomy vs shame and doubt"],["Preschool","Initiative vs guilt"],["School-age","Industry vs inferiority"],["Adolescent","Identity vs role confusion"]] },
@@ -168,43 +235,56 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 const store = { get(k, d) { try { const v = localStorage.getItem("stagematch-" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("stagematch-" + k, JSON.stringify(v)); } catch (e) {} } };
 const fmt = ms => { const s = Math.round(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
 
-let mode = "sort", G = null, tick = null;
-function setMode(m) { mode = m; $("#mSort").setAttribute("aria-pressed", m === "sort"); $("#mPairs").setAttribute("aria-pressed", m === "pairs"); clearInterval(tick); G = null; m === "sort" ? sortSetup() : pairsSetup(); }
-$("#mSort").onclick = () => setMode("sort"); $("#mPairs").onclick = () => setMode("pairs");
+let mode = "month", G = null, tick = null;
+const DECK = {
+  stage: { B: STAGES, cls: i => "st" + i, cards: CARDS, cats: CATS, grid: "", title: "Sort each card into its stage", blurb: "A card shows a milestone, theory stage, hospital reaction, visit approach, safety tip or concept of death. Tap the stage it belongs to, or press 1-5." },
+  month: { B: MONTHS, cls: MCLS, cards: MCARDS, cats: MCATS, grid: "m8", title: "Sort each milestone into its month range", blurb: "Every infant and toddler milestone from your Concepts outline, in the outline's own month bands. Tap the range, or press 1-8." },
+};
+function setMode(m) { mode = m; ["Month", "Sort", "Pairs"].forEach(k => $("#m" + k).setAttribute("aria-pressed", ({ Month: "month", Sort: "stage", Pairs: "pairs" })[k] === m)); clearInterval(tick); G = null; m === "pairs" ? pairsSetup() : sortSetup(); }
+$("#mMonth").onclick = () => setMode("month"); $("#mSort").onclick = () => setMode("stage"); $("#mPairs").onclick = () => setMode("pairs");
 
-/* ---------- sort by stage ---------- */
+/* ---------- sorting (by month or by stage) ---------- */
 function sortSetup() {
-  const picked = store.get("cats", CATS), size = store.get("size", 12), best = store.get("bestSort", null);
+  const D = DECK[mode], k = mode, picked = store.get(k + "-cats", D.cats), size = store.get(k + "-size", 12), best = store.get(k + "-best", null);
   $("#app").innerHTML = `<div class="card" style="display:grid;gap:14px">
-    <div><h2 style="font-size:1.25rem">Sort each card into its stage</h2><p class="muted small" style="margin:4px 0 0">A card shows a milestone, theory stage, hospital reaction, visit approach, safety tip or concept of death. Tap the stage it belongs to, or press 1-5.</p></div>
-    <div class="legend">${STAGES.map((s, i) => `<span class="tag st${i}">${i + 1} · ${s[0]} <span style="opacity:.75">${s[1]}</span></span>`).join("")}</div>
-    <div><div class="small" style="font-weight:800;margin-bottom:6px">Card types</div><div class="row">${CATS.map(c => `<button class="chipbtn" data-cat="${esc(c)}" aria-pressed="${picked.includes(c)}">${esc(c)} <span class="muted">${CARDS.filter(x => x[2] === c).length}</span></button>`).join("")}</div></div>
+    <div><h2 style="font-size:1.25rem">${D.title}</h2><p class="muted small" style="margin:4px 0 0">${D.blurb}</p></div>
+    <div class="legend">${D.B.map((s, i) => `<span class="tag ${D.cls(i)}">${i + 1} · ${s[0]}${mode === "stage" ? ` <span style="opacity:.75">${s[1]}</span>` : ""}</span>`).join("")}</div>
+    <div><div class="small" style="font-weight:800;margin-bottom:6px">Card types</div><div class="row">${D.cats.map(c => `<button class="chipbtn" data-cat="${esc(c)}" aria-pressed="${picked.includes(c)}">${esc(c)} <span class="muted">${D.cards.filter(x => x[2] === c).length}</span></button>`).join("")}</div></div>
     <div class="row"><span class="small" style="font-weight:800">Cards per round</span>${[12, 20, "All"].map(n => `<button class="chipbtn" data-size="${n}" aria-pressed="${String(size) === String(n)}">${n}</button>`).join("")}</div>
-    <div class="row between"><button class="btn primary" id="go">Deal the cards</button><span class="small muted">${best ? `Best round: ${best.pct}% (${best.of} cards)` : "No rounds played yet"}</span></div></div>`;
-  document.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on); store.set("cats", [...document.querySelectorAll("[data-cat]")].filter(x => x.getAttribute("aria-pressed") === "true").map(x => x.dataset.cat)); });
-  document.querySelectorAll("[data-size]").forEach(b => b.onclick = () => { document.querySelectorAll("[data-size]").forEach(x => x.setAttribute("aria-pressed", x === b)); store.set("size", b.dataset.size === "All" ? "All" : +b.dataset.size); });
-  $("#go").onclick = () => { const cats = store.get("cats", CATS); const pool = CARDS.filter(c => cats.includes(c[2])); if (!pool.length) return; const n = store.get("size", 12); startSort(shuffle(pool).slice(0, n === "All" ? pool.length : n)); };
+    <div class="row between"><div class="row"><button class="btn primary" id="go">Deal the cards</button>${mode === "month" ? `<button class="btn" id="study">Study the month list first</button>` : ""}</div><span class="small muted">${best ? `Best round: ${best.pct}% (${best.of} cards)` : "No rounds played yet"}</span></div></div>`;
+  document.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); store.set(k + "-cats", [...document.querySelectorAll("[data-cat]")].filter(x => x.getAttribute("aria-pressed") === "true").map(x => x.dataset.cat)); });
+  document.querySelectorAll("[data-size]").forEach(b => b.onclick = () => { document.querySelectorAll("[data-size]").forEach(x => x.setAttribute("aria-pressed", x === b)); store.set(k + "-size", b.dataset.size === "All" ? "All" : +b.dataset.size); });
+  $("#go").onclick = () => { const cats = store.get(k + "-cats", D.cats); const pool = D.cards.filter(c => cats.includes(c[2])); if (!pool.length) return; const n = store.get(k + "-size", 12); startSort(shuffle(pool).slice(0, n === "All" ? pool.length : n)); };
+  const st = $("#study"); if (st) st.onclick = studyMonths;
+}
+function studyMonths() {
+  const extra = { 2: ["Stranger anxiety begins at 6 months (Hospitalized Child outline)", "Weight doubles by 6 months (Health Promotion outline)", "First 2 front teeth around 6 months (Health Promotion outline)"],
+    4: ["Object permanence around 8-9 months: peek-a-boo (Concepts outline, Piaget)"], 5: ["Weight triples and first dentist visit by 1 year (Health Promotion outline)"], 6: ["20 teeth by 2 years (Health Promotion outline)"] };
+  $("#app").innerHTML = `<div class="card tl"><div class="row between"><h2 style="font-size:1.25rem">Milestones by month</h2><button class="btn primary" id="go2">Play this deck</button></div>
+    <p class="muted small" style="margin:0">Straight from the Concepts outline. Look for the pairs that trip people up: chin up (newborn) vs head and chest up (2-3 mo); sits with support (by 6 mo) vs without (7-8 mo); pulls to stand (9-10 mo) vs stands alone (10-12 mo); mama/dada (8-10 mo) vs several words (10-12 mo).</p>
+    ${MONTHS.map((m, i) => `<div><h3><span class="tag ${MCLS(i)}">${m[0]}</span></h3><ul>${MCARDS.filter(c => c[1] === i).map(c => `<li>${esc(c[0])}${/^(By|At)/.test(c[3]) ? ` <span class="muted small">(${esc(c[3].split(/[.;(]/)[0].trim())})</span>` : ""}</li>`).join("")}${(extra[i] || []).map(x => `<li class="muted">${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+  $("#go2").onclick = () => startSort(shuffle(MCARDS).slice(0, 12));
 }
 function startSort(cards) {
-  G = { cards, i: 0, right: 0, streak: 0, bestStreak: 0, missed: [], t0: Date.now(), answered: false, pick: null };
+  G = { D: DECK[mode], k: mode, cards, i: 0, right: 0, streak: 0, bestStreak: 0, missed: [], t0: Date.now(), answered: false, pick: null };
   clearInterval(tick); tick = setInterval(() => { const t = $("#time"); if (t && G) t.textContent = fmt(Date.now() - G.t0); }, 500);
   drawSort();
 }
 function drawSort() {
-  const c = G.cards[G.i], a = G.answered, ok = a && G.pick === c[1];
+  const D = G.D, c = G.cards[G.i], a = G.answered, ok = a && G.pick === c[1], B = D.B;
   $("#app").innerHTML = `<div class="card" style="display:grid;gap:12px">
     <div class="row between hud"><span>Card <b>${G.i + 1}</b>/${G.cards.length}</span><span>Right <b>${G.right}</b></span><span>Streak <b>${G.streak}</b></span><span>Time <b id="time">${fmt(Date.now() - G.t0)}</b></span></div>
     <div class="bar"><i style="width:${100 * (G.i + (a ? 1 : 0)) / G.cards.length}%"></i></div>
     <div class="deal ${a ? (ok ? "ok" : "no") : ""}" aria-live="polite"><span class="cat">${esc(c[2])}</span><div class="txt">${esc(c[0])}</div></div>
-    <div class="stages">${STAGES.map((s, i) => `<button class="stage st${i} ${a && i === c[1] ? "right" : ""} ${a && i === G.pick && !ok ? "picked" : ""}" data-s="${i}" ${a ? "disabled" : ""}>${s[0]}<small>${s[1]}</small><span class="k">${i + 1}</span></button>`).join("")}</div>
-    ${a ? `<div class="fb"><b>${ok ? "Yes, " + STAGES[c[1]][0] + "." : "It's " + STAGES[c[1]][0] + " (" + STAGES[c[1]][1] + ")."}</b><span>${esc(c[3])}</span><span class="small muted">Source: ${esc(c[4])}</span></div>
+    <div class="stages ${D.grid}">${B.map((s, i) => `<button class="stage ${D.cls(i)} ${a && i === c[1] ? "right" : ""} ${a && i === G.pick && !ok ? "picked" : ""}" data-s="${i}" ${a ? "disabled" : ""}>${s[0]}<small>${s[1]}</small><span class="k">${i + 1}</span></button>`).join("")}</div>
+    ${a ? `<div class="fb"><b>${ok ? "Yes: " + B[c[1]][0] + "." : "It's " + B[c[1]][0] + "."}</b><span>${esc(c[3])}</span><span class="small muted">Source: ${esc(c[4])}</span></div>
       <div class="row between"><button class="btn ghost" id="quit">End round</button><button class="btn primary" id="next">${G.i < G.cards.length - 1 ? "Next card" : "See results"} ⏎</button></div>` : `<div class="row"><button class="btn ghost" id="quit">End round</button></div>`}</div>`;
   document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => answerSort(+b.dataset.s));
   const n = $("#next"); if (n) { n.onclick = nextSort; n.focus(); }
   $("#quit").onclick = endSort;
 }
 function answerSort(s) {
-  if (!G || G.answered) return;
+  if (!G || G.answered || !G.D) return;
   const c = G.cards[G.i]; G.answered = true; G.pick = s;
   if (s === c[1]) { G.right++; G.streak++; G.bestStreak = Math.max(G.bestStreak, G.streak); } else { G.streak = 0; G.missed.push(c); }
   drawSort();
@@ -212,14 +292,14 @@ function answerSort(s) {
 function nextSort() { if (!G.answered) return; if (G.i < G.cards.length - 1) { G.i++; G.answered = false; G.pick = null; drawSort(); } else endSort(); }
 function endSort() {
   clearInterval(tick);
-  const done = G.i + (G.answered ? 1 : 0), pct = done ? Math.round(100 * G.right / done) : 0, ms = Date.now() - G.t0;
-  const best = store.get("bestSort", null); let newBest = false;
-  if (done >= 10 && (!best || pct > best.pct)) { store.set("bestSort", { pct, of: done }); newBest = true; }
+  const D = G.D, done = G.i + (G.answered ? 1 : 0), pct = done ? Math.round(100 * G.right / done) : 0, ms = Date.now() - G.t0;
+  const best = store.get(G.k + "-best", null); let newBest = false;
+  if (done >= 10 && (!best || pct > best.pct)) { store.set(G.k + "-best", { pct, of: done }); newBest = true; }
   const missed = G.missed;
   $("#app").innerHTML = `<div class="card done"><span class="muted small" style="font-weight:800">ROUND OVER</span><div class="big">${G.right}/${done}</div>
     <p style="margin:0">${pct}% · ${fmt(ms)} · best streak ${G.bestStreak}${newBest ? " · new best!" : ""}</p>
     <div class="row" style="justify-content:center">${missed.length ? `<button class="btn primary" id="again">Replay the ${missed.length} I missed</button>` : ""}<button class="btn" id="new">New round</button></div></div>
-    ${missed.length ? `<div class="card"><h3 style="margin-bottom:8px">Review your misses</h3><div style="overflow-x:auto"><table><tr><th>Card</th><th>Stage</th></tr>${missed.map(c => `<tr><td>${esc(c[0])}<div class="small muted">${esc(c[3])}</div></td><td><span class="tag st${c[1]}">${STAGES[c[1]][0]}</span></td></tr>`).join("")}</table></div></div>` : ""}`;
+    ${missed.length ? `<div class="card"><h3 style="margin-bottom:8px">Review your misses</h3><div style="overflow-x:auto"><table><tr><th>Card</th><th>Answer</th></tr>${missed.map(c => `<tr><td>${esc(c[0])}<div class="small muted">${esc(c[3])}</div></td><td><span class="tag ${D.cls(c[1])}">${D.B[c[1]][0]}</span></td></tr>`).join("")}</table></div></div>` : ""}`;
   const ag = $("#again"); if (ag) ag.onclick = () => startSort(shuffle(missed));
   $("#new").onclick = sortSetup;
   G = null;
@@ -230,12 +310,16 @@ function pairsSetup() {
   const bests = store.get("bestPairs", {});
   $("#app").innerHTML = `<div class="card" style="display:grid;gap:14px"><div><h2 style="font-size:1.25rem">Connect the pairs</h2><p class="muted small" style="margin:4px 0 0">Tap an item on the left, then its match on the right. Fewest mistakes and fastest time win.</p></div>
     <div style="display:grid;gap:8px">${Object.keys(PAIRS).map(k => `<button class="btn" data-deck="${esc(k)}" style="text-align:left;display:flex;justify-content:space-between;gap:8px"><span>${esc(k)} <span class="muted small">${PAIRS[k].p.length} pairs</span></span><span class="small muted">${bests[k] ? `best ${fmt(bests[k].ms)}, ${bests[k].miss} miss${bests[k].miss === 1 ? "" : "es"}` : ""}</span></button>`).join("")}
+    <button class="btn primary" data-deck="__exact">Exact months: 6 random milestone ↔ month pairs</button>
+    <button class="btn primary" data-deck="__bands">Infant month bands: one milestone for each band</button>
     <button class="btn primary" data-deck="__mix">Mixed: 6 random pairs from every deck</button></div></div>`;
   document.querySelectorAll("[data-deck]").forEach(b => b.onclick = () => startPairs(b.dataset.deck));
 }
 function startPairs(deck) {
   let list;
-  if (deck === "__mix") list = shuffle(Object.entries(PAIRS).flatMap(([k, d]) => d.p.map(p => [p[0], p[1], k]))).filter((p, i, a) => a.findIndex(q => q[0] === p[0] || q[1] === p[1]) === i).slice(0, 6);
+  if (deck === "__exact") { const seen = new Set(); list = shuffle(EXACT).filter(e => !seen.has(e[2]) && seen.add(e[2])).slice(0, 6).map(e => [e[0], e[1], "Exact months"]); }
+  else if (deck === "__bands") list = MONTHS.slice(0, 6).map((m, i) => { const c = shuffle(MCARDS.filter(x => x[1] === i))[0]; return [c[0], m[0], "Month bands"]; });
+  else if (deck === "__mix") list = shuffle(Object.entries(PAIRS).flatMap(([k, d]) => d.p.map(p => [p[0], p[1], k]))).filter((p, i, a) => a.findIndex(q => q[0] === p[0] || q[1] === p[1]) === i).slice(0, 6);
   else list = PAIRS[deck].p.map(p => [p[0], p[1], deck]);
   G = { deck, list, left: shuffle(list.map((p, i) => i)), right: shuffle(list.map((p, i) => i)), done: new Set(), sel: null, miss: 0, t0: Date.now(), flash: null };
   clearInterval(tick); tick = setInterval(() => { const t = $("#time"); if (t && G) t.textContent = fmt(Date.now() - G.t0); }, 500);
@@ -244,10 +328,10 @@ function startPairs(deck) {
 function drawPairs() {
   const label = i => G.deck === "__mix" ? `${esc(G.list[i][0])} <span class="small muted">(${esc(G.list[i][2])})</span>` : esc(G.list[i][0]);
   $("#app").innerHTML = `<div class="card" style="display:grid;gap:12px">
-    <div class="row between hud"><span>${esc(G.deck === "__mix" ? "Mixed" : G.deck)}</span><span>Matched <b>${G.done.size}</b>/${G.list.length}</span><span>Misses <b>${G.miss}</b></span><span>Time <b id="time">${fmt(Date.now() - G.t0)}</b></span></div>
+    <div class="row between hud"><span>${esc({ __mix: "Mixed", __exact: "Exact months", __bands: "Month bands" }[G.deck] || G.deck)}</span><span>Matched <b>${G.done.size}</b>/${G.list.length}</span><span>Misses <b>${G.miss}</b></span><span>Time <b id="time">${fmt(Date.now() - G.t0)}</b></span></div>
     <div class="cols"><div>${G.left.map(i => `<button class="pair ${G.done.has(i) ? "matched" : ""} ${G.sel === i ? "sel" : ""} ${G.flash && G.flash[0] === i ? "wrongf" : ""}" data-l="${i}" ${G.done.has(i) ? "disabled" : ""}>${label(i)}</button>`).join("")}</div>
     <div>${G.right.map(i => `<button class="pair ${G.done.has(i) ? "matched" : ""} ${G.flash && G.flash[1] === i ? "wrongf" : ""}" data-r="${i}" ${G.done.has(i) ? "disabled" : ""}>${esc(G.list[i][1])}</button>`).join("")}</div></div>
-    <div class="row between"><button class="btn ghost" id="back">Choose another deck</button><span class="small muted">Source: ${esc(G.deck === "__mix" ? "Concepts outline; Dying Child slides" : PAIRS[G.deck].src)}</span></div></div>`;
+    <div class="row between"><button class="btn ghost" id="back">Choose another deck</button><span class="small muted">Source: ${esc(PAIRS[G.deck] ? PAIRS[G.deck].src : G.deck === "__mix" ? "Concepts outline; Dying Child slides" : "Concepts, Health Promotion and Hospitalized Child outlines")}</span></div></div>`;
   G.flash = null;
   document.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { G.sel = +b.dataset.l; drawPairs(); });
   document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
@@ -261,7 +345,7 @@ function drawPairs() {
 }
 function endPairs() {
   clearInterval(tick);
-  const ms = Date.now() - G.t0, bests = store.get("bestPairs", {}), k = G.deck === "__mix" ? null : G.deck;
+  const ms = Date.now() - G.t0, bests = store.get("bestPairs", {}), k = G.deck === "__mix" || G.deck === "__exact" || G.deck === "__bands" ? null : G.deck;
   let nb = false;
   if (k && (!bests[k] || G.miss < bests[k].miss || (G.miss === bests[k].miss && ms < bests[k].ms))) { bests[k] = { ms, miss: G.miss }; store.set("bestPairs", bests); nb = true; }
   const deck = G.deck, list = G.list;
@@ -273,10 +357,10 @@ function endPairs() {
 
 /* ---------- keys ---------- */
 document.addEventListener("keydown", e => {
-  if (mode !== "sort" || !G || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (mode === "pairs" || !G || !G.D || e.ctrlKey || e.metaKey || e.altKey) return;
   const n = parseInt(e.key, 10);
-  if (n >= 1 && n <= 5 && !G.answered) { e.preventDefault(); answerSort(n - 1); }
+  if (n >= 1 && n <= G.D.B.length && !G.answered) { e.preventDefault(); answerSort(n - 1); }
   else if ((e.key === "Enter" || e.key === " ") && G.answered && document.activeElement.id !== "quit") { e.preventDefault(); nextSort(); }
 });
-sortSetup();
+setMode("month");
 </script>
