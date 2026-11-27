@@ -1,0 +1,282 @@
+<title>Stage Match</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: one centered play column (max 760px); a deal card on top, five stage buttons below it; pairs mode uses two tap columns. */
+:root{
+  --bg:#f3f7fb; --surface:#ffffff; --surface2:#eaf1f7; --ink:#1b2838; --muted:#566779; --line:#d6e1ea;
+  --accent:#0b8a7c; --accent-soft:#d7f2ee;
+  --s0:#2471d8; --s0-soft:#dce9fb; --s1:#a86f00; --s1-soft:#fff0c7; --s2:#d2463a; --s2-soft:#fde2de;
+  --s3:#0b8a7c; --s3-soft:#d7f2ee; --s4:#6a4fc9; --s4-soft:#ebe5fb;
+  --good:#12804c; --good-soft:#dcf3e6; --bad:#c23527; --bad-soft:#fbe2df;
+  --display:"Fredoka","Trebuchet MS",system-ui,sans-serif; --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e161f; --surface:#16212c; --surface2:#1d2b38; --ink:#e7eef6; --muted:#9fb0c2; --line:#2a3a49;
+  --accent:#36c4b2; --accent-soft:#123a36;
+  --s0:#6ea8ff; --s0-soft:#17294a; --s1:#f3c552; --s1-soft:#3a2f12; --s2:#ff7d6c; --s2-soft:#3d1e1a;
+  --s3:#36c4b2; --s3-soft:#123a36; --s4:#a991f2; --s4-soft:#2a2346;
+  --good:#4fd18e; --good-soft:#123425; --bad:#ff7b6b; --bad-soft:#3b1a17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e161f; --surface:#16212c; --surface2:#1d2b38; --ink:#e7eef6; --muted:#9fb0c2; --line:#2a3a49;
+  --accent:#36c4b2; --accent-soft:#123a36;
+  --s0:#6ea8ff; --s0-soft:#17294a; --s1:#f3c552; --s1-soft:#3a2f12; --s2:#ff7d6c; --s2-soft:#3d1e1a;
+  --s3:#36c4b2; --s3-soft:#123a36; --s4:#a991f2; --s4-soft:#2a2346;
+  --good:#4fd18e; --good-soft:#123425; --bad:#ff7b6b; --bad-soft:#3b1a17; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:18px 48px;display:grid;gap:14px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top h1{font-size:1.6rem;flex:1;min-width:0}
+.top p{margin:0;color:var(--muted);font-size:.9rem;width:100%}
+.tabs{display:flex;gap:6px;background:var(--surface2);padding:4px;border-radius:12px}
+.tabs button{border:0;background:transparent;padding:8px 14px;border-radius:9px;font-weight:800;color:var(--muted);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}
+.muted{color:var(--muted)} .small{font-size:.86rem}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.between{justify-content:space-between}
+.btn{border:1px solid var(--line);background:var(--surface);padding:9px 16px;border-radius:11px;font-weight:800;cursor:pointer;min-height:44px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:focus-visible,.stage:focus-visible,.chipbtn:focus-visible,.pair:focus-visible{outline:3px solid var(--s0);outline-offset:2px}
+.chipbtn{border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-weight:800;font-size:.86rem;cursor:pointer;color:var(--muted)}
+.chipbtn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.hud{display:flex;gap:14px;font-weight:800;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.hud span b{font-family:var(--display);font-size:1.15rem}
+.bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.deal{min-height:150px;display:grid;align-content:center;gap:10px;text-align:center;padding:22px 18px;border-radius:18px;border:2px dashed var(--line);background:var(--surface)}
+.deal .txt{font:600 1.3rem/1.35 var(--display)}
+.deal.ok{border-style:solid;border-color:var(--good);background:var(--good-soft)}
+.deal.no{border-style:solid;border-color:var(--bad);background:var(--bad-soft);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.cat{justify-self:center;font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.stage{border:2px solid transparent;border-radius:14px;padding:12px 6px;cursor:pointer;font-weight:800;display:grid;gap:2px;justify-items:center;text-align:center;min-height:78px}
+.stage small{font-weight:700;font-size:.74rem;opacity:.85}
+.stage .k{font-size:.7rem;opacity:.6}
+.st0{background:var(--s0-soft);color:var(--s0)} .st1{background:var(--s1-soft);color:var(--s1)} .st2{background:var(--s2-soft);color:var(--s2)} .st3{background:var(--s3-soft);color:var(--s3)} .st4{background:var(--s4-soft);color:var(--s4)}
+.stage.right{border-color:var(--good)} .stage.picked{border-color:var(--bad)}
+.stage[disabled]{cursor:default}
+.fb{display:grid;gap:4px;padding:12px 14px;border-radius:12px;background:var(--surface2);font-size:.95rem}
+.fb b{font-family:var(--display);font-size:1.05rem}
+.done{text-align:center;display:grid;gap:8px}
+.big{font:700 3rem/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-weight:800;font-size:.8rem;white-space:nowrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair{width:100%;text-align:left;border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:11px 12px;cursor:pointer;font-weight:700;min-height:52px;margin-bottom:8px}
+.pair.sel{border-color:var(--s0);background:var(--s0-soft)}
+.pair.matched{border-color:var(--good);background:var(--good-soft);cursor:default;opacity:.75}
+.pair.wrongf{border-color:var(--bad);background:var(--bad-soft);animation:shake .3s}
+.legend{display:flex;gap:6px;flex-wrap:wrap}
+@media (max-width:560px){.stages{grid-template-columns:repeat(3,minmax(0,1fr))}.deal .txt{font-size:1.12rem}.cols{gap:8px}.pair{font-size:.9rem;padding:10px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <h1>Stage Match</h1>
+    <div class="tabs" role="group" aria-label="Game mode"><button id="mSort" aria-pressed="true">Sort by stage</button><button id="mPairs" aria-pressed="false">Theory pairs</button></div>
+    <p>NUR 333 developmental stages, from your Concepts, Health Promotion and Hospitalized Child outlines and the Dying Child slides.</p>
+  </div>
+  <div id="app"></div>
+</div>
+
+<script>
+"use strict";
+const STAGES = [["Infant","Birth–1 yr"],["Toddler","1–3 yr"],["Preschool","3–6 yr"],["School-age","6–12 yr"],["Adolescent","12–18 yr"]];
+const CO = "Concepts outline", HP = "Health Promotion outline", HO = "Hospitalized Child outline", DC = "Dying Child slides";
+// [card text, stage, category, why, source]
+const CARDS = [
+ ["Rolls from abdomen to back", 0, "Milestones", "Rolls abdomen to back at 4 months; back to abdomen at 6 months.", CO],
+ ["Sits without support", 0, "Milestones", "Sits without support by 7-8 months.", CO],
+ ["Uses a pincer grasp to pick up small objects", 0, "Milestones", "Pincer grasp is an 8-10 month milestone.", CO],
+ ["Says mama, dada and one other word", 0, "Milestones", "Listed at 8-10 months.", CO],
+ ["Pulls self to standing", 0, "Milestones", "Pulls to standing by 9-10 months.", CO],
+ ["Blows bubbles and turns head to look for sounds", 0, "Milestones", "Both are 2-3 month milestones.", CO],
+ ["Holds own bottle; no head lag when pulled to sitting", 0, "Milestones", "Both are 4-6 month milestones.", CO],
+ ["Object permanence appears, so peek-a-boo is a favorite", 0, "Milestones", "Object permanence develops around 8-9 months (Piaget's sensorimotor stage).", CO],
+ ["Uses 15-20 words", 1, "Milestones", "18 months = 15-20 words.", CO],
+ ["Builds a tower of 4 blocks; runs and jumps", 1, "Milestones", "Both are expected by age 2.", CO],
+ ["Likes push-pull toys and undresses self", 1, "Milestones", "Listed for 1-2 years.", CO],
+ ["500-900 word vocabulary with short noun + verb sentences", 1, "Milestones", "Reached by age 3, the end of the toddler stage.", CO],
+ ["Learns to pour and kicks a ball", 1, "Milestones", "Listed for 2-3 years.", CO],
+ ["Draws a circle, square and cross", 2, "Milestones", "A preschool (3-6 yr) skill.", CO],
+ ["Toilets without assistance", 2, "Milestones", "Expected by age 5.", CO],
+ ["Throws a ball overhand", 2, "Milestones", "Expected by age 4.", CO],
+ ["Uses scissors and buttons clothes", 2, "Milestones", "Preschool fine-motor skills.", CO],
+ ["Rides a bicycle and learns to tie shoes", 2, "Milestones", "Listed preschool milestones.", CO],
+ ["Vocabulary over 2,000 words; talks endlessly", 2, "Milestones", "Preschool vocabulary increases greatly.", CO],
+ ["Trust vs mistrust", 0, "Theories", "Erikson: birth to 1 year.", CO],
+ ["Autonomy vs shame and doubt", 1, "Theories", "Erikson: 1 to 3 years.", CO],
+ ["Initiative vs guilt", 2, "Theories", "Erikson: 3 to 6 years.", CO],
+ ["Industry vs inferiority", 3, "Theories", "Erikson: 6 to 12 years.", CO],
+ ["Identity vs role confusion", 4, "Theories", "Erikson: 12 to 18 years.", CO],
+ ["Freud's oral stage", 0, "Theories", "Oral: birth to 1 year.", CO],
+ ["Freud's anal stage", 1, "Theories", "Anal: 1 to 3 years.", CO],
+ ["Freud's phallic stage", 2, "Theories", "Phallic: 3 to 6 years.", CO],
+ ["Freud's latency stage", 3, "Theories", "Latency: 6 to 11 years.", CO],
+ ["Freud's genital stage", 4, "Theories", "Genital: 12 years to adulthood.", CO],
+ ["Stranger anxiety begins around 6 months", 0, "Hospital", "Infants become anxious with strangers at 6 months.", HO],
+ ["Assign the same nurse each shift for consistency", 0, "Hospital", "Infant strategy: same caregiver, parents stay.", HO],
+ ["Most at risk for a stressful hospital stay", 1, "Hospital", "Toddlers are most at risk; they notice routine changes but not why.", HO],
+ ["Sees pain as punishment", 1, "Hospital", "A toddler belief; tell the child they didn't cause the pain.", HO],
+ ["Separation from parents is the major stressor; keep routines", 1, "Hospital", "Toddler: toys from home, routines, choices, parents stay.", HO],
+ ["Greatest stressors are fears; intrusive procedures feel threatening", 2, "Hospital", "Preschool: offer choices, handle equipment, keep routines.", HO],
+ ["If a parent must leave, be honest and don't leave after the child falls asleep", 2, "Hospital", "Listed preschool guidance.", HO],
+ ["Knock before entering and keep gowns and covers in place", 3, "Hospital", "School-age: privacy is important.", HO],
+ ["Encourage schoolwork and projects during the stay", 3, "Hospital", "School-age: participate in care, work on projects.", HO],
+ ["Fears disability and death", 3, "Hospital", "School-age fear of bodily injury: be honest, say what to expect.", HO],
+ ["Illness is seen through body image; give written materials", 4, "Hospital", "Adolescent: body image, independence, privacy, written materials.", HO],
+ ["Let the parent hold the baby: calm nurse, calm parent, calm baby", 0, "Health visit", "Infant approach at a health visit.", HP],
+ ["Attention span of 5-10 minutes; let the child handle equipment", 1, "Health visit", "Toddler approach: simple terms, choices, praise.", HP],
+ ["Direct, concrete explanations; avoid threatening words", 2, "Health visit", "Preschool approach: parent nearby, choices, praise.", HP],
+ ["Explain as you assess and give the child more responsibility", 3, "Health visit", "School-age approach: concrete, teaching and demonstrations, privacy.", HP],
+ ["Ask to speak with the patient alone; keep confidentiality", 4, "Health visit", "Adolescent approach: detailed explanations, control, nonjudgmental.", HP],
+ ["Weight doubles by 6 months and triples by 1 year", 0, "Health visit", "Infant growth; a drop in weight percentile is a red flag.", HP],
+ ["BMI is plotted for the first time", 1, "Health visit", "BMI starts at 2 years.", HP],
+ ["Has 20 teeth", 1, "Health visit", "20 teeth by 2 years.", HP],
+ ["Starts losing baby teeth", 3, "Health visit", "Teeth start falling out around age 6.", HP],
+ ["Vision and hearing screens; school performance and focus", 3, "Health visit", "Listed school-age assessments.", HP],
+ ["Scoliosis screen, Tanner staging and HEADDS interview", 4, "Health visit", "Listed adolescent assessments.", HP],
+ ["No screen time yet; supervised tummy time daily", 0, "Safety", "Infants: no screen time until 2, tummy time.", HP],
+ ["No ties around the neck; keep blind cords away", 0, "Safety", "Infant strangulation prevention.", HP],
+ ["Know emergency phone numbers; leave guns alone", 3, "Safety", "School-age injury prevention.", HP],
+ ["Never drink or text and drive; injuries are the leading cause of death", 4, "Safety", "Adolescent: unintentional injuries are the leading cause of death.", HP],
+ ["No concept of death", 0, "Concept of death", "Infants have no concept of death.", DC],
+ ["Can't tell separation, abandonment and death apart", 1, "Concept of death", "Toddler; reacts to changes in parents' behavior and routines.", DC],
+ ["Thinks death is temporary; magical thinking can cause guilt", 2, "Concept of death", "Preschool: wishes can cause death or bring someone back.", DC],
+ ["Knows death is permanent; curious about the body after death", 3, "Concept of death", "School-age: by 8-10 years; may have death anxiety.", DC],
+ ["Feels invincible; worries about hair loss and losing friends", 4, "Concept of death", "Adolescent: hard to accept own death; may show anger.", DC],
+];
+const CATS = ["Milestones","Theories","Hospital","Health visit","Safety","Concept of death"];
+const PAIRS = {
+  "Erikson": { src: CO, p: [["Infant","Trust vs mistrust"],["Toddler","Autonomy vs shame and doubt"],["Preschool","Initiative vs guilt"],["School-age","Industry vs inferiority"],["Adolescent","Identity vs role confusion"]] },
+  "Piaget": { src: CO, p: [["Sensorimotor","Birth to 2 years"],["Preoperational","2 to 7 years"],["Concrete operational","7 to 11 years"],["Formal operational","11 years to adulthood"]] },
+  "Freud": { src: CO, p: [["Oral","Birth to 1 year"],["Anal","1 to 3 years"],["Phallic","3 to 6 years"],["Latency","6 to 11 years"],["Genital","12 years to adulthood"]] },
+  "Stage ages": { src: CO, p: [["Infancy","Birth to 1 year"],["Toddler","1 to 3 years"],["Preschool","3 to 6 years"],["School-age","6 to 12 years"],["Adolescence","12 to 18 years"]] },
+  "Concept of death": { src: DC, p: [["Infant","No concept of death"],["Toddler","Can't tell separation from death"],["Preschool","Death is temporary"],["School-age","Death is permanent (by 8-10)"],["Adolescent","Feels invincible"]] },
+};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get(k, d) { try { const v = localStorage.getItem("stagematch-" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("stagematch-" + k, JSON.stringify(v)); } catch (e) {} } };
+const fmt = ms => { const s = Math.round(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+let mode = "sort", G = null, tick = null;
+function setMode(m) { mode = m; $("#mSort").setAttribute("aria-pressed", m === "sort"); $("#mPairs").setAttribute("aria-pressed", m === "pairs"); clearInterval(tick); G = null; m === "sort" ? sortSetup() : pairsSetup(); }
+$("#mSort").onclick = () => setMode("sort"); $("#mPairs").onclick = () => setMode("pairs");
+
+/* ---------- sort by stage ---------- */
+function sortSetup() {
+  const picked = store.get("cats", CATS), size = store.get("size", 12), best = store.get("bestSort", null);
+  $("#app").innerHTML = `<div class="card" style="display:grid;gap:14px">
+    <div><h2 style="font-size:1.25rem">Sort each card into its stage</h2><p class="muted small" style="margin:4px 0 0">A card shows a milestone, theory stage, hospital reaction, visit approach, safety tip or concept of death. Tap the stage it belongs to, or press 1-5.</p></div>
+    <div class="legend">${STAGES.map((s, i) => `<span class="tag st${i}">${i + 1} · ${s[0]} <span style="opacity:.75">${s[1]}</span></span>`).join("")}</div>
+    <div><div class="small" style="font-weight:800;margin-bottom:6px">Card types</div><div class="row">${CATS.map(c => `<button class="chipbtn" data-cat="${esc(c)}" aria-pressed="${picked.includes(c)}">${esc(c)} <span class="muted">${CARDS.filter(x => x[2] === c).length}</span></button>`).join("")}</div></div>
+    <div class="row"><span class="small" style="font-weight:800">Cards per round</span>${[12, 20, "All"].map(n => `<button class="chipbtn" data-size="${n}" aria-pressed="${String(size) === String(n)}">${n}</button>`).join("")}</div>
+    <div class="row between"><button class="btn primary" id="go">Deal the cards</button><span class="small muted">${best ? `Best round: ${best.pct}% (${best.of} cards)` : "No rounds played yet"}</span></div></div>`;
+  document.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on); store.set("cats", [...document.querySelectorAll("[data-cat]")].filter(x => x.getAttribute("aria-pressed") === "true").map(x => x.dataset.cat)); });
+  document.querySelectorAll("[data-size]").forEach(b => b.onclick = () => { document.querySelectorAll("[data-size]").forEach(x => x.setAttribute("aria-pressed", x === b)); store.set("size", b.dataset.size === "All" ? "All" : +b.dataset.size); });
+  $("#go").onclick = () => { const cats = store.get("cats", CATS); const pool = CARDS.filter(c => cats.includes(c[2])); if (!pool.length) return; const n = store.get("size", 12); startSort(shuffle(pool).slice(0, n === "All" ? pool.length : n)); };
+}
+function startSort(cards) {
+  G = { cards, i: 0, right: 0, streak: 0, bestStreak: 0, missed: [], t0: Date.now(), answered: false, pick: null };
+  clearInterval(tick); tick = setInterval(() => { const t = $("#time"); if (t && G) t.textContent = fmt(Date.now() - G.t0); }, 500);
+  drawSort();
+}
+function drawSort() {
+  const c = G.cards[G.i], a = G.answered, ok = a && G.pick === c[1];
+  $("#app").innerHTML = `<div class="card" style="display:grid;gap:12px">
+    <div class="row between hud"><span>Card <b>${G.i + 1}</b>/${G.cards.length}</span><span>Right <b>${G.right}</b></span><span>Streak <b>${G.streak}</b></span><span>Time <b id="time">${fmt(Date.now() - G.t0)}</b></span></div>
+    <div class="bar"><i style="width:${100 * (G.i + (a ? 1 : 0)) / G.cards.length}%"></i></div>
+    <div class="deal ${a ? (ok ? "ok" : "no") : ""}" aria-live="polite"><span class="cat">${esc(c[2])}</span><div class="txt">${esc(c[0])}</div></div>
+    <div class="stages">${STAGES.map((s, i) => `<button class="stage st${i} ${a && i === c[1] ? "right" : ""} ${a && i === G.pick && !ok ? "picked" : ""}" data-s="${i}" ${a ? "disabled" : ""}>${s[0]}<small>${s[1]}</small><span class="k">${i + 1}</span></button>`).join("")}</div>
+    ${a ? `<div class="fb"><b>${ok ? "Yes, " + STAGES[c[1]][0] + "." : "It's " + STAGES[c[1]][0] + " (" + STAGES[c[1]][1] + ")."}</b><span>${esc(c[3])}</span><span class="small muted">Source: ${esc(c[4])}</span></div>
+      <div class="row between"><button class="btn ghost" id="quit">End round</button><button class="btn primary" id="next">${G.i < G.cards.length - 1 ? "Next card" : "See results"} ⏎</button></div>` : `<div class="row"><button class="btn ghost" id="quit">End round</button></div>`}</div>`;
+  document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => answerSort(+b.dataset.s));
+  const n = $("#next"); if (n) { n.onclick = nextSort; n.focus(); }
+  $("#quit").onclick = endSort;
+}
+function answerSort(s) {
+  if (!G || G.answered) return;
+  const c = G.cards[G.i]; G.answered = true; G.pick = s;
+  if (s === c[1]) { G.right++; G.streak++; G.bestStreak = Math.max(G.bestStreak, G.streak); } else { G.streak = 0; G.missed.push(c); }
+  drawSort();
+}
+function nextSort() { if (!G.answered) return; if (G.i < G.cards.length - 1) { G.i++; G.answered = false; G.pick = null; drawSort(); } else endSort(); }
+function endSort() {
+  clearInterval(tick);
+  const done = G.i + (G.answered ? 1 : 0), pct = done ? Math.round(100 * G.right / done) : 0, ms = Date.now() - G.t0;
+  const best = store.get("bestSort", null); let newBest = false;
+  if (done >= 10 && (!best || pct > best.pct)) { store.set("bestSort", { pct, of: done }); newBest = true; }
+  const missed = G.missed;
+  $("#app").innerHTML = `<div class="card done"><span class="muted small" style="font-weight:800">ROUND OVER</span><div class="big">${G.right}/${done}</div>
+    <p style="margin:0">${pct}% · ${fmt(ms)} · best streak ${G.bestStreak}${newBest ? " · new best!" : ""}</p>
+    <div class="row" style="justify-content:center">${missed.length ? `<button class="btn primary" id="again">Replay the ${missed.length} I missed</button>` : ""}<button class="btn" id="new">New round</button></div></div>
+    ${missed.length ? `<div class="card"><h3 style="margin-bottom:8px">Review your misses</h3><div style="overflow-x:auto"><table><tr><th>Card</th><th>Stage</th></tr>${missed.map(c => `<tr><td>${esc(c[0])}<div class="small muted">${esc(c[3])}</div></td><td><span class="tag st${c[1]}">${STAGES[c[1]][0]}</span></td></tr>`).join("")}</table></div></div>` : ""}`;
+  const ag = $("#again"); if (ag) ag.onclick = () => startSort(shuffle(missed));
+  $("#new").onclick = sortSetup;
+  G = null;
+}
+
+/* ---------- theory pairs ---------- */
+function pairsSetup() {
+  const bests = store.get("bestPairs", {});
+  $("#app").innerHTML = `<div class="card" style="display:grid;gap:14px"><div><h2 style="font-size:1.25rem">Connect the pairs</h2><p class="muted small" style="margin:4px 0 0">Tap an item on the left, then its match on the right. Fewest mistakes and fastest time win.</p></div>
+    <div style="display:grid;gap:8px">${Object.keys(PAIRS).map(k => `<button class="btn" data-deck="${esc(k)}" style="text-align:left;display:flex;justify-content:space-between;gap:8px"><span>${esc(k)} <span class="muted small">${PAIRS[k].p.length} pairs</span></span><span class="small muted">${bests[k] ? `best ${fmt(bests[k].ms)}, ${bests[k].miss} miss${bests[k].miss === 1 ? "" : "es"}` : ""}</span></button>`).join("")}
+    <button class="btn primary" data-deck="__mix">Mixed: 6 random pairs from every deck</button></div></div>`;
+  document.querySelectorAll("[data-deck]").forEach(b => b.onclick = () => startPairs(b.dataset.deck));
+}
+function startPairs(deck) {
+  let list;
+  if (deck === "__mix") list = shuffle(Object.entries(PAIRS).flatMap(([k, d]) => d.p.map(p => [p[0], p[1], k]))).filter((p, i, a) => a.findIndex(q => q[0] === p[0] || q[1] === p[1]) === i).slice(0, 6);
+  else list = PAIRS[deck].p.map(p => [p[0], p[1], deck]);
+  G = { deck, list, left: shuffle(list.map((p, i) => i)), right: shuffle(list.map((p, i) => i)), done: new Set(), sel: null, miss: 0, t0: Date.now(), flash: null };
+  clearInterval(tick); tick = setInterval(() => { const t = $("#time"); if (t && G) t.textContent = fmt(Date.now() - G.t0); }, 500);
+  drawPairs();
+}
+function drawPairs() {
+  const label = i => G.deck === "__mix" ? `${esc(G.list[i][0])} <span class="small muted">(${esc(G.list[i][2])})</span>` : esc(G.list[i][0]);
+  $("#app").innerHTML = `<div class="card" style="display:grid;gap:12px">
+    <div class="row between hud"><span>${esc(G.deck === "__mix" ? "Mixed" : G.deck)}</span><span>Matched <b>${G.done.size}</b>/${G.list.length}</span><span>Misses <b>${G.miss}</b></span><span>Time <b id="time">${fmt(Date.now() - G.t0)}</b></span></div>
+    <div class="cols"><div>${G.left.map(i => `<button class="pair ${G.done.has(i) ? "matched" : ""} ${G.sel === i ? "sel" : ""} ${G.flash && G.flash[0] === i ? "wrongf" : ""}" data-l="${i}" ${G.done.has(i) ? "disabled" : ""}>${label(i)}</button>`).join("")}</div>
+    <div>${G.right.map(i => `<button class="pair ${G.done.has(i) ? "matched" : ""} ${G.flash && G.flash[1] === i ? "wrongf" : ""}" data-r="${i}" ${G.done.has(i) ? "disabled" : ""}>${esc(G.list[i][1])}</button>`).join("")}</div></div>
+    <div class="row between"><button class="btn ghost" id="back">Choose another deck</button><span class="small muted">Source: ${esc(G.deck === "__mix" ? "Concepts outline; Dying Child slides" : PAIRS[G.deck].src)}</span></div></div>`;
+  G.flash = null;
+  document.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { G.sel = +b.dataset.l; drawPairs(); });
+  document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
+    if (G.sel == null) return;
+    const r = +b.dataset.r;
+    if (r === G.sel) { G.done.add(r); G.sel = null; } else { G.miss++; G.flash = [G.sel, r]; G.sel = null; }
+    if (G.done.size === G.list.length) return endPairs();
+    drawPairs();
+  });
+  $("#back").onclick = () => { clearInterval(tick); G = null; pairsSetup(); };
+}
+function endPairs() {
+  clearInterval(tick);
+  const ms = Date.now() - G.t0, bests = store.get("bestPairs", {}), k = G.deck === "__mix" ? null : G.deck;
+  let nb = false;
+  if (k && (!bests[k] || G.miss < bests[k].miss || (G.miss === bests[k].miss && ms < bests[k].ms))) { bests[k] = { ms, miss: G.miss }; store.set("bestPairs", bests); nb = true; }
+  const deck = G.deck, list = G.list;
+  $("#app").innerHTML = `<div class="card done"><span class="muted small" style="font-weight:800">ALL MATCHED</span><div class="big">${fmt(ms)}</div><p style="margin:0">${G.miss} miss${G.miss === 1 ? "" : "es"}${nb ? " · new best!" : ""}</p>
+    <div class="row" style="justify-content:center"><button class="btn primary" id="again">Play again</button><button class="btn" id="decks">Other decks</button></div></div>
+    <div class="card"><h3 style="margin-bottom:8px">The pairs</h3><table>${list.map(p => `<tr><td><b>${esc(p[0])}</b></td><td>${esc(p[1])}</td></tr>`).join("")}</table></div>`;
+  $("#again").onclick = () => startPairs(deck); $("#decks").onclick = pairsSetup; G = null;
+}
+
+/* ---------- keys ---------- */
+document.addEventListener("keydown", e => {
+  if (mode !== "sort" || !G || e.ctrlKey || e.metaKey || e.altKey) return;
+  const n = parseInt(e.key, 10);
+  if (n >= 1 && n <= 5 && !G.answered) { e.preventDefault(); answerSort(n - 1); }
+  else if ((e.key === "Enter" || e.key === " ") && G.answered && document.activeElement.id !== "quit") { e.preventDefault(); nextSort(); }
+});
+sortSetup();
+</script>
