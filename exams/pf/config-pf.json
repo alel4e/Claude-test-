@@ -1,0 +1,77 @@
+{
+  "title": "Peds Final Drill",
+  "eyebrow": "NUR 333 · Final exam Dec 8 · 75 questions · Units 1-4",
+  "storage_key": "nur333-peds-final-v1",
+  "units": [
+    "High Risk Newborn",
+    "Concepts",
+    "Health Promotion & Maintenance",
+    "Care of the Hospitalized Child",
+    "Communicable Diseases",
+    "Respiratory",
+    "Cardiac",
+    "Renal",
+    "GI",
+    "Derm",
+    "Neuro",
+    "Musculoskeletal",
+    "Endocrine/Genetic/Metabolic",
+    "Hem/Onc",
+    "Abuse/Neglect",
+    "Death"
+  ],
+  "out": "../../dist/pf-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-pf.py"
+  ],
+  "explanations": [
+    "explanations-pf.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "row_stems": [
+    "row-stems-pf.py"
+  ],
+  "numeric": [
+    "numeric-pf.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-pf.py"
+  ],
+  "misconceptions": [
+    "misconceptions-pf.py"
+  ],
+  "keywords": [
+    "keywords-pf.py"
+  ],
+  "high_roi_units": [
+    "Health Promotion & Maintenance",
+    "Concepts",
+    "Hem/Onc"
+  ],
+  "last_pass": [
+    "last-pass-pf.py"
+  ],
+  "last_pass_tags": [
+    "Jeopardy"
+  ],
+  "last_pass_note": "Every clue from Mrs. Martin's Final Part 1 and Part 2 Jeopardy reviews, plus the Unit 4 slide practice questions.",
+  "guide": {
+    "title": "Peds Final Mastery Guide",
+    "parts": [
+      "guide-pf-1-hrn-concepts.html",
+      "guide-pf-2-hosp-comm-resp.html",
+      "guide-pf-3-cardiac-to-neuro.html",
+      "guide-pf-4-1-msk.html",
+      "guide-pf-5-3-endocrine.html",
+      "guide-pf-6-2-heme-onc.html",
+      "guide-pf-7-4-abuse-dying.html"
+    ],
+    "out": "../../dist/pf-guide.html",
+    "url": "https://claude.ai/artifact/NKEmxHGQQsYSMhsh2GkeLw",
+    "drill_url": "https://claude.ai/artifact/AquZWnsfX7Nt4WZ7rHoQ94",
+    "links": "guide-links-pf.py"
+  }
+}

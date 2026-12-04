@@ -1,72 +1,76 @@
 
 1. ANSWER POSITIONS (single-answer questions, simulated displays)
-  2240 single-answer displays across 120 sessions of 40.
-  4 options (2240 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
+  3033 single-answer displays across 120 sessions of 40.
+  4 options (3033 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
   Correct letter same as the previous question: 0 times.
-  Questions shown again: 2167; answer in the same spot as last time: 0.
-  True/false shown: 1834; longest run of identical true/false answers: 2.
+  Questions shown again: 2740; answer in the same spot as last time: 0.
+  True/false shown: 415; longest run of identical true/false answers: 2.
 
 2. TRUE/FALSE BALANCE PER TOPIC
-  Medication math: 0 statements, NaN% true
-  IPV & trauma-informed care: 2 statements, 50% true
-  Contraception & abortion care: 8 statements, 50% true
-  Infertility & genetics: 8 statements, 50% true
-  Sexuality, anatomy & communication: 8 statements, 50% true
-  Inclusive & special populations: 4 statements, 50% true
-  Adolescent pregnancy: 2 statements, 50% true
-  Pregnancy loss & bereavement: 4 statements, 50% true
-  Prenatal & antepartum assessment: 4 statements, 50% true
-  Postpartum care & education: 4 statements, 50% true
-  Perimenopause & menopause: 4 statements, 50% true
-  STI screening & teaching: 4 statements, 50% true
-  Women's health screening: 4 statements, 50% true
-  Reproductive health conditions: 4 statements, 50% true
-  Medication math: longest streak of identical true/false answers in 200 sessions: 0
-  IPV & trauma-informed care: longest streak of identical true/false answers in 200 sessions: 1
-  Contraception & abortion care: longest streak of identical true/false answers in 200 sessions: 1
-  Infertility & genetics: longest streak of identical true/false answers in 200 sessions: 1
-  Sexuality, anatomy & communication: longest streak of identical true/false answers in 200 sessions: 1
-  Inclusive & special populations: longest streak of identical true/false answers in 200 sessions: 1
-  Adolescent pregnancy: longest streak of identical true/false answers in 200 sessions: 1
-  Pregnancy loss & bereavement: longest streak of identical true/false answers in 200 sessions: 1
-  Prenatal & antepartum assessment: longest streak of identical true/false answers in 200 sessions: 1
-  Postpartum care & education: longest streak of identical true/false answers in 200 sessions: 1
-  Perimenopause & menopause: longest streak of identical true/false answers in 200 sessions: 1
-  STI screening & teaching: longest streak of identical true/false answers in 200 sessions: 1
-  Women's health screening: longest streak of identical true/false answers in 200 sessions: 1
-  Reproductive health conditions: longest streak of identical true/false answers in 200 sessions: 1
+  High Risk Newborn: 0 statements, NaN% true
+  Concepts: 0 statements, NaN% true
+  Health Promotion & Maintenance: 0 statements, NaN% true
+  Care of the Hospitalized Child: 0 statements, NaN% true
+  Communicable Diseases: 0 statements, NaN% true
+  Respiratory: 0 statements, NaN% true
+  Cardiac: 0 statements, NaN% true
+  Renal: 0 statements, NaN% true
+  GI: 0 statements, NaN% true
+  Derm: 0 statements, NaN% true
+  Neuro: 4 statements, 50% true
+  Musculoskeletal: 8 statements, 50% true
+  Endocrine/Genetic/Metabolic: 12 statements, 50% true
+  Hem/Onc: 10 statements, 50% true
+  Abuse/Neglect: 4 statements, 50% true
+  Death: 4 statements, 50% true
+  High Risk Newborn: longest streak of identical true/false answers in 200 sessions: 0
+  Concepts: longest streak of identical true/false answers in 200 sessions: 0
+  Health Promotion & Maintenance: longest streak of identical true/false answers in 200 sessions: 0
+  Care of the Hospitalized Child: longest streak of identical true/false answers in 200 sessions: 0
+  Communicable Diseases: longest streak of identical true/false answers in 200 sessions: 0
+  Respiratory: longest streak of identical true/false answers in 200 sessions: 0
+  Cardiac: longest streak of identical true/false answers in 200 sessions: 0
+  Renal: longest streak of identical true/false answers in 200 sessions: 0
+  GI: longest streak of identical true/false answers in 200 sessions: 0
+  Derm: longest streak of identical true/false answers in 200 sessions: 0
+  Neuro: longest streak of identical true/false answers in 200 sessions: 1
+  Musculoskeletal: longest streak of identical true/false answers in 200 sessions: 1
+  Endocrine/Genetic/Metabolic: longest streak of identical true/false answers in 200 sessions: 2
+  Hem/Onc: longest streak of identical true/false answers in 200 sessions: 2
+  Abuse/Neglect: longest streak of identical true/false answers in 200 sessions: 1
+  Death: longest streak of identical true/false answers in 200 sessions: 1
 
 3. SESSIONS IN A ROW (single topics and all topics mixed)
-  single-topic sessions use the 3 largest topics: Infertility & genetics, Contraception & abortion care, Sexuality, anatomy & communication
-  session  1 (Infertility & genetics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  2 (Contraception & abortion care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  single-topic sessions use the 3 largest topics: Hem/Onc, Endocrine/Genetic/Metabolic, Concepts
+  session  1 (Hem/Onc): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  2 (Endocrine/Genetic/Metabolic): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session  3 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  4 (Sexuality, anatomy & communication): 15 questions, 6 from the previous session (6 high ROI, 0 consistently missed), 2 recent fill-ins
+  session  4 (Concepts): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
   session  5 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  6 (Infertility & genetics+Contraception & abortion care): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
-  session  7 (Contraception & abortion care): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session  6 (Hem/Onc+Endocrine/Genetic/Metabolic): 20 questions, 4 from the previous session (4 high ROI, 0 consistently missed)
+  session  7 (Endocrine/Genetic/Metabolic): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session  8 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  9 (Sexuality, anatomy & communication): 15 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
-  session 10 (Infertility & genetics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 11 (all topics): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
-  session 12 (Contraception & abortion care+Sexuality, anatomy & communication): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 13 (all topics): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
-  session 14 (Infertility & genetics): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
-  session 15 (Sexuality, anatomy & communication): 15 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  9 (Concepts): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 10 (Hem/Onc): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 11 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 12 (Endocrine/Genetic/Metabolic+Concepts): 20 questions, 1 from the previous session (0 high ROI, 1 consistently missed)
+  session 13 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 14 (Hem/Onc): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
+  session 15 (Concepts): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session 16 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  Came back from the previous session: 16; not high ROI or consistently missed: 0.
+  Came back from the previous session: 8; not high ROI or consistently missed: 0.
   A 60-question session asks 60 distinct questions (each exactly once).
 
 4. PRE-TEST
-  28 questions: Medication math 2, IPV & trauma-informed care 2, Contraception & abortion care 2, Infertility & genetics 2, Sexuality, anatomy & communication 2, Inclusive & special populations 2, Adolescent pregnancy 2, Pregnancy loss & bereavement 2, Prenatal & antepartum assessment 2, Postpartum care & education 2, Perimenopause & menopause 2, STI screening & teaching 2, Women's health screening 2, Reproductive health conditions 2; formats tf, mc, cloze, sata
+  32 questions: High Risk Newborn 2, Concepts 2, Health Promotion & Maintenance 2, Care of the Hospitalized Child 2, Communicable Diseases 2, Respiratory 2, Cardiac 2, Renal 2, GI 2, Derm 2, Neuro 2, Musculoskeletal 2, Endocrine/Genetic/Metabolic 2, Hem/Onc 2, Abuse/Neglect 2, Death 2; formats mc, sata, cloze, tf, blanks
   Last-pass questions in the pre-test: 0
   Same topic twice in a row: 0
-  Ran all 28; levels saved: Medication math 100% Strong, IPV & trauma-informed care 100% Strong, Contraception & abortion care 100% Strong, Infertility & genetics 100% Strong, Sexuality, anatomy & communication 50% Weak, Inclusive & special populations 25% Weak, Adolescent pregnancy 100% Strong, Pregnancy loss & bereavement 0% Weak, Prenatal & antepartum assessment 50% Weak, Postpartum care & education 100% Strong, Perimenopause & menopause 100% Strong, STI screening & teaching 100% Strong, Women's health screening 100% Strong, Reproductive health conditions 100% Strong
+  Ran all 32; levels saved: High Risk Newborn 50% Weak, Concepts 75% Okay, Health Promotion & Maintenance 100% Strong, Care of the Hospitalized Child 50% Weak, Communicable Diseases 100% Strong, Respiratory 75% Okay, Cardiac 25% Weak, Renal 100% Strong, GI 75% Okay, Derm 75% Okay, Neuro 75% Okay, Musculoskeletal 0% Weak, Endocrine/Genetic/Metabolic 50% Weak, Hem/Onc 50% Weak, Abuse/Neglect 100% Strong, Death 100% Strong
   200 random pre-tests: 0 last-pass questions, 0 topic repeats.
 
 5. TIMED MIXED PLANS (with saved history and misses)
-  30 min at 50 s/question: 36 questions. Weak topic(s): Pregnancy loss & bereavement, Women's health screening, Contraception & abortion care. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
-  45 min at 50 s/question: 54 questions. Weak topic(s): Pregnancy loss & bereavement, Women's health screening, Contraception & abortion care. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
+  30 min at 50 s/question: 36 questions. Weak topic(s): Renal, Health Promotion & Maintenance, Endocrine/Genetic/Metabolic. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
+  45 min at 50 s/question: 54 questions. Weak topic(s): Renal, Health Promotion & Maintenance, Endocrine/Genetic/Metabolic. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
 
 6. DEVICE MERGE
   Newest answer wins per question; stars go by toggle time: OK
