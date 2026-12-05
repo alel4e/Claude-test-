@@ -1,76 +1,76 @@
 
 1. ANSWER POSITIONS (single-answer questions, simulated displays)
-  3033 single-answer displays across 120 sessions of 40.
-  4 options (3033 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
+  3249 single-answer displays across 120 sessions of 40.
+  3 options (28 shown): A 32.1%  B 35.7%  C 32.1%
+  4 options (3183 shown): A 25.0%  B 25.0%  C 25.0%  D 25.0%
+  5 options (38 shown): A 21.1%  B 21.1%  C 18.4%  D 18.4%  E 21.1%
   Correct letter same as the previous question: 0 times.
-  Questions shown again: 2740; answer in the same spot as last time: 0.
-  True/false shown: 415; longest run of identical true/false answers: 2.
+  Questions shown again: 2796; answer in the same spot as last time: 0.
+  True/false shown: 729; longest run of identical true/false answers: 2.
 
 2. TRUE/FALSE BALANCE PER TOPIC
-  High Risk Newborn: 0 statements, NaN% true
-  Concepts: 0 statements, NaN% true
-  Health Promotion & Maintenance: 0 statements, NaN% true
-  Care of the Hospitalized Child: 0 statements, NaN% true
-  Communicable Diseases: 0 statements, NaN% true
-  Respiratory: 0 statements, NaN% true
-  Cardiac: 0 statements, NaN% true
-  Renal: 0 statements, NaN% true
-  GI: 0 statements, NaN% true
-  Derm: 0 statements, NaN% true
-  Neuro: 4 statements, 50% true
-  Musculoskeletal: 8 statements, 50% true
-  Endocrine/Genetic/Metabolic: 12 statements, 50% true
-  Hem/Onc: 10 statements, 50% true
-  Abuse/Neglect: 4 statements, 50% true
-  Death: 4 statements, 50% true
-  High Risk Newborn: longest streak of identical true/false answers in 200 sessions: 0
-  Concepts: longest streak of identical true/false answers in 200 sessions: 0
-  Health Promotion & Maintenance: longest streak of identical true/false answers in 200 sessions: 0
-  Care of the Hospitalized Child: longest streak of identical true/false answers in 200 sessions: 0
-  Communicable Diseases: longest streak of identical true/false answers in 200 sessions: 0
-  Respiratory: longest streak of identical true/false answers in 200 sessions: 0
-  Cardiac: longest streak of identical true/false answers in 200 sessions: 0
-  Renal: longest streak of identical true/false answers in 200 sessions: 0
-  GI: longest streak of identical true/false answers in 200 sessions: 0
-  Derm: longest streak of identical true/false answers in 200 sessions: 0
-  Neuro: longest streak of identical true/false answers in 200 sessions: 1
-  Musculoskeletal: longest streak of identical true/false answers in 200 sessions: 1
-  Endocrine/Genetic/Metabolic: longest streak of identical true/false answers in 200 sessions: 2
-  Hem/Onc: longest streak of identical true/false answers in 200 sessions: 2
-  Abuse/Neglect: longest streak of identical true/false answers in 200 sessions: 1
-  Death: longest streak of identical true/false answers in 200 sessions: 1
+  Contemporary MN nursing: 0 statements, NaN% true
+  Newborn care: 0 statements, NaN% true
+  Postpartum care: 6 statements, 50% true
+  Maternal & newborn nutrition: 0 statements, NaN% true
+  Breastfeeding: 6 statements, 50% true
+  Pregnancy changes: 0 statements, NaN% true
+  Fetal development: 0 statements, NaN% true
+  Fetal monitoring: 0 statements, NaN% true
+  Feto-pelvic relationships: 0 statements, NaN% true
+  Intrapartum care: 12 statements, 50% true
+  Antepartum care: 16 statements, 50% true
+  High-risk OB: 12 statements, 50% true
+  Women's health: 18 statements, 50% true
+  Special populations: 18 statements, 50% true
+  Sexuality & family planning: 16 statements, 50% true
+  Contemporary MN nursing: longest streak of identical true/false answers in 200 sessions: 0
+  Newborn care: longest streak of identical true/false answers in 200 sessions: 0
+  Postpartum care: longest streak of identical true/false answers in 200 sessions: 2
+  Maternal & newborn nutrition: longest streak of identical true/false answers in 200 sessions: 0
+  Breastfeeding: longest streak of identical true/false answers in 200 sessions: 1
+  Pregnancy changes: longest streak of identical true/false answers in 200 sessions: 0
+  Fetal development: longest streak of identical true/false answers in 200 sessions: 0
+  Fetal monitoring: longest streak of identical true/false answers in 200 sessions: 0
+  Feto-pelvic relationships: longest streak of identical true/false answers in 200 sessions: 0
+  Intrapartum care: longest streak of identical true/false answers in 200 sessions: 2
+  Antepartum care: longest streak of identical true/false answers in 200 sessions: 2
+  High-risk OB: longest streak of identical true/false answers in 200 sessions: 2
+  Women's health: longest streak of identical true/false answers in 200 sessions: 2
+  Special populations: longest streak of identical true/false answers in 200 sessions: 2
+  Sexuality & family planning: longest streak of identical true/false answers in 200 sessions: 2
 
 3. SESSIONS IN A ROW (single topics and all topics mixed)
-  single-topic sessions use the 3 largest topics: Hem/Onc, Endocrine/Genetic/Metabolic, Concepts
-  session  1 (Hem/Onc): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  2 (Endocrine/Genetic/Metabolic): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  single-topic sessions use the 3 largest topics: Intrapartum care, High-risk OB, Women's health
+  session  1 (Intrapartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  2 (High-risk OB): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session  3 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  4 (Concepts): 20 questions, 1 from the previous session (1 high ROI, 0 consistently missed)
+  session  4 (Women's health): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session  5 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  6 (Hem/Onc+Endocrine/Genetic/Metabolic): 20 questions, 4 from the previous session (4 high ROI, 0 consistently missed)
-  session  7 (Endocrine/Genetic/Metabolic): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  6 (Intrapartum care+High-risk OB): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  7 (High-risk OB): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
   session  8 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session  9 (Concepts): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 10 (Hem/Onc): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session  9 (Women's health): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 10 (Intrapartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session 11 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 12 (Endocrine/Genetic/Metabolic+Concepts): 20 questions, 1 from the previous session (0 high ROI, 1 consistently missed)
+  session 12 (High-risk OB+Women's health): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session 13 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  session 14 (Hem/Onc): 20 questions, 2 from the previous session (2 high ROI, 0 consistently missed)
-  session 15 (Concepts): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 14 (Intrapartum care): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
+  session 15 (Women's health): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
   session 16 (all topics): 20 questions, 0 from the previous session (0 high ROI, 0 consistently missed)
-  Came back from the previous session: 8; not high ROI or consistently missed: 0.
+  Came back from the previous session: 2; not high ROI or consistently missed: 0.
   A 60-question session asks 60 distinct questions (each exactly once).
 
 4. PRE-TEST
-  32 questions: High Risk Newborn 2, Concepts 2, Health Promotion & Maintenance 2, Care of the Hospitalized Child 2, Communicable Diseases 2, Respiratory 2, Cardiac 2, Renal 2, GI 2, Derm 2, Neuro 2, Musculoskeletal 2, Endocrine/Genetic/Metabolic 2, Hem/Onc 2, Abuse/Neglect 2, Death 2; formats mc, sata, cloze, tf, blanks
+  30 questions: Contemporary MN nursing 2, Newborn care 2, Postpartum care 2, Maternal & newborn nutrition 2, Breastfeeding 2, Pregnancy changes 2, Fetal development 2, Fetal monitoring 2, Feto-pelvic relationships 2, Intrapartum care 2, Antepartum care 2, High-risk OB 2, Women's health 2, Special populations 2, Sexuality & family planning 2; formats mc, sata, cloze, tf
   Last-pass questions in the pre-test: 0
   Same topic twice in a row: 0
-  Ran all 32; levels saved: High Risk Newborn 50% Weak, Concepts 75% Okay, Health Promotion & Maintenance 100% Strong, Care of the Hospitalized Child 50% Weak, Communicable Diseases 100% Strong, Respiratory 75% Okay, Cardiac 25% Weak, Renal 100% Strong, GI 75% Okay, Derm 75% Okay, Neuro 75% Okay, Musculoskeletal 0% Weak, Endocrine/Genetic/Metabolic 50% Weak, Hem/Onc 50% Weak, Abuse/Neglect 100% Strong, Death 100% Strong
+  Ran all 30; levels saved: Contemporary MN nursing 25% Weak, Newborn care 75% Okay, Postpartum care 100% Strong, Maternal & newborn nutrition 100% Strong, Breastfeeding 75% Okay, Pregnancy changes 100% Strong, Fetal development 100% Strong, Fetal monitoring 50% Weak, Feto-pelvic relationships 75% Okay, Intrapartum care 100% Strong, Antepartum care 100% Strong, High-risk OB 100% Strong, Women's health 100% Strong, Special populations 50% Weak, Sexuality & family planning 100% Strong
   200 random pre-tests: 0 last-pass questions, 0 topic repeats.
 
 5. TIMED MIXED PLANS (with saved history and misses)
-  30 min at 50 s/question: 36 questions. Weak topic(s): Renal, Health Promotion & Maintenance, Endocrine/Genetic/Metabolic. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
-  45 min at 50 s/question: 54 questions. Weak topic(s): Renal, Health Promotion & Maintenance, Endocrine/Genetic/Metabolic. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
+  30 min at 50 s/question: 36 questions. Weak topic(s): Fetal monitoring, Women's health, Postpartum care. Mix: weak 18 (50%), review 11 (31%), new/right-once 7 (19%). Same topic twice in a row: 0.
+  45 min at 50 s/question: 54 questions. Weak topic(s): Fetal monitoring, Women's health, Postpartum care. Mix: weak 27 (50%), review 16 (30%), new/right-once 11 (20%). Same topic twice in a row: 0.
 
 6. DEVICE MERGE
   Newest answer wins per question; stars go by toggle time: OK
