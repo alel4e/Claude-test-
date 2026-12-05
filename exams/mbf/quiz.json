@@ -1,0 +1,2813 @@
+[
+ {
+  "n": 1,
+  "s": "A patient at 10 weeks gestation reports frequent urination without dysuria or urgency. What physiological mechanism explains this first-trimester symptom?",
+  "o": [
+   "Stretching and dilation of the ureters from progesterone elevation",
+   "Pressure exerted on the urinary bladder by the expanding uterus",
+   "Mild urinary tract infection secondary to glycosuria",
+   "Systemic hypertension increasing renal filtration rates"
+  ],
+  "r": "In the first trimester, the expanding uterus remains within the pelvic cavity and exerts direct pressure on the bladder. Ureteral dilation occurs later in pregnancy.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "s": "Using Naegele's Rule, calculate the Estimated Date of Delivery (EDD) for a patient whose Last Menstrual Period (LMP) began on November 10th.",
+  "o": [
+   "August 17th of the current year",
+   "August 10th of the following year",
+   "August 17th of the following year",
+   "July 17th of the following year"
+  ],
+  "r": "Naegele's Rule: Subtract 3 months from LMP (November -> August) and add 7 days (10 -> 17). EDD is August 17th of the following year.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 3,
+  "s": "A patient's obstetrical history is recorded as G4P1112. How should the nurse interpret this GTPAL designation?",
+  "o": [
+   "4 pregnancies: 1 term birth, 1 preterm birth, 1 abortion/loss, 2 living children",
+   "4 pregnancies: 1 term birth, 1 living child, 1 twin birth, 2 losses",
+   "4 pregnancies: 2 term births, 1 preterm birth, 1 living child",
+   "4 pregnancies: 1 term birth, 2 preterm births, 1 living child"
+  ],
+  "r": "G4 = 4 total pregnancies; T1 = 1 term delivery (>37 wks); P1 = 1 preterm delivery (20-36.6 wks); A1 = 1 abortion/loss (<20 wks); L2 = 2 living children.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 4,
+  "s": "During a prenatal education class, a patient asks where the placenta normally implants. What is the nurse's best response?",
+  "o": [
+   "Lower segment of the uterus near the cervical os",
+   "Distal third of the fallopian tube",
+   "Upper posterior wall of the uterus",
+   "Middle anterior wall of the uterine fundus"
+  ],
+  "r": "The normal implantation site for the blastocyst/placenta is the upper posterior wall of the uterine fundus, which provides maximal blood supply.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 5,
+  "s": "A pregnant patient requires further teaching when she makes which statement regarding amniotic fluid functions?",
+  "o": [
+   "'The amniotic fluid cushions my baby from abdominal trauma.'",
+   "'The fluid helps keep a constant temperature around my baby.'",
+   "'The amniotic fluid provides the primary oxygen supply for my baby.'",
+   "'The fluid contains urine that my baby voids before birth.'"
+  ],
+  "r": "Amniotic fluid provides cushioning, temperature regulation, and room for fetal movement, but fetal oxygenation is delivered solely via the placenta and umbilical vein.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 6,
+  "s": "Which vessel carries oxygenated blood from the placenta to the developing fetus?",
+  "o": [
+   "One umbilical artery",
+   "Two umbilical veins",
+   "One umbilical vein",
+   "Ductus arteriosus"
+  ],
+  "r": "Umbilical circulation consists of ONE umbilical vein carrying oxygenated blood to the fetus, and TWO umbilical arteries carrying deoxygenated blood back to the placenta.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 7,
+  "s": "A nurse is reviewing fetal development milestones. At which embryonic stage is the fetus at the HIGHEST risk for major structural birth defects from teratogen exposure?",
+  "o": [
+   "Pre-conceptual stage (0–2 weeks)",
+   "Embryonic stage (3–8 weeks)",
+   "Early fetal stage (9–20 weeks)",
+   "Late fetal stage (21–38 weeks)"
+  ],
+  "r": "The embryonic stage (weeks 3–8) is the period of organogenesis when major body systems form, making it the most vulnerable window for teratogenic structural malformations.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 8,
+  "s": "What is the primary purpose of offering a Maternal Serum Alpha-Fetoprotein (MSAFP) screen at 15–20 weeks gestation?",
+  "o": [
+   "To definitively diagnose Trisomy 21 (Down Syndrome)",
+   "To serve as a screening test where abnormal results indicate a need for further diagnostic testing",
+   "To evaluate fetal pulmonary surfactant levels",
+   "To measure maternal glucose tolerance"
+  ],
+  "r": "MSAFP is a screening tool. Elevated levels suggest neural tube defects (spina bifida), while low levels suggest trisomies; abnormal results require confirmatory diagnostics like ultrasound or amniocentesis.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 9,
+  "s": "A patient presenting for her first prenatal visit confides that she ingests laundry starch daily due to strong cravings. What is the nurse's immediate priority action?",
+  "o": [
+   "Inform her firmly that this habit must stop immediately",
+   "Initiate a comprehensive nutritional assessment to evaluate dietary deficits and anemia risk",
+   "Schedule an emergency psychiatric evaluation",
+   "Reassure her that non-food cravings are harmless during pregnancy"
+  ],
+  "r": "Ingestion of non-food items (pica) indicates potential nutritional deficiencies, particularly iron-deficiency anemia. The nurse must assess the extent of pica and nutritional status.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 10,
+  "s": "Which pregnant patient should the nurse identify as being at the HIGHEST nutritional risk?",
+  "o": [
+   "A 30-year-old vegetarian pregnant with twins",
+   "A 16-year-old underweight adolescent with a 12-month-old child",
+   "A 35-year-old overweight woman with two school-aged children",
+   "A 25-year-old woman on a strict budget"
+  ],
+  "r": "An underweight adolescent with a close pregnancy interval (<2 years) faces dual developmental growth demands alongside fetal needs, making her highest risk.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 11,
+  "s": "A pregnant patient is prescribed prenatal vitamins containing folic acid and iron. Which statements by the nurse correctly explain the rationale for these supplements? (Select All That Apply)",
+  "o": [
+   "'Folic acid minimizes the risk of neural tube defects like spina bifida.'",
+   "'Supplemental iron supports increased maternal blood volume and prevents anemia.'",
+   "'You can stop taking supplements if you feel healthy and eat well.'",
+   "'Dietary intake alone during pregnancy may be inadequate for optimal fetal growth.'",
+   "'Folic acid and iron perform identical functions so only one is needed.'"
+  ],
+  "r": "Folic acid prevents neural tube defects, iron prevents maternal anemia, and dietary intake alone is often insufficient. Options C and E are incorrect.",
+  "c": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "n": 12,
+  "s": "A patient at 36 weeks gestation undergoes a Non-Stress Test (NST). How should the nurse explain the purpose of this test to the patient?",
+  "o": [
+   "'It determines whether your baby's lungs are mature enough for birth.'",
+   "'It evaluates your baby's heart rate accelerations to confirm adequate oxygenation and reserve.'",
+   "'It measures how well your baby will tolerate strong labor contractions.'",
+   "'It screens for maternal gestational diabetes.'"
+  ],
+  "r": "The NST assesses fetal well-being by measuring fetal heart rate accelerations in response to fetal movement, reflecting an intact autonomic nervous system and adequate placental reserve.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 13,
+  "s": "A nurse is teaching expectant parents about the risks of maternal alcohol consumption during pregnancy. Which fetal complication is directly linked to heavy intrauterine alcohol exposure?",
+  "o": [
+   "Low birth weight without structural defects",
+   "Distinctive facial anomalies and varying degrees of cognitive/mental disability",
+   "Neonatal necrotizing enterocolitis",
+   "Stained teeth buds and missing digits"
+  ],
+  "r": "Fetal Alcohol Syndrome (FAS) from heavy alcohol exposure causes central nervous system dysfunction (mental disability), facial dysmorphology (microcephaly, smooth philtrum), and growth restriction.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 14,
+  "s": "Maternal smoking during pregnancy is primarily associated with which adverse neonatal outcome?",
+  "o": [
+   "Low birth weight and intrauterine growth restriction (IUGR)",
+   "Congenital heart block",
+   "Neural tube defects",
+   "Limb reduction defects"
+  ],
+  "r": "Nicotine and carbon monoxide cause vasoconstriction and reduced oxygen delivery through the placenta, leading to fetal hypoxia, low birth weight, and IUGR.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 15,
+  "s": "A 17-year-old pregnant patient attends her prenatal visit. Which strategy by the nurse best promotes autonomy and engagement in her care?",
+  "o": [
+   "Allowing her to choose her own schedule of prenatal visits",
+   "Letting her select her preferred prenatal vitamin from a recommended list",
+   "Instructing her mother to manage all appointment reminders",
+   "Assigning her to record her blood pressure independently at home"
+  ],
+  "r": "Offering structured, safe choices—such as selecting a flavor/type of prenatal vitamin from an approved list—empowers adolescent patients and fosters therapeutic engagement.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 16,
+  "s": "A patient at 34 weeks gestation feels dizzy, lightheaded, and faint while lying supine for an abdominal exam. What is the nurse's immediate action?",
+  "o": [
+   "Administer oxygen via non-rebreather mask at 10 L/min",
+   "Turn the patient onto her side (lateral position)",
+   "Elevate her head to High-Fowler's position",
+   "Check her blood glucose level immediately"
+  ],
+  "r": "Supine hypotensive syndrome occurs when the gravid uterus compresses the inferior vena cava. Repositioning the patient to a lateral side-lying position immediately restores venous return and blood pressure.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 17,
+  "s": "Which physiological skin change observed in a 28-week pregnant patient is correctly documented as a dark vertical line running from the umbilicus to the pubic bone?",
+  "o": [
+   "Chloasma (melasma)",
+   "Striae gravidarum",
+   "Linea nigra",
+   "Telangiectatic nevi"
+  ],
+  "r": "Linea nigra is a hyperpigmented vertical line on the abdomen caused by increased melanocyte-stimulating hormone during pregnancy.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 18,
+  "s": "A patient at 12 weeks gestation asks why progesterone is essential to her pregnancy. What is the nurse's best explanation?",
+  "o": [
+   "'Progesterone stimulates uterine contractions during labor.'",
+   "'Progesterone maintains the uterine lining and prevents smooth muscle contractions.'",
+   "'Progesterone lowers maternal blood glucose for fetal consumption.'",
+   "'Progesterone promotes cervical softening and dilation.'"
+  ],
+  "r": "Progesterone ('the hormone of pregnancy') relaxes smooth muscle, suppresses uterine contractility, and maintains the endometrial lining to support gestation.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 19,
+  "s": "Which symptom reported by a pregnant patient requires IMMEDIATE clinical evaluation rather than reassurance?",
+  "o": [
+   "Mild lower extremity edema at the end of the day",
+   "Visual disturbances and severe continuous frontal headache",
+   "Increased clear vaginal discharge (leukorrhea)",
+   "Occasional heartburn following meals"
+  ],
+  "r": "Visual changes (blurred vision, scotomata) and severe headache are cardinal warning signs of severe preeclampsia requiring urgent assessment.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 20,
+  "s": "A nurse assesses a pregnant patient's vital signs and notes a resting heart rate increase of 12 bpm over her pre-pregnancy baseline. How should the nurse interpret this finding?",
+  "o": [
+   "Abnormal tachycardia requiring immediate ECG",
+   "Expected physiological adaptation to increased maternal cardiac output",
+   "Early sign of maternal dehydration or infection",
+   "Compensatory response to supine hypotension"
+  ],
+  "r": "Maternal heart rate increases by 10–15 bpm during pregnancy to support a 30%–50% increase in blood volume and cardiac output.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 21,
+  "s": "A patient undergoing a routine prenatal visit at 20 weeks asks about quickening. What description best fits this milestone?",
+  "o": [
+   "Rebound movement of the fetus during a cervical exam",
+   "Fetal descent into the pelvic inlet",
+   "The mother's initial perception of subtle fetal movements ('flutters')",
+   "Irregular painless uterine contractions"
+  ],
+  "r": "Quickening refers to the mother's first awareness of fetal movement, typically occurring between 16 and 20 weeks gestation.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 22,
+  "s": "Which hormone produced by the placenta is responsible for maternal insulin resistance during the second half of pregnancy?",
+  "o": [
+   "Human Chorionic Gonadotropin (hCG)",
+   "Human Placental Lactogen (hPL)",
+   "Estrogen",
+   "Relaxin"
+  ],
+  "r": "Human Placental Lactogen (hPL) acts as an insulin antagonist, increasing maternal insulin resistance to ensure adequate glucose availability for the growing fetus.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 23,
+  "s": "A nulligravida at 16 weeks gestation asks when the quad screen should be drawn. What is the recommended gestational window?",
+  "o": [
+   "6–10 weeks",
+   "15–20 weeks",
+   "24–28 weeks",
+   "32–36 weeks"
+  ],
+  "r": "The maternal quad screen (AFP, hCG, Unconjugated Estriol, Inhibin A) is optimal between 15 and 20 weeks gestation.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 24,
+  "s": "A nurse is reviewing blood work for a pregnant patient at 28 weeks. Which laboratory result represents a physiological alteration expected in normal pregnancy?",
+  "o": [
+   "Hemoglobin 10.8 g/dL and Hematocrit 33% (Physiological anemia)",
+   "White Blood Cell count 4,000 /mm³",
+   "Platelet count 80,000 /mm³",
+   "Fasting blood glucose 140 mg/dL"
+  ],
+  "r": "Plasma volume expands faster than red blood cell mass, creating hemodilution or 'physiologic anemia of pregnancy' (Hb >=10.5–11 g/dL is normal).",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 25,
+  "s": "What guidance should the nurse provide to a pregnant patient experiencing pyrosis (heartburn)?",
+  "o": [
+   "'Lie down flat for 30 minutes after taking a full meal.'",
+   "'Eat small, frequent meals and avoid lying down immediately after eating.'",
+   "'Drink large amounts of liquid during meals to speed digestion.'",
+   "'Take sodium bicarbonate after every meal.'"
+  ],
+  "r": "Progesterone relaxes the lower esophageal sphincter. Eating small, frequent meals and remaining upright post-meal minimizes acid reflux.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 26,
+  "s": "Which pregnant patient is at the HIGHEST risk for carrying a fetus with a trisomy anomaly such as Trisomy 21 (Down Syndrome)?",
+  "o": [
+   "A 22-year-old with a history of alcohol abuse",
+   "A 38-year-old Advanced Maternal Age (AMA) patient",
+   "A 19-year-old with low folic acid intake",
+   "A 28-year-old with gestational diabetes"
+  ],
+  "r": "Advanced Maternal Age (>=35 years at delivery) significantly increases the risk of chromosomal nondisjunction, resulting in trisomies such as Down Syndrome.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 27,
+  "s": "A patient at 12 weeks gestation reports severe nausea and vomiting with an 8% weight loss. Laboratory work reveals elevated urine ketones. What condition is present?",
+  "o": [
+   "Morning sickness",
+   "Hyperemesis gravidarum",
+   "Gestational trophoblastic disease",
+   "Acute gastroenteritis"
+  ],
+  "r": "Hyperemesis gravidarum is characterized by intractable vomiting, weight loss >5% of pre-pregnancy weight, dehydration, electrolyte imbalance, and ketonuria.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 28,
+  "s": "A nurse evaluates a patient's understanding of genetic counseling. Which statement indicates proper comprehension of the counselor's role?",
+  "o": [
+   "'The genetic counselor will tell us whether we must terminate a high-risk pregnancy.'",
+   "'The genetic counselor helps us assess our risk of passing on an inherited condition based on family history.'",
+   "'The counselor guarantees our baby will not have birth defects.'",
+   "'The counselor performs all amniocentesis procedures directly.'"
+  ],
+  "r": "Genetic counselors provide non-directive information regarding reproductive risks, inheritance patterns, and testing options based on family history.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 29,
+  "s": "During a physical exam, the provider notes a bluish-purple discoloration of the cervix and vaginal mucosa. How should the nurse document this finding?",
+  "o": [
+   "Goodell's sign",
+   "Hegar's sign",
+   "Chadwick's sign",
+   "McDonald's sign"
+  ],
+  "r": "Chadwick's sign is a probable sign of pregnancy characterized by bluish discoloration of the cervix, vagina, and labia caused by increased vascularity.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 30,
+  "s": "What is the primary clinical rationale for administering Rho(D) Immune Globulin (RhoGAM) at 28 weeks gestation to an Rh-negative patient?",
+  "o": [
+   "To treat active Rh hemolytic disease in the current fetus",
+   "To prevent the mother from forming antibodies against Rh-positive fetal blood cells",
+   "To stimulate fetal red blood cell production",
+   "To provide passive immunity to the newborn against viral infections"
+  ],
+  "r": "RhoGAM prevents maternal sensitization (antibody formation) when an Rh-negative mother is exposed to Rh-positive fetal blood cells.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 31,
+  "s": "A patient at 24 weeks gestation asks why she is scheduled for a 1-hour oral glucose tolerance test (OGTT). How should the nurse respond?",
+  "o": [
+   "'It screens for gestational diabetes by evaluating how your body processes sugar.'",
+   "'It checks if your baby is producing sufficient insulin.'",
+   "'It is a routine test for kidney function during pregnancy.'",
+   "'It measures your risk for developing preeclampsia.'"
+  ],
+  "r": "Routine screening for gestational diabetes occurs between 24 and 28 weeks gestation using a 50-gram 1-hour oral glucose challenge test.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 32,
+  "s": "A patient presents at 8 weeks gestation with light vaginal spotting and mild cramping. Cervical os is closed. What type of abortion is suspected?",
+  "o": [
+   "Threatened abortion",
+   "Inevitable abortion",
+   "Incomplete abortion",
+   "Missed abortion"
+  ],
+  "r": "Vaginal bleeding with mild cramping and a CLOSED cervical os in early pregnancy indicates a threatened abortion; pregnancy may still continue viability.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 33,
+  "s": "Which finding on an antepartum ultrasound is classified as a POSITIVE sign of pregnancy?",
+  "o": [
+   "Enlarged uterine fundus",
+   "Positive urine hCG result",
+   "Visualization of the fetal outline and cardiac activity",
+   "Softening of the lower uterine segment"
+  ],
+  "r": "Positive signs of pregnancy are attributed solely to the fetus: ultrasound visualization of fetus, auscultation of fetal heartbeat, and fetal movement felt by examiner.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 34,
+  "s": "A nurse is teaching a pregnant patient about exercise safety. Which instruction should be included?",
+  "o": [
+   "'Keep your heart rate above 160 bpm for maximum conditioning.'",
+   "'Avoid exercise in the supine position after the first trimester.'",
+   "'Perform hot yoga sessions daily to reduce joint stiffness.'",
+   "'Engage in contact sports as long as you feel comfortable.'"
+  ],
+  "r": "Exercising flat on the back after 13 weeks causes vena cava compression and decreased uteroplacental blood flow.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 35,
+  "s": "What is the baseline risk associated with TORCH infections during pregnancy?",
+  "o": [
+   "Increased risk of maternal postpartum hemorrhage",
+   "Ability to cross the placenta and cause fetal congenital anomalies or demise",
+   "Development of maternal gestational diabetes",
+   "Maternal Rh sensitization"
+  ],
+  "r": "TORCH pathogens (Toxoplasmosis, Other/Syphilis, Rubella, Cytomegalovirus, Herpes) cross the placenta and can cause severe fetal congenital malformations, growth restriction, or death.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 36,
+  "s": "A patient at 32 weeks gestation presents with constipation. What non-pharmacological nursing intervention is most appropriate?",
+  "o": [
+   "Recommend daily mineral oil doses",
+   "Encourage increased fluid intake, daily light walking, and high-fiber foods",
+   "Advise strict bed rest to avoid abdominal strain",
+   "Suggest limiting dietary fruits and vegetables"
+  ],
+  "r": "Progesterone reduces intestinal motility. Increasing fluid intake, dietary fiber, and moderate exercise naturally stimulates bowel function.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 37,
+  "s": "What uterine fundal height in centimeters is expected for a patient with a single fetus at 24 weeks gestation?",
+  "o": [
+   "16 cm",
+   "20 cm",
+   "24 cm (measured from symphysis pubis to fundus)",
+   "30 cm"
+  ],
+  "r": "Between 18 and 30 weeks gestation, fundal height in centimeters correlates closely (+/- 2 cm) with the number of weeks of gestation.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 38,
+  "s": "A patient at 36 weeks gestation reports experiencing painless, irregular uterine tightening. The nurse recognizes these as:",
+  "o": [
+   "True labor contractions",
+   "Braxton Hicks contractions",
+   "Cervical effacement contractions",
+   "Tetanic contractions"
+  ],
+  "r": "Braxton Hicks contractions are irregular, painless, non-progressive uterine tightenings that do not cause cervical change.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 39,
+  "s": "Which maternal immunization is strictly CONTRAINDICATED during pregnancy due to being a live attenuated virus vaccine?",
+  "o": [
+   "Inactivated Influenza vaccine",
+   "Tdap (Tetanus, Diphtheria, Pertussis)",
+   "MMR (Measles, Mumps, Rubella)",
+   "Hepatitis B vaccine"
+  ],
+  "r": "Live virus vaccines (MMR, Varicella) pose a theoretical risk of fetal infection and are contraindicated during pregnancy. MMR should be given postpartum.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 40,
+  "s": "A patient asks why folic acid intake (400–800 mcg/day) is critical prior to conception and during early pregnancy. The nurse explains it prevents:",
+  "o": [
+   "Fetal cardiac defects",
+   "Neural tube defects (anencephaly and spina bifida)",
+   "Fetal renal agenesis",
+   "Cleft lip and palate"
+  ],
+  "r": "Folic acid is essential for neural tube closure, which occurs within the first 28 days of conception, preventing spina bifida and anencephaly.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 41,
+  "s": "A patient at 41 weeks gestation is laboring on her hands and knees in bed, refusing to lie down because of severe, unrelenting back pain. Vaginal exam reveals 7 cm dilation, 80% effacement, +1 station, with the posterior fontanel palpated in the center of the cervical os. What is the fetal position?",
+  "o": [
+   "Occiput Anterior (OA)",
+   "Occiput Posterior (OP)",
+   "Right Sacrum Anterior (RSA)",
+   "Left Occiput Transverse (LOT)"
+  ],
+  "r": "Severe back pain ('back labor') with the posterior fontanel central indicates an Occiput Posterior (OP) position where the hard fetal occiput presses against the maternal sacrum.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 42,
+  "s": "Following an artificial rupture of membranes (AROM / amniotomy) by the provider, what assessment must the nurse perform IMMEDIATELY?",
+  "o": [
+   "Assess maternal temperature and blood pressure",
+   "Inspect vaginal discharge for odor and color",
+   "Evaluate fetal heart rate for signs of umbilical cord prolapse or compression",
+   "Measure uterine contraction duration and frequency"
+  ],
+  "r": "When membranes rupture, the sudden gush of amniotic fluid can carry the umbilical cord down into the cervix (prolapse). Monitoring FHR immediately detects cord compression.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 43,
+  "s": "A laboring patient is receiving an intravenous narcotic analgesic. Forty minutes later, she reports an intense urge to push. Cervical exam reveals 10 cm dilation, 100% effacement, and +3 station. What potential complication should the nurse anticipate at delivery?",
+  "o": [
+   "Maternal urinary retention",
+   "Neonatal respiratory depression at birth",
+   "Precipitous placental abruption",
+   "Fetal hyperbilirubinemia"
+  ],
+  "r": "Systemic narcotics administered close to delivery (within 1-2 hours) cross the placenta and can cause central nervous system and respiratory depression in the neonate, requiring Naloxone (Narcan) availability.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 44,
+  "s": "While reviewing an electronic fetal monitoring (EFM) tracing, the nurse notes gradual, smooth drops in fetal heart rate that mirror uterine contractions, beginning at the onset of the contraction and returning to baseline by the end of the contraction. How are these classified?",
+  "o": [
+   "Early decelerations caused by head compression",
+   "Late decelerations caused by uteroplacental insufficiency",
+   "Variable decelerations caused by umbilical cord compression",
+   "Prolonged decelerations caused by maternal hypotension"
+  ],
+  "r": "Early decelerations are benign, symmetrical decreases in FHR matching contraction timing caused by transient fetal head compression during cervical descent; no intervention is required.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 45,
+  "s": "A laboring patient's EFM strip displays repetitive late decelerations. What intrauterine resuscitation measures should the nurse initiate IMMEDIATELY? (Select All That Apply)",
+  "o": [
+   "Reposition the patient to a left lateral position",
+   "Increase the IV fluid infusion rate (fluid bolus)",
+   "Increase the oxytocin infusion rate to expedite labor",
+   "Administer oxygen via non-rebreather mask at 8–10 L/min",
+   "Discontinue oxytocin (Pitocin) if infusing"
+  ],
+  "r": "Late decelerations reflect uteroplacental insufficiency. Intrauterine resuscitation includes repositioning, IV fluid bolus, oxygen administration, and turning off oxytocin.",
+  "c": [
+   0,
+   1,
+   3,
+   4
+  ]
+ },
+ {
+  "n": 46,
+  "s": "What criterion classifies an EFM tracing as Category I (Normal)?",
+  "o": [
+   "Baseline 120–160 bpm, moderate variability, presence or absence of accelerations, NO late or variable decelerations",
+   "Baseline 170 bpm, minimal variability, presence of early decelerations",
+   "Absent baseline variability with recurrent late decelerations",
+   "Sinusoidal heart rate pattern for 20 minutes"
+  ],
+  "r": "Category I tracings are normal and strongly predictive of normal fetal acid-base status. Criteria: Baseline 110-160, moderate variability, no late/variable decels, early decels present/absent.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 47,
+  "s": "A patient is admitted to L&D for an oxytocin (Pitocin) induction. What is the best rationale for choosing external electronic fetal monitoring over internal monitoring at admission?",
+  "o": [
+   "The cervix is dilated less than 2 cm",
+   "Fetal membranes remain intact, presenting no indication for invasive monitoring",
+   "The fetus is at -2 station",
+   "Internal monitoring prevents maternal position changes"
+  ],
+  "r": "Internal fetal monitoring (FSE/IUPC) requires ruptured membranes and sufficient cervical dilation. Intact membranes protect against infection, making external monitoring the choice.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 48,
+  "s": "Which memory mnemonic helps nurses recall the etiology of fetal heart rate deceleration patterns on electronic fetal monitoring?",
+  "o": [
+   "REEDA",
+   "VEAL CHOP",
+   "APGAR",
+   "GTPAL"
+  ],
+  "r": "VEAL CHOP: Variable = Cord compression, Early = Head compression, Acceleration = Oxygenated/OK, Late = Placental insufficiency.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 49,
+  "s": "A patient at 40 weeks gestation calls L&D stating she is experiencing low back cramping that radiates to her lower abdomen and becomes stronger with walking. Cervical exam at the clinic was 2 cm, 60% effaced. What stage/phase of labor is she experiencing?",
+  "o": [
+   "Latent (early) phase of the First stage of labor",
+   "Active phase of the First stage of labor",
+   "Transition phase of the First stage of labor",
+   "Second stage of labor"
+  ],
+  "r": "First stage, Latent phase is characterized by regular, mild-to-moderate contractions (0–5 cm dilation) that often originate in the back and increase progressively.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 50,
+  "s": "During the transition phase of labor (8–10 cm dilation), a patient becomes irritable, restless, nauseated, and reports feeling an involuntary urge to push. What is the nurse's priority action?",
+  "o": [
+   "Encourage immediate pushing with glottis closure",
+   "Perform a sterile vaginal exam to verify complete cervical dilation (10 cm)",
+   "Administer an IV narcotic analgesic",
+   "Instruct the patient to lie supine"
+  ],
+  "r": "Pushing against an incompletely dilated cervix causes cervical edema and tearing. The nurse must confirm 10 cm dilation before instructing the patient to push.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 51,
+  "s": "What is the primary assessment priority for the nurse during the FOURTH stage of labor (first 1–2 hours postpartum)?",
+  "o": [
+   "Evaluating infant latch and breastfeeding success",
+   "Assessing maternal blood pressure, pulse, fundal firmness, and lochia flow",
+   "Educating the family on infant bathing techniques",
+   "Administering routine newborn immunizations"
+  ],
+  "r": "The fourth stage of labor is the critical stabilization period for maternal hemorrhage monitoring: vital signs, fundal position/tone, and lochia must be assessed every 15 minutes.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 52,
+  "s": "A patient receiving oxytocin (Pitocin) for labor augmentation experiences uterine hyperstimulation (tachysystole) defined as >5 contractions in 10 minutes. What is the nurse's FIRST action?",
+  "o": [
+   "Increase the oxytocin rate to complete labor quickly",
+   "Immediately stop (turn off) the oxytocin infusion",
+   "Administer oral analgesics",
+   "Perform a vaginal exam"
+  ],
+  "r": "Tachysystole impairs uteroplacental blood flow between contractions. Turning off oxytocin immediately reduces uterine activity and improves fetal oxygenation.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 53,
+  "s": "A laboring patient requests minimal interventions and exhibits quiet moaning, deep abdominal breathing, and side-lying position changes. How should the nurse evaluate her coping?",
+  "o": [
+   "Maladaptive labor response requiring immediate epidural consult",
+   "Effective, adaptive labor coping mechanisms",
+   "Precipitous labor progress requiring emergency prep",
+   "Severe fatigue requiring IV sedation"
+  ],
+  "r": "Quiet vocalizations, rhythmic breathing, and purposeful positioning reflect positive, adaptive coping during labor.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 54,
+  "s": "What is the cardinal movement of labor characterized by the fetal head turning from transverse to anteroposterior position as it navigates the pelvic outlet?",
+  "o": [
+   "Engagement",
+   "Internal rotation",
+   "Extension",
+   "External rotation (restitution)"
+  ],
+  "r": "Internal rotation allows the longest head diameter (anteroposterior) to align with the widest pelvic outlet diameter.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 55,
+  "s": "A patient at 39 weeks is admitted for a trial of labor after cesarean (TOLAC). Which clinical finding demands IMMEDIATE surgical intervention due to uterine rupture risk?",
+  "o": [
+   "Moderate lochia rubra",
+   "Sudden severe abdominal pain, loss of fetal station, and severe FHR bradycardia",
+   "Early decelerations during contractions",
+   "Contractions every 3 minutes lasting 60 seconds"
+  ],
+  "r": "Uterine rupture presents with sudden sharp abdominal pain, cessation of uterine contractions, loss of fetal station, maternal shock, and severe fetal distress/bradycardia.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 56,
+  "s": "An epidural block is administered to a laboring patient. Which maternal complication is most common immediately following epidural placement?",
+  "o": [
+   "Severe hypertension",
+   "Maternal hypotension",
+   "Respiratory depression",
+   "Hyperthermia"
+  ],
+  "r": "Epidural anesthesia causes sympathetic blockade leading to peripheral vasodilation and maternal hypotension. Pre-hydration with an IV fluid bolus (500–1000 mL) reduces this risk.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 57,
+  "s": "If a patient experiences severe hypotension following epidural placement (BP drops to 84/48 mmHg), what immediate nursing actions are indicated? (Select All That Apply)",
+  "o": [
+   "Turn the patient onto her left side",
+   "Increase the IV fluid infusion rate",
+   "Administer IV Ephedrine as ordered",
+   "Apply supplemental oxygen via facemask",
+   "Place the patient in High-Fowler's position"
+  ],
+  "r": "Interventions for post-epidural hypotension include lateral positioning, IV fluid bolus, oxygen, and vasopressors (Ephedrine). High-Fowler's exacerbates hypotension.",
+  "c": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "n": 58,
+  "s": "A nurse assesses a laboring patient's cervix as 5 cm dilated, 80% effaced, and at 0 station. What does '0 station' indicate?",
+  "o": [
+   "The presenting part is 2 cm above the ischial spines",
+   "The presenting part is level with the maternal ischial spines (engaged)",
+   "The presenting part is visible at the vaginal introitus",
+   "The cervix is completely effaced"
+  ],
+  "r": "Station measures fetal descent in centimeters relative to the ischial spines. Station 0 indicates the biparietal diameter has reached the ischial spines (engagement).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 59,
+  "s": "What is the primary benefit of encouraging frequent position changes and ambulation during active labor?",
+  "o": [
+   "Eliminates the need for fetal monitoring",
+   "Uses gravity to promote fetal descent, increases contraction efficiency, and reduces back pain",
+   "Prevents premature rupture of membranes",
+   "Guarantees a delivery without lacerations"
+  ],
+  "r": "Maternal mobility and upright positioning enhance pelvic dimensions, improve uterine blood flow, and accelerate labor progression.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 60,
+  "s": "A patient at 40 weeks gestation presents to triage believing she is in labor. Which assessment finding confirms TRUE labor versus false labor?",
+  "o": [
+   "Contractions that stop when the patient ambulates and drinks water",
+   "Pain located exclusively in the anterior lower abdomen",
+   "Progressive cervical effacement and dilation over time",
+   "Presence of irregular Braxton Hicks contractions"
+  ],
+  "r": "The hallmark feature distinguishing true labor from false labor is progressive cervical change (effacement and dilation).",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 61,
+  "s": "During labor induction with oxytocin, the nurse notes uterine contractions occurring every 90 seconds, lasting 95 seconds, with elevated resting tone. How should the nurse document this pattern?",
+  "o": [
+   "Normal active labor pattern",
+   "Uterine hyperstimulation (tachysystole)",
+   "Hypotonic labor dysfunction",
+   "Cervical dystocia"
+  ],
+  "r": "Tachysystole is defined as >5 contractions in 10 minutes, contractions lasting >90 seconds, or insufficient resting tone between contractions (<30 seconds).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 62,
+  "s": "A nurse is caring for a patient who has chosen an unmedicated birth. What non-pharmacological comfort measure utilizes firm pressure applied to the sacral area during contractions?",
+  "o": [
+   "Effleurage",
+   "Counterpressure",
+   "Biofeedback",
+   "Hydrotherapy"
+  ],
+  "r": "Counterpressure involves applying direct, firm pressure against the sacrum to relieve severe back discomfort caused by an occiput posterior fetal position.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 63,
+  "s": "What condition is characterized by a prolapsed umbilical cord visible or palpable at the vaginal introitus following rupture of membranes?",
+  "o": [
+   "Emergency situation requiring immediate elevation of presenting part and STAT C-section",
+   "Normal labor variation requiring observation",
+   "Indication for immediate oxytocin bolus",
+   "Complication treated by sitting the patient upright"
+  ],
+  "r": "Cord prolapse is a life-threatening emergency. The nurse must manually lift the presenting part off the cord, place the patient in knee-chest or Trendelenburg position, and call for emergency C-section.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 64,
+  "s": "Following delivery of the infant, what sign indicates placental separation during the THIRD stage of labor?",
+  "o": [
+   "Sudden lengthening of the umbilical cord and a gush of dark blood from the vagina",
+   "Maternal severe blood pressure drop",
+   "Cessation of uterine contractions",
+   "Inability to palpate the uterine fundus"
+  ],
+  "r": "Signs of placental separation: globular uterus, lengthening of the umbilical cord, and a sudden gush of vaginal blood.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 65,
+  "s": "A patient who is GBS (Group B Streptococcus) positive presents in active labor with intact membranes. What is the standard antibiotic prophylaxis protocol?",
+  "o": [
+   "Oral Amoxicillin for 10 days post-delivery",
+   "Intravenous Penicillin G administered at least 4 hours prior to birth",
+   "Intramuscular Ceftriaxone single dose at discharge",
+   "No treatment required if membranes are intact"
+  ],
+  "r": "GBS positive mothers require IV Penicillin G (or Ampicillin) initiated at least 4 hours before delivery to prevent neonatal GBS sepsis/pneumonia.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 66,
+  "s": "What assessment finding on an EFM strip indicates moderate baseline variability?",
+  "o": [
+   "Amplitude range of 6 to 25 beats per minute",
+   "Amplitude range <= 5 beats per minute",
+   "Flat line with 0 beats per minute variation",
+   "Amplitude range > 25 beats per minute"
+  ],
+  "r": "Moderate variability (6-25 bpm fluctuation) is the single most reliable indicator of adequate fetal cardiac oxygenation and an intact central nervous system.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 67,
+  "s": "A laboring patient's membranes rupture spontaneously. The fluid is dark green and thick. What potential neonatal complication should the delivery team prepare for?",
+  "o": [
+   "Neonatal hyperglycemia",
+   "Meconium Aspiration Syndrome (MAS)",
+   "Congenital dermal melanocytosis",
+   "Erythema toxicum"
+  ],
+  "r": "Meconium-stained amniotic fluid indicates fetal passage of stool in utero (often due to hypoxic stress). The infant is at risk for meconium aspiration syndrome at birth.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 68,
+  "s": "A patient at 38 weeks with a history of precipitous labor (labor lasting <3 hours) arrives at triage stating 'the baby is coming.' What is the nurse's primary action?",
+  "o": [
+   "Escort the patient to complete registration paperwork",
+   "Inspect the perineum for fetal crowning while calling for emergency birth supplies",
+   "Administer an IV narcotic to slow contractions",
+   "Instruct the patient to hold her breath and hold the baby in"
+  ],
+  "r": "In precipitous labor, the nurse must rapidly evaluate the perineum for crowning, support the presenting part, and prepare for emergency delivery.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 69,
+  "s": "Which labor complication occurs when the fetal head delivers but the anterior shoulder becomes wedged behind the maternal symphysis pubis?",
+  "o": [
+   "Shoulder dystocia",
+   "Cephalopelvic disproportion",
+   "Uterine inversion",
+   "Cervical dystocia"
+  ],
+  "r": "Shoulder dystocia is an emergency where the anterior shoulder gets trapped under the pubic arch. Interventions include McRoberts maneuver and suprapubic pressure.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 70,
+  "s": "What nursing intervention is executed during the McRoberts maneuver for shoulder dystocia?",
+  "o": [
+   "Applying strong fundal pressure",
+   "Sharply flexing the mother's thighs back against her abdomen",
+   "Placing the patient in High-Fowler's position",
+   "Administering a bolus of oxytocin"
+  ],
+  "r": "McRoberts maneuver involves hyperflexing the mother's legs against her abdomen to flatten the sacral curve and widen the pelvic outlet. Fundal pressure is strictly prohibited.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 71,
+  "s": "Why is FUNDAL PRESSURE strictly prohibited during management of shoulder dystocia?",
+  "o": [
+   "It increases maternal nausea",
+   "It further impacts the fetal shoulder behind the symphysis pubis and increases uterine rupture risk",
+   "It causes immediate fetal bradycardia",
+   "It prevents placental separation"
+  ],
+  "r": "Fundal pressure pushes the shoulder tighter against the pelvic bone, increasing risks of uterine rupture and severe brachial plexus nerve injury.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 72,
+  "s": "What is the maximum duration recommended for second-stage pushing before re-evaluating labor progress in a nulliparous woman with an epidural?",
+  "o": [
+   "1 hour",
+   "3–4 hours",
+   "6 hours",
+   "30 minutes"
+  ],
+  "r": "Guidelines allow 3–4 hours of pushing in nulliparous women with an epidural, provided fetal and maternal monitoring remain reassuring.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 73,
+  "s": "During labor assessment, Leopold's maneuvers reveal a soft, irregular mass in the fundus and a hard, smooth, continuous surface on the maternal left side. Where should the nurse place the Doppler ultrasound transducer to hear fetal heart tones?",
+  "o": [
+   "Right upper quadrant",
+   "Left lower quadrant",
+   "Right lower quadrant",
+   "Direct center over umbilicus"
+  ],
+  "r": "Fetal heart tones are heard clearest through the fetal back. With the back on the left side and head downward (vertex), the FHT transducer is placed in the LLQ.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 74,
+  "s": "A patient at 40 weeks gestation receives a Bishop Score assessment of 9 prior to scheduled induction. How should the nurse interpret this result?",
+  "o": [
+   "Unfavorable cervix requiring cervical ripening agents",
+   "Favorable cervix with high likelihood of successful induction",
+   "High risk for shoulder dystocia",
+   "Indication for immediate C-section"
+  ],
+  "r": "A Bishop score >=8 indicates a favorable, ripe cervix with induction success rates comparable to spontaneous labor.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 75,
+  "s": "Which pharmacological agent is commonly applied topically to the cervix for pre-induction cervical ripening?",
+  "o": [
+   "Oxytocin (Pitocin)",
+   "Dinoprostone (Cervidil) or Misoprostol (Cytotec)",
+   "Magnesium Sulfate",
+   "Terbutaline"
+  ],
+  "r": "Prostaglandin E1 (Misoprostol) and E2 (Dinoprostone) dissolve cervical collagen and soften the cervix prior to oxytocin induction.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 76,
+  "s": "A patient receiving oxytocin induction develops 6 contractions in 10 minutes with late decelerations. What medication should the nurse anticipate if stopping oxytocin does not resolve the tachysystole?",
+  "o": [
+   "Terbutaline (subcutaneous tocolytic)",
+   "Methergine",
+   "Misoprostol",
+   "Diphenhydramine"
+  ],
+  "r": "Terbutaline is a beta-adrenergic agonist that relaxes uterine smooth muscle, used as a tocolytic to stop uterine tachysystole.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 77,
+  "s": "What is the primary clinical goal of controlling maternal pain during labor?",
+  "o": [
+   "To eliminate all physiological sensation",
+   "To reduce maternal stress, decrease hyperventilation, and optimize uteroplacental perfusion",
+   "To prevent neonatal jaundice",
+   "To shorten the third stage of labor"
+  ],
+  "r": "Uncontrolled severe pain causes maternal catecholamine release, vasoconstriction, and reduced placental blood flow. Pain relief supports maternal-fetal stability.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 78,
+  "s": "A laboring patient experiences a gush of clear amniotic fluid. Nitrazine paper test turns deep blue (pH 7.0). How does the nurse interpret this test?",
+  "o": [
+   "Negative for amniotic fluid (acidic result)",
+   "Positive for amniotic fluid (alkaline result confirming ROM)",
+   "Inconclusive result requiring urine culture",
+   "Indication of severe vaginal infection"
+  ],
+  "r": "Amniotic fluid is alkaline (pH 7.0–7.5) and turns Nitrazine paper blue. Vaginal secretions are acidic (pH 4.5–5.5) and remain yellow/olive.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 79,
+  "s": "What characteristic microscopic pattern confirms rupture of membranes when amniotic fluid dries on a glass slide?",
+  "o": [
+   "Cellular haloing",
+   "Ferning pattern",
+   "Rouleaux formation",
+   "Cobblestone appearance"
+  ],
+  "r": "Ferning (crystallization of amniotic fluid proteins and sodium chloride) under microscope review is definitive confirmation of ROM.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 80,
+  "s": "A nurse cares for a patient immediately following delivery of the placenta. What medication is routinely administered IM or IV bolus to prevent postpartum uterine atony?",
+  "o": [
+   "Oxytocin (Pitocin)",
+   "Magnesium Sulfate",
+   "Terbutaline",
+   "Nifedipine"
+  ],
+  "r": "Routine prophylactic administration of oxytocin after placental delivery stimulates uterine contraction and prevents postpartum hemorrhage.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 81,
+  "s": "Approximately 24 hours following an uncomplicated vaginal delivery of a 7 lb 8 oz infant, the nurse assesses the maternal fundus. What finding is expected?",
+  "o": [
+   "Boggy fundus located 3 cm above the umbilicus",
+   "Firm fundus located at the midline, approximately 1 cm below the umbilicus",
+   "Non-palpable fundus deep within the pelvic cavity",
+   "Firm fundus displaced to the far right upper quadrant"
+  ],
+  "r": "At 24 hours postpartum, the normal fundus should be firm, midline, and located approximately 1 cm (fingerbreadth) below the umbilicus.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 82,
+  "s": "On postpartum day 2, a patient's fundus is palpated 2 cm above the umbilicus and displaced to the right side of the abdomen. What is the nurse's FIRST action?",
+  "o": [
+   "Administer a PRN dose of Methergine IM",
+   "Assist the patient to the bathroom to void (empty her bladder)",
+   "Perform vigorous fundal massage for 15 minutes",
+   "Notify the health care provider of uterine subinvolution"
+  ],
+  "r": "A full bladder displaces the uterus upward and to the right, preventing effective uterine contraction. Voiding restores normal fundal positioning.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 83,
+  "s": "Which lochia assessment on postpartum day 3 represents an EXPECTED normal finding?",
+  "o": [
+   "Lochia rubra saturating two perineal pads per hour",
+   "Lochia serosa, pinkish-brown in color, moderate amount without large clots",
+   "Lochia alba with a foul, malodorous odor",
+   "Absence of lochia flow"
+  ],
+  "r": "Lochia transitions from lochia rubra (days 1–3, red) to lochia serosa (days 4–10, pinkish-brown) to lochia alba (days 10–14+, yellow-white).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 84,
+  "s": "A postpartum patient saturates a perineal pad in 45 minutes and reports feeling lightheaded. What is the nurse's IMMEDIATE priority nursing intervention?",
+  "o": [
+   "Obtain a clean-catch urine specimen",
+   "Massage the uterine fundus immediately to stimulate contraction",
+   "Place the patient in High-Fowler's position",
+   "Administer oral pain medication"
+  ],
+  "r": "Uterine atony is the leading cause of early postpartum hemorrhage. Massaging a boggy fundus stimulates uterine muscle contraction and compresses bleeding vessels.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 85,
+  "s": "A client who is Rh-negative gives birth to an Rh-positive infant. Within what timeframe post-delivery must Rho(D) Immune Globulin (RhoGAM) be administered to prevent maternal sensitization?",
+  "o": [
+   "Within 24 hours",
+   "Within 72 hours",
+   "Within 1 week",
+   "Prior to discharge at 2 weeks"
+  ],
+  "r": "RhoGAM must be administered within 72 hours post-delivery to destroy Rh-positive fetal red blood cells in maternal circulation before antibody formation occurs.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 86,
+  "s": "A postpartum patient who is non-immune to Rubella receives the MMR vaccine prior to discharge. What critical health teaching must the nurse provide?",
+  "o": [
+   "'Avoid breastfeeding for 2 weeks after receiving the vaccine.'",
+   "'Avoid becoming pregnant for at least 1 month (28 days) following vaccination.'",
+   "'Expect severe joint inflammation lasting several months.'",
+   "'Isolate from your infant for 48 hours.'"
+  ],
+  "r": "MMR is a live attenuated virus vaccine. Patients must avoid pregnancy for 28 days post-vaccination due to theoretical risks of teratogenic fetal infection.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 87,
+  "s": "What is the most effective immediate nursing action to prevent hypothermia and secondary hypoglycemia in a newborn during the first hour of life?",
+  "o": [
+   "Place the infant under a radiant warmer dressed in a diaper",
+   "Place the newborn skin-to-skin on the parent's chest covered with a warm blanket",
+   "Swaddle the infant in three cotton blankets and place in a bassinet",
+   "Administer 10% dextrose water orally immediately"
+  ],
+  "r": "Skin-to-skin contact ('Kangaroo care') provides optimal thermoregulation, stabilizes heart rate and breathing, and prevents cold stress and hypoglycemia.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 88,
+  "s": "An infant born at 39 weeks weighs 3,500 grams at birth. On day 3 of life, the newborn weighs 3,180 grams. How should the nurse evaluate this weight loss?",
+  "o": [
+   "Excessive weight loss indicating severe dehydration",
+   "Normal physiologic weight loss (approx. 9%, within expected 5%–10% range)",
+   "Failure to thrive requiring immediate formula supplementation",
+   "Pathological fluid retention"
+  ],
+  "r": "Newborns normally lose 5%–10% of their birth weight during the first 3–5 days of life due to fluid shifts and excretion, regaining birth weight by 10–14 days.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 89,
+  "s": "Why is Phytonadione (Vitamin K) administered IM to a newborn shortly after delivery?",
+  "o": [
+   "To stimulate liver enzyme maturation for bilirubin processing",
+   "To prevent Vitamin K Deficiency Bleeding (Hemorrhagic Disease of the Newborn)",
+   "To prevent neonatal hypoglycemia",
+   "To provide passive immunity against viral hepatitis"
+  ],
+  "r": "Newborns have a sterile gut devoid of bacterial flora needed to synthesize Vitamin K, resulting in low clotting factors (II, VII, IX, X) and bleeding risks.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 90,
+  "s": "A term infant develops jaundice at 14 hours of age. What historical factor explains this finding as PATHOLOGICAL jaundice?",
+  "o": [
+   "Infant is exclusively breastfed",
+   "Blood group incompatibility (Mother O-Negative, Infant A-Positive)",
+   "Normal birth weight loss of 6%",
+   "Delayed meconium passage at 12 hours"
+  ],
+  "r": "Jaundice appearing WITHIN the first 24 hours of life is PATHOLOGICAL, most commonly caused by ABO or Rh isoimmunization hemolysis. Physiologic jaundice appears AFTER 24 hours.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 91,
+  "s": "When assisting a mother with infant latch, the nurse strokes the infant's cheek with the nipple. Which normal newborn reflex is being elicited?",
+  "o": [
+   "Moro reflex",
+   "Rooting reflex",
+   "Babinski reflex",
+   "Tonic neck reflex"
+  ],
+  "r": "Stroking the cheek causes the infant to turn the head toward the stimulus and open the mouth wide (rooting reflex), facilitating proper latch.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 92,
+  "s": "What diaper output pattern indicates adequate hydration and milk intake in a 5-day-old infant?",
+  "o": [
+   "1 wet diaper and 1 stool per day",
+   "At least 6 to 8 wet diapers and 3 to 4 soft, yellow seedy stools per 24 hours",
+   "2 wet diapers containing dark urate crystals",
+   "12 wet diapers with hard, dark green stools"
+  ],
+  "r": "By day 4–5 of life, adequate intake is evidenced by 6–8 wet diapers daily and transition to seedy yellow milk stools.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 93,
+  "s": "A nurse assesses a newborn's head and notes a soft tissue swelling that crosses the sagittal suture line. How should this finding be documented?",
+  "o": [
+   "Cephalhematoma",
+   "Caput succedaneum",
+   "Subgaleal hemorrhage",
+   "Hydrocephalus"
+  ],
+  "r": "Caput succedaneum is edematous swelling of the scalp presenting at birth that CROSSES suture lines and resolves in a few days. Cephalhematoma does NOT cross suture lines.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 94,
+  "s": "In contrast to caput succedaneum, a cephalhematoma is characterized by:",
+  "o": [
+   "Edema present over the entire scalp crossing all sutures",
+   "Bleeding contained beneath the periosteum that DOES NOT cross suture lines and increases jaundice risk",
+   "Rapid resolution within 24 hours",
+   "Association with congenital hydrocephalus"
+  ],
+  "r": "Cephalhematoma is a collection of blood between periosteum and skull bone; it is bounded by suture lines and breaks down RBCs, increasing hyperbilirubinemia risk.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 95,
+  "s": "A newborn exhibits small, white, pinpoint papules on the bridge of the nose and chin caused by plugged sebaceous glands. The nurse identifies these as:",
+  "o": [
+   "Erythema toxicum",
+   "Milia",
+   "Vernix caseosa",
+   "Telangiectatic nevi"
+  ],
+  "r": "Milia are benign, keratin-filled cysts/plugged sebaceous glands on the face that resolve spontaneously without treatment.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 96,
+  "s": "What instruction regarding umbilical cord care should be provided to parents prior to discharge?",
+  "o": [
+   "'Apply alcohol rubs to the stump after every diaper change.'",
+   "'Keep the cord clean, dry, open to air, and fold the diaper down below the stump.'",
+   "'Submerge the baby in a full tub bath daily.'",
+   "'Cover the stump with petroleum jelly and sterile gauze.'"
+  ],
+  "r": "Modern cord care emphasizes keeping the stump clean, dry, and exposed to air. Tub baths are avoided until the cord falls off (7–14 days).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 97,
+  "s": "A nurse assesses a 1-minute APGAR score: Heart rate 110 (2), slow/irregular respiratory effort (1), flexed extremities (1), grimace on suctioning (1), body pink with blue extremities (1). What is the total APGAR score?",
+  "o": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "r": "APGAR breakdown: HR >100 = 2; Resp slow/irregular = 1; Muscle tone flexed = 1; Reflex grimace = 1; Color acrocyanotic = 1. Total = 6 (moderate distress).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 98,
+  "s": "What newborn blood glucose level on a heelstick requires immediate clinical intervention per hospital hypoglycemia protocol?",
+  "o": [
+   "55 mg/dL",
+   "48 mg/dL",
+   "Less than 40–45 mg/dL",
+   "65 mg/dL"
+  ],
+  "r": "In a term infant, blood glucose <40–45 mg/dL is hypoglycemic, requiring immediate feeding (breastmilk/formula) or IV dextrose if symptomatic.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 99,
+  "s": "A postpartum patient asks why she experiences sharp abdominal cramping ('afterpains') while breastfeeding her infant. What is the nurse's explanation?",
+  "o": [
+   "'Breastfeeding causes release of oxytocin, which contracts the uterus to prevent hemorrhage.'",
+   "'Sucking causes gas buildup in your intestinal tract.'",
+   "'Afterpains indicate a retained placental fragment.'",
+   "'Prolactin causes pelvic muscle spasms.'"
+  ],
+  "r": "Suckling triggers maternal pituitary release of oxytocin, which stimulates the Let-Down reflex AND causes uterine muscle contractions (afterpains) to promote involution.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 100,
+  "s": "Which nursing measure provides relief for a non-breastfeeding mother experiencing painful breast engorgement on postpartum day 3?",
+  "o": [
+   "Taking warm showers and expressing milk manually",
+   "Applying ice packs, wearing a supportive bra 24/7, and avoiding breast stimulation",
+   "Using a mechanical breast pump every 2 hours",
+   "Drinking extra warm fluids"
+  ],
+  "r": "To suppress lactation and relieve engorgement in non-nursing mothers: cold compresses/ice, firm supportive bra, analgesics, and strict avoidance of nipple stimulation.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 101,
+  "s": "What additional caloric intake per day is recommended for a lactating woman during the first 6 months postpartum?",
+  "o": [
+   "100 extra calories",
+   "330–500 extra calories",
+   "1,000 extra calories",
+   "No extra calories needed"
+  ],
+  "r": "Breastfeeding requires an additional 330–500 kcal/day above non-pregnant baseline requirements to maintain milk supply.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 102,
+  "s": "A nurse assesses a 2-day-old infant and notes a rash with red macules and central yellow/white papules scattered over the trunk ('flea-bite' appearance). This is:",
+  "o": [
+   "Impetigo neonatorum",
+   "Erythema toxicum neonatorum (normal newborn rash)",
+   "Monilia infection",
+   "Nevus flammeus"
+  ],
+  "r": "Erythema toxicum is a benign, self-limiting inflammatory skin rash common in term newborns that requires no treatment.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 103,
+  "s": "What sign in a newborn indicates respiratory distress requiring IMMEDIATE oxygenation support and evaluation?",
+  "o": [
+   "Abdominal breathing pattern",
+   "Intercostal retractions, nasal flaring, and grunting",
+   "Transient acrocyanosis at 30 minutes of life",
+   "Irregular respiration rate of 48 breaths/min"
+  ],
+  "r": "Signs of neonatal respiratory distress: sternal/intercostal retractions, nasal flaring, expiratory grunting, tachypnea (>60), and central cyanosis.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 104,
+  "s": "When assessing a post-term infant (delivered at 42.2 weeks), what physical characteristics should the nurse expect?",
+  "o": [
+   "Abundant vernix caseosa and dense lanugo covering the back",
+   "Dry, peeling, cracked skin, absence of vernix, long nails, and wasting of subcutaneous fat",
+   "Smooth, translucent skin with visible venules",
+   "Flat pinnae without cartilage recoil"
+  ],
+  "r": "Post-maturity syndrome features: dry, leathery, desquamating skin, loss of subcutaneous fat (placental insufficiency), long hair/nails, and absence of vernix/lanugo.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 105,
+  "s": "What condition is suspected if a newborn's Moro (startle) reflex is asymmetric, with the left arm extending fully while the right arm remains limp?",
+  "o": [
+   "Normal neurological variation",
+   "Clavicle fracture or brachial plexus injury (Erb's palsy)",
+   "Intracranial hemorrhage",
+   "Spinal cord transection"
+  ],
+  "r": "An asymmetric Moro reflex suggests birth trauma such as a fractured clavicle or brachial plexus injury on the affected side.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 106,
+  "s": "What is the rationale for administering Erythromycin ophthalmic ointment into a newborn's eyes within 1–2 hours of birth?",
+  "o": [
+   "To prevent viral conjunctivitis",
+   "To prevent ophthalmia neonatorum caused by Neisseria gonorrhoeae and Chlamydia trachomatis",
+   "To treat congenital cataracts",
+   "To clear normal birth canal mucus"
+  ],
+  "r": "Prophylactic erythromycin eye ointment is legally mandated to prevent gonococcal/chlamydial ophthalmia neonatorum, which can cause neonatal blindness.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 107,
+  "s": "A nurse notes a Bluish-grey macule over the sacral region of a dark-skinned newborn. This is correctly documented as:",
+  "o": [
+   "Port-wine stain",
+   "Congenital dermal melanocytosis (Mongolian spot)",
+   "Strawberry hemangioma",
+   "Ecchymosis"
+  ],
+  "r": "Congenital dermal melanocytosis (Mongolian spots) are benign, hyperpigmented slate-grey/blue marks common over the sacrum in dark-skinned infants; they fade over years.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 108,
+  "s": "What physiological change triggers closure of the foramen ovale immediately following a newborn's first breaths?",
+  "o": [
+   "Decreased systemic vascular resistance",
+   "Increased left atrial pressure exceeding right atrial pressure as pulmonary blood flow increases",
+   "Ligation of the umbilical cord",
+   "Drop in body temperature"
+  ],
+  "r": "Lung expansion reduces pulmonary vascular resistance. Increased pulmonary blood flow boosts return to the left atrium, closing the flap-like foramen ovale.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 109,
+  "s": "The ductus arteriosus in fetal circulation connects which two major blood vessels?",
+  "o": [
+   "Umbilical vein and inferior vena cava",
+   "Pulmonary artery and descending aorta",
+   "Right atrium and left atrium",
+   "Portal vein and hepatic vein"
+  ],
+  "r": "The ductus arteriosus shunts oxygenated blood from the pulmonary artery directly into the aorta, bypassing the non-functional fetal lungs.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 110,
+  "s": "What is the primary function of Vernix caseosa covering a newborn at birth?",
+  "o": [
+   "To prevent heat loss during delivery",
+   "To protect fetal skin from amniotic fluid maceration in utero and provide antibacterial defense",
+   "To stimulate respiratory center maturation",
+   "To absorb maternal hormones"
+  ],
+  "r": "Vernix caseosa is a cheese-like protective biofilm that hydrates fetal skin and acts as a barrier against amniotic fluid maceration.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 111,
+  "s": "A postpartum patient complains of severe perineal pain, rectal pressure, and inability to void, despite receiving pain medication. Fundus is firm. What complication should the nurse assess for?",
+  "o": [
+   "Uterine atony",
+   "Vaginal or vulvar hematoma",
+   "Retained placenta",
+   "Endometritis"
+  ],
+  "r": "A hematoma is a concealed collection of blood in pelvic tissues. Key signs: severe unrelenting perineal pain and pressure out of proportion to exam findings.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 112,
+  "s": "What diagnostic assessment finding indicates a clinical risk for Postpartum Depression (PPD) rather than temporary 'Postpartum Blues'?",
+  "o": [
+   "Mild tearfulness and fatigue on postpartum day 3 that resolves by day 8",
+   "Persistent feelings of sadness, worthlessness, inability to care for infant, and duration >2 weeks",
+   "Brief mood swings occurring when milk comes in",
+   "Anxiety regarding diaper changing techniques"
+  ],
+  "r": "Postpartum blues is mild, transient (resolves in 10-14 days). PPD is persistent (>2 weeks), disabling, features severe anxiety/anhedonia, and requires medical therapy.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 113,
+  "s": "A nurse assesses a bottle-feeding patient's infant feeding knowledge. Which statement indicates a need for FURTHER education?",
+  "o": [
+   "'I will wash all bottle parts with warm soapy water after every use.'",
+   "'I can propping the bottle on a pillow so the baby can feed independently in the crib.'",
+   "'I will never warm formula in a microwave oven.'",
+   "'I will throw away any formula remaining in the bottle after a feeding.'"
+  ],
+  "r": "Propping bottles increases risks of choking, aspiration, otitis media (ear infections), and tooth decay. Infants must always be held during feedings.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 114,
+  "s": "What temperature assessment in a 2-day-old postpartum mother requires immediate clinical evaluation for infection?",
+  "o": [
+   "Temperature 99.2 F (37.3 C) on day 1",
+   "Temperature 100.4 F (38.0 C) occurring on two consecutive occasions 24 hours apart AFTER the first 24 hours postpartum",
+   "Diaphoresis during the first night postpartum",
+   "Temperature 98.6 F"
+  ],
+  "r": "Postpartum infection (puerperal morbidity) is defined as temp >=100.4 F (38.0 C) on 2 consecutive 24-hour periods after the first 24 hours post-delivery.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 115,
+  "s": "What is the most common cause of early Postpartum Hemorrhage (PPH) occurring within the first 24 hours after delivery?",
+  "o": [
+   "Cervical lacerations",
+   "Uterine atony",
+   "Disseminated Intravascular Coagulation (DIC)",
+   "Uterine inversion"
+  ],
+  "r": "Uterine atony (failure of uterine muscle to contract and compress venous sinuses) accounts for 80%–90% of early PPH cases.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 116,
+  "s": "What clinical sign distinguishes uterine atony from a cervical/vaginal laceration as the source of postpartum bleeding?",
+  "o": [
+   "Atony presents with a firm fundus; lacerations present with a boggy fundus",
+   "Atony presents with a BOGGY fundus; lacerations present with continuous bright red bleeding despite a FIRM, contracted fundus",
+   "Atony causes severe hypertension",
+   "Lacerations cause dark brown lochia alba"
+  ],
+  "r": "Massaging a boggy fundus firms the uterus in atony. Continuous bright red bleeding with a FIRM fundus points to genital tract laceration.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 117,
+  "s": "A patient who delivered an 11 lb infant experiences heavy vaginal bleeding. The physician orders Methylergonovine (Methergine). What pre-existing condition is a CONTRAINDICATION for Methergine?",
+  "o": [
+   "Asthma",
+   "Maternal Hypertension or Preeclampsia",
+   "Diabetes mellitus",
+   "Hypothyroidism"
+  ],
+  "r": "Methergine causes smooth muscle constriction and severe peripheral vasoconstriction; it is strictly CONTRAINDICATED in patients with hypertension or preeclampsia.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 118,
+  "s": "If Methergine is contraindicated in a preeclamptic patient with uterine atony, which second-line uterotonic medication is contraindicated in patients with ASTHMA?",
+  "o": [
+   "Oxytocin",
+   "Carboprost Tromethamine (Hemabate)",
+   "Misoprostol (Cytotec)",
+   "Tranexamic acid"
+  ],
+  "r": "Carboprost (Hemabate, Prostaglandin F2-alpha) causes bronchospasm and is strictly CONTRAINDICATED in patients with asthma.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 119,
+  "s": "What assessment finding indicates effective treatment following administration of IV Oxytocin for postpartum uterine atony?",
+  "o": [
+   "Lochia flow becomes dark brown and malodorous",
+   "Uterine fundus becomes firm and well-contracted with decreased lochia flow",
+   "Blood pressure increases to 160/100 mmHg",
+   "Maternal urinary output drops to zero"
+  ],
+  "r": "Therapeutic goal of oxytocin is restoring uterine tone: firm, midline fundus and reduction of lochia to normal limits.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 120,
+  "s": "Prior to discharging a new mother, what instruction regarding physical activity safety should be provided?",
+  "o": [
+   "'Resume heavy weightlifting within 1 week.'",
+   "'Rest when the baby rests, avoid heavy lifting (nothing heavier than the baby), and avoid stair climbing as needed.'",
+   "'Perform vigorous abdominal crunches daily.'",
+   "'Avoid walking or light ambulation for 6 weeks.'"
+  ],
+  "r": "Postpartum discharge teaching emphasizes rest, gradual recovery, avoiding lifting objects heavier than the infant, and delaying strenuous exercise until cleared.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 121,
+  "s": "A patient at 32 weeks gestation with severe preeclampsia is receiving an IV Magnesium Sulfate infusion at 2 g/hr. What assessment finding indicates MAGNESIUM TOXICITY requiring immediate cessation of the infusion?",
+  "o": [
+   "Deep tendon reflexes 2+, respiratory rate 18/min, urine output 40 mL/hr",
+   "Absent deep tendon reflexes (0), respiratory rate 10/min, urine output 18 mL/hr",
+   "Serum magnesium level 5.5 mEq/L, flushing, warmth",
+   "Fetal heart rate baseline 135 bpm"
+  ],
+  "r": "Signs of Magnesium Toxicity: Loss of patellar reflexes (DTR 0), respiratory depression (<12/min), oliguria (<30 mL/hr), and confusion. Therapeutic range is 4–7 mEq/L.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 122,
+  "s": "What is the reversal ANTIMOTE for Magnesium Sulfate toxicity that must be readily available at the bedside?",
+  "o": [
+   "Naloxone (Narcan)",
+   "Calcium Gluconate",
+   "Protamine Sulfate",
+   "Vitamin K"
+  ],
+  "r": "Calcium Gluconate (1 gram IV over 3 minutes) is the specific antidote that reverses magnesium-induced respiratory and neuromuscular depression.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 123,
+  "s": "A patient at 33 weeks gestation presents with painless, bright red vaginal bleeding. Ultrasound confirms Placenta Previa. What action is STRICTLY CONTRAINDICATED?",
+  "o": [
+   "Continuous external fetal monitoring",
+   "Performing a digital vaginal exam",
+   "Administering IV fluids",
+   "Monitoring maternal blood pressure"
+  ],
+  "r": "Digital vaginal exams are strictly forbidden in placenta previa because inserting fingers into the cervix can puncture the placenta, triggering catastrophic hemorrhage.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 124,
+  "s": "In contrast to Placenta Previa, Abruptio Placentae (placental abruption) is characterized by:",
+  "o": [
+   "Painless, bright red bleeding with a soft uterus",
+   "Severe, unremitting abdominal pain, dark vaginal bleeding, a rigid board-like abdomen, and fetal distress",
+   "Absence of uterine contractions",
+   "Normal fetal heart rate baseline"
+  ],
+  "r": "Placental abruption (premature separation of placenta) features painful, dark bleeding, severe back/abdominal pain, uterine hypertonia (board-like rigidity), and fetal compromise.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 125,
+  "s": "A patient at 31 weeks gestation presents with mild contractions every 8 minutes, cervical dilation of 2 cm, and positive Fetal Fibronectin (fFN) test. What is the clinical interpretation of the positive fFN result?",
+  "o": [
+   "The patient has a 99% chance of delivering within 24 hours",
+   "The patient is at increased risk for preterm labor and delivery within the next 7–14 days",
+   "Fetal pulmonary surfactant levels are mature",
+   "The patient has an active bacterial vaginosis infection"
+  ],
+  "r": "Fetal fibronectin is 'biological glue.' A positive fFN test between 22 and 34 weeks indicates increased risk of preterm delivery within 1–2 weeks, prompting tocolytic and steroid therapy.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 126,
+  "s": "An antepartal patient at 32 weeks gestation in preterm labor receives Betamethasone IM. What is the primary therapeutic goal of this corticosteroid?",
+  "o": [
+   "To halt uterine contractions",
+   "To stimulate fetal lung maturation and surfactant production, reducing RDS risk",
+   "To treat maternal urinary infection",
+   "To raise maternal blood pressure"
+  ],
+  "r": "Antenatal corticosteroids (Betamethasone/Dexamethasone) accelerate fetal lung maturation and surfactant synthesis in fetuses <34 weeks, decreasing Respiratory Distress Syndrome (RDS) risk.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 127,
+  "s": "Which diagnostic laboratory acronym describes a severe complication of preeclampsia characterized by hemolysis, elevated liver enzymes, and low platelet count?",
+  "o": [
+   "TORCH",
+   "HELLP syndrome",
+   "DIC",
+   "ARDS"
+  ],
+  "r": "HELLP syndrome: Hemolysis (microangiopathic anemia), Elevated Liver enzymes (ALT/AST), and Low Platelets (<100,000 /mm³). It is a life-threatening obstetric emergency.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 128,
+  "s": "A preeclamptic patient on Magnesium Sulfate exhibits 4+ patellar deep tendon reflexes and positive ankle clonus (3 beats). How should the nurse interpret these findings?",
+  "o": [
+   "Expected therapeutic response to magnesium",
+   "Central nervous system hyperirritability indicating elevated risk for eclamptic seizures",
+   "Peripheral nerve damage from IV access",
+   "Indication for immediate oxytocin bolus"
+  ],
+  "r": "Hyperreflexia (4+) and ankle clonus reflect cortical irritability caused by cerebral edema in preeclampsia, signaling imminent eclamptic seizure risk.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 129,
+  "s": "A 28-year-old patient presents to the ED with severe right lower quadrant abdominal pain, missed menses, and dark vaginal spotting. Human chorionic gonadotropin (hCG) is positive. What high-risk condition is suspected?",
+  "o": [
+   "Placenta previa",
+   "Ectopic pregnancy",
+   "Hydatidiform mole",
+   "Molar pregnancy"
+  ],
+  "r": "Ectopic pregnancy (blastocyst implantation outside uterine cavity, usually fallopian tube) presents with unilateral pelvic pain, spotting, and positive hCG.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 130,
+  "s": "If an ectopic pregnancy ruptures, what clinical sign indicates severe internal hemoperitoneum?",
+  "o": [
+   "Referred shoulder pain (Kehr's sign) and signs of hypovolemic shock",
+   "Painless bright red bleeding",
+   "Glycosuria",
+   "Severe pedal edema"
+  ],
+  "r": "Rupture causes intra-abdominal hemorrhage. Blood irritating the diaphragm causes referred shoulder pain (Kehr's sign), accompanied by tachycardia and hypotension.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 131,
+  "s": "What medical management agent is indicated for an unruptured ectopic pregnancy when the gestational mass is <3.5 cm and hCG levels are low?",
+  "o": [
+   "Methotrexate (folic acid antagonist)",
+   "Terbutaline",
+   "Mifepristone",
+   "Oxytocin"
+  ],
+  "r": "Methotrexate stops rapidly dividing trophoblastic cells, allowing non-surgical resolution of an intact early ectopic pregnancy.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 132,
+  "s": "A patient presenting with painless dark brown vaginal discharge ('prune-juice' lochia), uterine size significantly larger than gestational age, and extremely high hCG levels is evaluated for:",
+  "o": [
+   "Ectopic pregnancy",
+   "Gestational Trophoblastic Disease (Hydatidiform Molar Pregnancy)",
+   "Placental abruption",
+   "Incompetent cervix"
+  ],
+  "r": "Hydatidiform mole is abnormal chorionic villi proliferation. Key signs: high hCG, snowstorm ultrasound pattern, hyperemesis, early preeclampsia, and 'prune juice' fluid.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 133,
+  "s": "Following evacuation of a hydatidiform molar pregnancy, what health teaching is CRITICAL regarding future monitoring?",
+  "o": [
+   "'You can attempt pregnancy again next month.'",
+   "'Avoid pregnancy for 1 year and obtain monthly serial serum hCG levels to monitor for choriocarcinoma.'",
+   "'No follow-up blood work is necessary.'",
+   "'You will require a total hysterectomy.'"
+  ],
+  "r": "Molar pregnancies carry a risk of malignant transformation into choriocarcinoma. Patients must avoid pregnancy for 1 year while hCG levels are monitored until zero.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 134,
+  "s": "A patient at 20 weeks gestation experiences painless cervical dilation and ballooning of membranes into the vagina, resulting in loss of pregnancy. What structural alteration is present?",
+  "o": [
+   "Uterine atony",
+   "Cervical insufficiency (incompetent cervix)",
+   "Endometriosis",
+   "Uterine fibroids"
+  ],
+  "r": "Cervical insufficiency is passive, painless dilation of the cervix during the second trimester leading to premature delivery or loss.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 135,
+  "s": "What surgical procedure is performed between 12 and 14 weeks gestation to reinforce an incompetent cervix?",
+  "o": [
+   "Myomectomy",
+   "Cervical cerclage (McDonald/Shirodkar procedure)",
+   "Dilatation and curettage",
+   "Tubal ligation"
+  ],
+  "r": "Cervical cerclage involves placing a heavy suture band around the internal cervical os to reinforce the cervix and prevent premature opening.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 136,
+  "s": "A patient at 36 weeks with preeclampsia exhibits epigastric/Right Upper Quadrant (RUQ) abdominal pain. What pathophysiological change causes this symptom?",
+  "o": [
+   "Uterine stretching",
+   "Hepatic ischemia, subcapsular hematoma, and liver capsule distention",
+   "Renal artery occlusion",
+   "Gallstone formation"
+  ],
+  "r": "Severe preeclampsia causes hepatic microvascular thrombosis, resulting in liver ischemia, elevated AST/ALT, and painful liver capsule stretch (RUQ pain).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 137,
+  "s": "What diagnostic parameter differentiates PREECLAMPSIA from ECLAMPSIA?",
+  "o": [
+   "Blood pressure >160/110 mmHg",
+   "Onset of generalized grand mal seizures or coma",
+   "Presence of 3+ proteinuria",
+   "Severe pedal edema"
+  ],
+  "r": "Eclampsia is defined as the onset of new-onset tonic-clonic seizure activity or coma in a patient with preeclampsia, not attributable to other neurological causes.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 138,
+  "s": "What is the primary clinical rationale for maintaining a quiet, darkened room and limiting visitors for a patient hospitalized with severe preeclampsia?",
+  "o": [
+   "To promote normal sleep cycles",
+   "To reduce central nervous system stimulation and decrease seizure risk",
+   "To prevent hospital-acquired infection",
+   "To lower blood glucose levels"
+  ],
+  "r": "Auditory and visual stimuli can trigger cerebral cortical excitation and precipitate eclamptic seizures in a hyperreflexic patient.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 139,
+  "s": "A patient at 30 weeks gestation presents with suspected Premature Rupture of Membranes (PROM). What medication is ordered to delay labor for 48 hours to allow steroid lung maturation?",
+  "o": [
+   "Tocolytics (e.g., Nifedipine, Indomethacin, Terbutaline)",
+   "Oxytocin",
+   "Methergine",
+   "Dinoprostone"
+  ],
+  "r": "Tocolytics inhibit uterine smooth muscle contractions, buying 48 hours to administer antenatal corticosteroids for fetal lung surfactant production.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 140,
+  "s": "A laboring patient experiencing an oxytocin induction reports a sudden tearing abdominal pain followed by complete cessation of contractions and fetal bradycardia. What is the immediate intervention?",
+  "o": [
+   "Increase oxytocin rate",
+   "Prepare patient for STAT Emergency Cesarean Section",
+   "Place patient in Fowler's position",
+   "Administer epidural bolus"
+  ],
+  "r": "Uterine rupture requires immediate laparotomy and emergency C-section to deliver the fetus and control maternal hemorrhage.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 141,
+  "s": "What is the most common cause of DIC (Disseminated Intravascular Coagulation) in high-risk obstetric patients?",
+  "o": [
+   "Mild gestational hypertension",
+   "Placental abruption, severe preeclampsia, missed abortion, or amniotic fluid embolism",
+   "Gestational diabetes",
+   "Ectopic pregnancy"
+  ],
+  "r": "Widespread tissue factor release from placental abruption, retained dead fetus, or amniotic fluid embolism triggers catastrophic consumption of clotting factors (DIC).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 142,
+  "s": "A patient experiencing DIC demonstrates bleeding from IV sites, nosebleeds, and petechiae. What laboratory finding confirms DIC?",
+  "o": [
+   "Elevated fibrinogen and high platelets",
+   "Decreased fibrinogen, decreased platelets, elevated D-dimer, and prolonged PT/PTT",
+   "Normal hemoglobin and red blood cells",
+   "Low WBC count"
+  ],
+  "r": "DIC consumes platelets and fibrinogen while generating fibrin degradation products (elevated D-dimer) and prolonging coagulation times (PT/aPTT).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 143,
+  "s": "A patient in active labor experiences a sudden collapse, respiratory distress, cyanosis, cardiovascular collapse, and DIC shortly after rupture of membranes. What condition is present?",
+  "o": [
+   "Amniotic Fluid Embolism (Anaphylactoid Syndrome of Pregnancy)",
+   "Pulmonary embolism",
+   "Severe preeclampsia",
+   "Placenta previa"
+  ],
+  "r": "Amniotic fluid embolism occurs when amniotic fluid containing fetal debris enters maternal circulation, causing severe pulmonary vasospasm and cardiogenic shock.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 144,
+  "s": "What target blood pressure range is maintained when administering IV Labetalol or Hydralazine for severe preeclampsia (BP >=160/110 mmHg)?",
+  "o": [
+   "120/80 mmHg to avoid hypotension",
+   "Systolic 140–150 mmHg and Diastolic 90–100 mmHg (avoiding rapid hypotension to maintain placental perfusion)",
+   "90/60 mmHg",
+   "110/70 mmHg"
+  ],
+  "r": "Antihypertensive therapy aims to lower BP safely (SBP 140-150 / DBP 90-100) to prevent maternal stroke while preserving uteroplacental arterial perfusion.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 145,
+  "s": "A patient at 28 weeks gestation is diagnosed with Gestational Diabetes Mellitus (GDM). What is the initial management strategy?",
+  "o": [
+   "Immediate oral glyburide therapy",
+   "Dietary modification, carbohydrate counting, and regular exercise",
+   "High-dose insulin therapy",
+   "Strict bed rest"
+  ],
+  "r": "First-line management of GDM is nutritional therapy (dietitian consult) and moderate exercise. Insulin or oral hypoglycemics are added if glycemic goals are unmet.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 146,
+  "s": "What maternal fasting blood glucose target is recommended for a patient managing Gestational Diabetes?",
+  "o": [
+   "Less than 95 mg/dL",
+   "Less than 130 mg/dL",
+   "140–180 mg/dL",
+   "70–110 mg/dL post-meal"
+  ],
+  "r": "ACOG target glucose guidelines for GDM: Fasting <95 mg/dL, 1-hour postprandial <140 mg/dL, 2-hour postprandial <120 mg/dL.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 147,
+  "s": "Uncontrolled maternal hyperglycemia during pregnancy places the fetus at risk for which anatomical/metabolic complications?",
+  "o": [
+   "Fetal growth restriction and microcephaly",
+   "Fetal macrosomia (birth weight >4,000–4,500g), delayed lung surfactant production, and neonatal hypoglycemia",
+   "Congenital renal agenesis",
+   "Early placental separation"
+  ],
+  "r": "Maternal glucose crosses the placenta, stimulating fetal insulin secretion. Hyperinsulinemia acts as a growth hormone (macrosomia) and inhibits surfactant synthesis.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 148,
+  "s": "Why are neonates born to diabetic mothers at HIGH risk for hypoglycemia immediately following birth?",
+  "o": [
+   "Maternal insulin crosses the placenta and lowers neonatal glucose",
+   "High fetal insulin production continues post-birth, but the maternal glucose supply is abruptly severed",
+   "Neonatal liver cannot store glycogen",
+   "High bilirubin levels destroy glucose"
+  ],
+  "r": "The infant's hyperplastic pancreas continues producing high insulin levels in response to prior maternal hyperglycemia; after cord clamping, blood glucose drops rapidly.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 149,
+  "s": "A patient at 30 weeks gestation presents with fever, flank pain, costovertebral angle (CVA) tenderness, and dysuria. What diagnosis is suspected?",
+  "o": [
+   "Cystitis",
+   "Acute Pyelonephritis",
+   "Urolithiasis",
+   "Chorioamnionitis"
+  ],
+  "r": "Progesterone-induced ureteral stasis predisposes pregnant women to ascending UTIs resulting in pyelonephritis, a leading cause of preterm labor.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 150,
+  "s": "Why is acute pyelonephritis considered a severe high-risk obstetric complication?",
+  "o": [
+   "It causes fetal cardiac malformations",
+   "It carries high risks of maternal urosepsis, ARDS, and triggering preterm labor/delivery",
+   "It permanently damages fetal nephrons",
+   "It requires immediate hysterectomy"
+  ],
+  "r": "Endotoxins from pyelonephritis cause systemic inflammation, urosepsis, maternal respiratory distress (ARDS), and uterine contractions leading to preterm labor.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 151,
+  "s": "A patient at 36 weeks gestation presents with intrapartum fever (101.4 F), maternal tachycardia (118 bpm), fetal tachycardia (175 bpm), and purulent, foul-smelling amniotic fluid. What condition is present?",
+  "o": [
+   "Pyelonephritis",
+   "Chorioamnionitis (intra-amniotic infection)",
+   "Endometritis",
+   "Mastitis"
+  ],
+  "r": "Chorioamnionitis is bacterial infection of amniotic membranes/fluid. Diagnostic criteria: maternal fever, foul amniotic fluid, maternal/fetal tachycardia, and uterine tenderness.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 152,
+  "s": "What is the primary medical treatment for intrapartum Chorioamnionitis?",
+  "o": [
+   "Immediate IV broad-spectrum antibiotics (e.g., Ampicillin and Gentamicin) and delivery",
+   "Oral antipyretics and discharge home",
+   "Tocolytic therapy to delay delivery",
+   "Strict bed rest for 2 weeks"
+  ],
+  "r": "Chorioamnionitis requires prompt parenteral antibiotic therapy and initiation of labor/delivery to prevent maternal-fetal sepsis.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 153,
+  "s": "A patient at 28 weeks gestation experiences trauma in a motor vehicle accident. What diagnostic blood test evaluates the volume of fetal blood that entered maternal circulation to calculate RhoGAM dosage?",
+  "o": [
+   "Kleihauer-Betke (KB) test",
+   "Apt test",
+   "Coombs test",
+   "Lecithin/Sphingomyelin ratio"
+  ],
+  "r": "The Kleihauer-Betke test quantifies the percentage of fetal red blood cells in maternal blood to determine if extra RhoGAM doses are needed following trauma.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 154,
+  "s": "Which condition is defined as a total Quantified Blood Loss (QBL) >=1,000 mL accompanied by signs of hypovolemia within 24 hours of delivery regardless of birth route?",
+  "o": [
+   "Normal postpartum blood loss",
+   "Postpartum Hemorrhage (PPH)",
+   "Secondary late hemorrhage",
+   "Retained placenta"
+  ],
+  "r": "ACOG defines PPH as cumulative blood loss >=1,000 mL or blood loss accompanied by signs/symptoms of hypovolemia within 24 hours of birth.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 155,
+  "s": "What clinical signs indicate hypovolemic shock in an obstetric patient experiencing severe hemorrhage?",
+  "o": [
+   "Bradycardia, hypertension, and warm dry skin",
+   "Tachycardia, hypotension, tachypnea, cool clammy pale skin, oliguria, and altered mental status",
+   "High fever and flushed skin",
+   "Elevated blood pressure and bounding pulses"
+  ],
+  "r": "Hypovolemic shock presents with compensatory tachycardia, dropping BP (late sign), rapid shallow breathing, cold pale skin, oliguria, and lethargy.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 156,
+  "s": "What fluid resuscitation ratio is standard when replacing blood loss with crystalloids (Normal Saline or Lactated Ringer's) during obstetric shock?",
+  "o": [
+   "1:1 ratio (1 mL fluid for 1 mL blood loss)",
+   "3:1 ratio (3 mL isotonic crystalloid for every 1 mL estimated blood loss)",
+   "10:1 ratio",
+   "1:2 ratio"
+  ],
+  "r": "The 3:1 rule specifies administering 3 mL of isotonic crystalloid solution for every 1 mL of blood lost to maintain intravascular volume.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 157,
+  "s": "A pregnant patient with cardiac disease (Class III/IV) is in labor. What pushing method is recommended during the second stage of labor to avoid maternal cardiovascular strain?",
+  "o": [
+   "Prolonged closed-glottis Valsalva pushing",
+   "Assisted second stage (forceps or vacuum) with open-glottis gentle pushing to avoid Valsalva strain",
+   "High-Fowler's position pushing without anesthesia",
+   "Vigorous unassisted pushing for 3 hours"
+  ],
+  "r": "Valsalva maneuver dramatically increases intrathoracic pressure and cardiac workload. Assisted delivery minimizes maternal pushing effort in cardiac patients.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 158,
+  "s": "Why is a patient with preeclampsia monitored closely for pulmonary edema during IV fluid administration?",
+  "o": [
+   "Preeclampsia causes high urine output",
+   "Capillary permeability is increased and plasma oncotic pressure is decreased, predisposing fluid shift into pulmonary alveoli",
+   "Magnesium causes fluid retention",
+   "Liver enzymes destroy fluid balance"
+  ],
+  "r": "Endothelial injury in preeclampsia causes fluid extravasation. Excessive IV fluid boluses rapidly cause pulmonary edema (crackles, dyspnea, O2 drop).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 159,
+  "s": "What assessment must the nurse perform BEFORE administering each dose of oral Nifedipine (Procardia) ordered for preterm labor tocolysis?",
+  "o": [
+   "Check deep tendon reflexes",
+   "Measure maternal Blood Pressure and Heart Rate (hold if SBP <90 mmHg or HR <60)",
+   "Check serum glucose level",
+   "Perform a urine dipstick"
+  ],
+  "r": "Nifedipine is a calcium channel blocker that lowers vascular resistance. The nurse must check BP/pulse to avoid severe maternal hypotension and decreased uteroplacental perfusion.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 160,
+  "s": "A patient at 36 weeks presents with a rigid abdomen, severe back pain, and dark red vaginal bleeding. Fetal monitor shows Category III tracing with late decelerations. What is the surgical priority?",
+  "o": [
+   "Trial of labor for 12 hours",
+   "Immediate Emergency Cesarean Delivery",
+   "Outpatient follow-up",
+   "Induction with oxytocin"
+  ],
+  "r": "Severe abruption with fetal compromise is a life-threatening emergency requiring immediate emergency cesarean delivery to save fetal and maternal lives.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 161,
+  "s": "A 21-year-old female patient presents for a routine well-woman visit. She asks which primary conditions women's health promotion interventions aim to prevent across the lifespan. What is the nurse's best response?",
+  "o": [
+   "Endometriosis, PCOS, and uterine fibroids",
+   "Heart attack, cancer, and stroke",
+   "Osteoporosis, Chlamydia, and pelvic prolapse",
+   "Diabetes, asthma, and rheumatoid arthritis"
+  ],
+  "r": "Core health promotion and preventative screening in women's health explicitly target reducing mortality from the three primary killers: heart disease/attack, cancer, and stroke.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 162,
+  "s": "What is the primary screening tool for early detection of cervical dysplasia and cervical cancer?",
+  "o": [
+   "Mammogram",
+   "Papanicolaou (Pap) smear",
+   "CA-125 blood test",
+   "Transvaginal ultrasound"
+  ],
+  "r": "The Pap smear evaluates cervical epithelial cells for precancerous changes and HPV-induced dysplasia, significantly reducing cervical cancer mortality.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 163,
+  "s": "A patient receives a routine screening mammogram report indicating '10% visual change requiring secondary diagnostic evaluation.' How should the nurse interpret this for the anxious patient?",
+  "o": [
+   "'10% of screening mammograms require follow-up testing, and 80% of biopsies turn out to be non-cancerous/benign.'",
+   "'You have a 90% chance of having aggressive breast cancer.'",
+   "'You must undergo an immediate double mastectomy.'",
+   "'No further testing is necessary.'"
+  ],
+  "r": "Reassurance guidance: 90% of screening mammograms are normal; of the 10% requiring diagnostic follow-up (ultrasound/biopsy), 80% of biopsies confirm benign (non-cancerous) findings.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 164,
+  "s": "A 68-year-old female patient undergoes a Dual-energy X-ray Absorptiometry (DXA) scan. What T-score value confirms a clinical diagnosis of Osteoporosis?",
+  "o": [
+   "T-score between +1.0 and -1.0",
+   "T-score between -1.0 and -2.5 (Osteopenia)",
+   "T-score of -2.5 or lower",
+   "T-score of 0"
+  ],
+  "r": "Osteoporosis is defined by the World Health Organization as a bone mineral density T-score of -2.5 or lower on DXA scan.",
+  "c": [
+   2
+  ]
+ },
+ {
+  "n": 165,
+  "s": "What non-pharmacological lifestyle interventions should be emphasized in patient teaching for osteoporosis prevention and management?",
+  "o": [
+   "Strict bed rest and high fluid intake",
+   "Weight-bearing exercise (e.g., walking), adequate Calcium and Vitamin D intake, and fall prevention measures",
+   "High-impact contact sports and low-calcium diet",
+   "Swimming only and caffeine supplementation"
+  ],
+  "r": "Bone density maintenance requires weight-bearing exercise, adequate elemental calcium (1,200 mg/day) and Vitamin D (800–1,000 IU/day), plus home fall risk reduction.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 166,
+  "s": "Which medication class is considered first-line pharmacological therapy to inhibit osteoclast-mediated bone resorption in osteoporosis?",
+  "o": [
+   "Selective Serotonin Reuptake Inhibitors (SSRIs)",
+   "Bisphosphonates (e.g., Alendronate / Fosamax)",
+   "Antihypertensives",
+   "Non-steroidal anti-inflammatory drugs"
+  ],
+  "r": "Bisphosphonates bind to hydroxyapatite crystals in bone and inhibit osteoclast activity, reducing bone turnover and vertebral/hip fracture risks.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 167,
+  "s": "What administration instruction is CRITICAL for a patient prescribed oral Alendronate (Fosamax) to prevent severe esophageal ulceration?",
+  "o": [
+   "'Take at bedtime with a glass of milk.'",
+   "'Take first thing in the morning with a full glass of plain water, 30 minutes before food/beverage, and remain upright for at least 30 minutes.'",
+   "'Chew the tablet thoroughly with evening meals.'",
+   "'Take with an antacid to avoid stomach upset.'"
+  ],
+  "r": "Bisphosphonates cause severe chemical esophagitis. Taking with plain water on an empty stomach and staying upright for 30–60 minutes prevents reflux and ulceration.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 168,
+  "s": "A 24-year-old female patient is evaluated for Polycystic Ovary Syndrome (PCOS). What clinical features characterize this endocrine alteration?",
+  "o": [
+   "Painless heavy menses and high estrogen levels",
+   "Menstrual irregularity/anovulation, hyperandrogenism (hirsutism, severe acne), polycystic ovaries on ultrasound, and insulin resistance",
+   "Absence of facial hair and underweight BMI",
+   "Early menopause before age 30"
+  ],
+  "r": "PCOS features hypothalamic-pituitary-ovarian axis dysfunction resulting in hyperandrogenism (hirsutism, acne), anovulation (infertility), metabolic syndrome, and insulin resistance.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 169,
+  "s": "Patients with PCOS are at long-term systemic risk for developing which major chronic diseases?",
+  "o": [
+   "Type 2 Diabetes Mellitus, Cardiovascular Disease (CVD), and Endometrial Cancer",
+   "Osteoporosis and rheumatoid arthritis",
+   "Cervical cancer and kidney failure",
+   "Thyroid storm and Addison's disease"
+  ],
+  "r": "Chronic anovulation exposes the endometrium to unopposed estrogen (increasing endometrial cancer risk), while insulin resistance drives Type 2 Diabetes and metabolic/CVD risks.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 170,
+  "s": "How does structured weight management (diet and exercise) directly benefit a patient diagnosed with PCOS?",
+  "o": [
+   "It eliminates the need for any future medical exams",
+   "Weight loss reduces insulin resistance, lowers free androgen levels, restores ovulatory menstrual cycles, and improves fertility",
+   "It permanently cures the genetic defect",
+   "It replaces the need for barrier contraception"
+  ],
+  "r": "Losing even 5%–10% of body weight significantly improves insulin sensitivity, reduces circulating androgens, restores regular ovulation, and lowers cardiovascular risks in PCOS.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 171,
+  "s": "What term describes painful menstruation characterized by severe abdominal cramping caused by prostaglandin release?",
+  "o": [
+   "Amenorrhea",
+   "Dysmenorrhea",
+   "Oligomenorrhea",
+   "Menorrhagia"
+  ],
+  "r": "Dysmenorrhea is painful menstruation. Primary dysmenorrhea is caused by excess endometrial prostaglandin release during menses, treated effectively with NSAIDs.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 172,
+  "s": "How is Chronic Pelvic Pain (CPP) clinically distinguished from acute pelvic conditions?",
+  "o": [
+   "Pain that resolves within 48 hours of antibiotic therapy",
+   "Non-cyclical pelvic pain lasting 6 months or longer that is unresponsive to conventional treatments",
+   "Pain occurring exclusively during ovulation",
+   "Pain associated with acute urinary tract infection"
+  ],
+  "r": "Chronic Pelvic Pain is defined as persistent, non-cyclical pain in the pelvis/lower abdomen lasting >=6 months that causes functional impairment and resists medical therapy.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 173,
+  "s": "What pathognomonic feature defines Endometriosis?",
+  "o": [
+   "Bacterial infection of the fallopian tubes",
+   "Presence and growth of functioning endometrial tissue outside the uterine cavity (e.g., ovaries, peritoneum)",
+   "Benign muscle tumors of the uterine wall",
+   "Ovarian cyst rupture"
+  ],
+  "r": "Endometriosis occurs when ectopic endometrial tissue implants outside the uterus. These implants bleed cyclically during menses, causing inflammation, severe adhesions, and pain.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 174,
+  "s": "What sexually transmitted infection (STI) caused by Chlamydia trachomatis is the most common bacterial STI in the United States?",
+  "o": [
+   "Gonorrhea",
+   "Chlamydia",
+   "Syphilis",
+   "Trichomoniasis"
+  ],
+  "r": "Chlamydia trachomatis is the most frequently reported bacterial STI in the U.S., particularly prevalent among adolescents and young adults.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 175,
+  "s": "Why is Chlamydia trachomatis recognized as a 'silent' major threat to female reproductive health?",
+  "o": [
+   "It causes immediate, obvious ulcerative lesions",
+   "Up to 70%–80% of infected women are asymptomatic, allowing untreated infection to ascend and cause Pelvic Inflammatory Disease (PID), ectopic pregnancy, and preventable infertility",
+   "It cannot be diagnosed with laboratory testing",
+   "It only infects postmenopausal women"
+  ],
+  "r": "Because chlamydia is predominantly asymptomatic, undetected infections silently cause tubal scarring, PID, chronic pelvic pain, ectopic pregnancy, and tubal factor infertility.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 176,
+  "s": "When symptoms of Chlamydia DO present in women, what clinical sign is observed in approximately 30% of cases?",
+  "o": [
+   "Mucopurulent cervical discharge and cervical motion tenderness",
+   "Painless chancre sore",
+   "Profuse frothy green discharge",
+   "Vesicular painful blisters"
+  ],
+  "r": "Symptomatic chlamydia presents with mucopurulent yellow/green endocervical discharge, dysuria, post-coital spotting, and cervical erythema/friability.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 177,
+  "s": "What antibiotic regimen is standard first-line treatment for an uncomplicated Chlamydia trachomatis infection?",
+  "o": [
+   "Doxycycline 100 mg PO twice daily for 7 days (or Azithromycin 1g PO single dose)",
+   "Penicillin G IM single dose",
+   "Metronidazole 500 mg PO for 14 days",
+   "Fluconazole 150 mg PO single dose"
+  ],
+  "r": "First-line CDC treatment for chlamydia is Doxycycline 100 mg BID for 7 days (or single-dose Azithromycin 1g). Sexual partners must also be treated simultaneously.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 178,
+  "s": "Why must sexual partners of a patient diagnosed with Chlamydia be treated simultaneously?",
+  "o": [
+   "To satisfy insurance reporting rules",
+   "To prevent reinfection ('ping-pong' transmission) and stop community STI spread",
+   "Because chlamydia is inherited genetically",
+   "Partner treatment is optional"
+  ],
+  "r": "Partner notification and concurrent treatment are essential to eliminate the infection reservoir and prevent immediate reinfection of the index patient.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 179,
+  "s": "What is the most significant factor determining the clinical effectiveness of any contraceptive method?",
+  "o": [
+   "The monetary cost of the device",
+   "Consistency and correctness of user application",
+   "Whether it requires a prescription",
+   "The age of the patient"
+  ],
+  "r": "Contraceptive effectiveness depends directly on user adherence—consistent and correct usage distinguishes 'typical use' failure rates from 'perfect use' rates.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 180,
+  "s": "Which contraceptive method provides dual protection against both unintended pregnancy AND Sexually Transmitted Infections (STIs)?",
+  "o": [
+   "Combined Oral Contraceptive Pills",
+   "Male and Female Latex/Polyurethane Condoms",
+   "Intrauterine Devices (IUDs)",
+   "Subdermal Etonogestrel Implant (Nexplanon)"
+  ],
+  "r": "Barrier methods—specifically male and female condoms—are the ONLY contraceptive methods that provide effective protection against STI/HIV transmission.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 181,
+  "s": "For how long must a diaphragm or cervical cap remain in place over the cervix following sexual intercourse to ensure contraceptive efficacy?",
+  "o": [
+   "At least 1 hour",
+   "At least 6 hours (and no longer than 24–48 hours)",
+   "Exactly 12 hours",
+   "Must be removed immediately after intercourse"
+  ],
+  "r": "Diaphragms and cervical caps (used with spermicide) must remain in place for at least 6 hours post-coitus to ensure all sperm are immobilized, but removed within 24–48 hours to avoid Toxic Shock Syndrome.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 182,
+  "s": "What mechanism of action explains how the Copper IUD (ParaGard) prevents conception?",
+  "o": [
+   "It suppresses pituitary gonadotropin release to stop ovulation",
+   "It releases copper ions that create a sterile local inflammatory reaction toxic to sperm and eggs, preventing fertilization",
+   "It thickens cervical mucus exclusively",
+   "It causes permanent tubal occlusion"
+  ],
+  "r": "The Copper IUD causes a localized, non-bacterial inflammatory response in the endometrium and tubal fluid that is spermicidal, offering emergency and long-term (10-year) non-hormonal contraception.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 183,
+  "s": "An Intrauterine Device (IUD) is CONTRAINDICATED in a patient with which reproductive health history?",
+  "o": [
+   "Monogamous woman with two children",
+   "Current active pelvic infection, acute Pelvic Inflammatory Disease (PID), or untreated purulent STI",
+   "History of twin pregnancy 5 years ago",
+   "Patient desiring pregnancy in 3 years"
+  ],
+  "r": "Active pelvic infection (PID, purulent cervicitis, gonorrhea/chlamydia) is an absolute contraindication for IUD insertion due to risk of ascending bacterial infection into the uterus.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 184,
+  "s": "Which emergency contraceptive method is most effective when inserted within 5 days (120 hours) following unprotected intercourse?",
+  "o": [
+   "Combined oral birth control pills (2 doses)",
+   "Copper Intrauterine Device (Copper IUD)",
+   "Levonorgestrel (Plan B One-Step)",
+   "Diaphragm with spermicide"
+  ],
+  "r": "The Copper IUD is the MOST effective form of emergency contraception (>99% effective) when placed within 5 days of unprotected coitus, providing ongoing contraception.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 185,
+  "s": "What instruction regarding missed Combined Oral Contraceptive (COC) pills should the nurse provide?",
+  "o": [
+   "'If you miss 1 pill, take it as soon as remembered and take the next pill at the regular time.'",
+   "'If you miss 1 pill, throw the rest of the pack away.'",
+   "'Missed pills do not affect pregnancy risk.'",
+   "'Double your dose for the rest of the month.'"
+  ],
+  "r": "For 1 missed active COC pill: take the missed pill immediately, take the current pill on schedule (2 pills in 1 day), and no backup barrier is required. If 2+ pills are missed, backup contraception is needed for 7 days.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 186,
+  "s": "A 38-year-old female patient who smokes 1 pack of cigarettes daily requests a prescription for Combined Oral Contraceptive pills. How should the nurse respond?",
+  "o": [
+   "'COCs are safe for all patients regardless of age or smoking.'",
+   "'COCs are contra-indicated in women over 35 who smoke due to significantly increased risks of myocardial infarction, stroke, and thromboembolism.'",
+   "'You can take COCs if you reduce smoking to 5 cigarettes a day.'",
+   "'COCs lower blood pressure in smokers.'"
+  ],
+  "r": "Combined hormonal contraceptives (estrogen + progestin) are strictly CONTRAINDICATED in women >=35 years who smoke (>=15 cigarettes/day) due to severe arterial and venous thromboembolic risks.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 187,
+  "s": "A male patient presents for routine fertility testing. What non-invasive diagnostic test is performed FIRST during an infertility workup?",
+  "o": [
+   "Testicular biopsy",
+   "Semen analysis",
+   "Hormone injection challenge",
+   "Scrotal MRI"
+  ],
+  "r": "Semen analysis is the simplest, non-invasive, and least expensive initial test in an infertility evaluation, accounting for male factor causes (40% of cases).",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 188,
+  "s": "What primary indication leads to a total abdominal hysterectomy (surgical removal of the uterus)?",
+  "o": [
+   "Mild dysmenorrhea",
+   "Symptomatic uterine leiomyomas (fibroids) causing intractable hemorrhage or pain, uterine prolapse, severe endometriosis, or gynecological malignancy",
+   "Uncomplicated cervical chlamydia",
+   "Polycystic ovary syndrome"
+  ],
+  "r": "Hysterectomy is indicated for benign conditions unresponsive to conservative therapy (large symptomatic fibroids, adenomyosis, severe prolapse) and gynecological cancers.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 189,
+  "s": "What pre-operative nursing intervention is essential prior to sending a patient to the operating room for a hysterectomy?",
+  "o": [
+   "Verifying signed informed consent, confirming NPO status, obtaining baseline vital signs, and ensuring blood type and crossmatch",
+   "Administering high-dose oral laxatives in the OR",
+   "Instructing the patient that no pain will occur post-op",
+   "Shaving the patient's entire body"
+  ],
+  "r": "Pre-op priorities: verify surgical consent, baseline physical/vital sign assessment, NPO compliance, blood crossmatch, surgical site prep, and pre-op patient teaching.",
+  "c": [
+   0
+  ]
+ },
+ {
+  "n": 190,
+  "s": "A patient is 4 hours post-op from an abdominal hysterectomy. Which assessment finding requires IMMEDIATE provider notification?",
+  "o": [
+   "Light serosanguinous vaginal lochia on peri-pad",
+   "Bright red urine in the Foley urinary drainage bag and heavy dark blood saturating 2 peri-pads in 30 minutes",
+   "Hypoactive bowel sounds in all four quadrants",
+   "Incisional pain rated 4/10 after IV analgesic"
+  ],
+  "r": "Frank hematuria suggests intraoperative ureteral/bladder accidental injury, and saturating pads rapidly signals acute surgical hemorrhage. Both require immediate emergency intervention.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 191,
+  "s": "What postoperative intervention prevents Deep Vein Thrombosis (DVT) and pulmonary embolism in a post-hysterectomy patient?",
+  "o": [
+   "Maintaining strict bed rest for 5 days",
+   "Early ambulation, sequential compression devices (SCDs), and anti-embolism stockings",
+   "Placing pillows directly under the knees",
+   "Restricting liquid intake"
+  ],
+  "r": "Pelvic surgery significantly elevates DVT risk. Early frequent ambulation, passive SCDs, and avoidance of venous stasis (no knee pillows) are essential DVT prophylaxis.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 192,
+  "s": "What instruction regarding postoperative physical restrictions should be emphasized prior to discharge following a total hysterectomy?",
+  "o": [
+   "'You may lift heavy groceries after 1 week.'",
+   "'Avoid heavy lifting (>10 lbs), strenuous exercise, douching, tampon use, and sexual intercourse for 6 to 8 weeks.'",
+   "'Perform vigorous abdominal crunches daily.'",
+   "'Soak in a warm tub bath daily starting tomorrow.'"
+  ],
+  "r": "Pelvic floor healing requires avoiding increased intra-abdominal pressure (no heavy lifting >10 lbs) and avoiding vaginal insertion (no tampons, douching, or coitus) for 6–8 weeks.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 193,
+  "s": "How should a nurse approach screening for Intimate Partner Violence (IPV) in a female patient presenting with facial contusions whose partner refuses to leave the room?",
+  "o": [
+   "Ask about domestic violence directly in front of the partner",
+   "Create a safe opportunity to interview the patient alone in private (e.g., during urine collection or radiology escort)",
+   "Confront the partner directly about the injuries",
+   "Document the bruises without asking questions"
+  ],
+  "r": "IPV screening MUST be conducted in strict privacy when the patient is alone. Screening in front of an abuser jeopardizes patient safety and prevents honest disclosure.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 194,
+  "s": "When providing care to a lesbian couple experiencing a newborn delivery, what nursing approach demonstrates cultural humility and inclusive care?",
+  "o": [
+   "Assuming one partner knows everything about infant care",
+   "Self-assessing personal beliefs, clarifying both partners' preferences for infant feeding/bonding, and including both mothers in all teaching sessions",
+   "Directing all discharge education exclusively to the birth mother",
+   "Asking inappropriate personal questions regarding conception"
+  ],
+  "r": "Quality LGBTQ+ care requires self-awareness, using non-judgmental language, recognizing both partners equal status as parents, and involving both in education.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 195,
+  "s": "A patient who has experienced an unexplained full-term stillbirth is crying in labor and delivery. What is the nurse's most therapeutic communication strategy?",
+  "o": [
+   "'Don't worry, you are young and can have another baby soon.'",
+   "'Express your sadness, validate her grief, offer opportunities to hold her infant, and listen supportively without giving clichéd advice.'",
+   "'Try not to think about the baby and focus on going home.'",
+   "'Avoid saying the baby's name in front of the family.'"
+  ],
+  "r": "Therapeutic grief support involves validating loss, using the infant's name, offering memory mementos (handprints/photos), and allowing parents to hold their baby without rushing.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 196,
+  "s": "What mementos should the nurse prepare and offer to a family experiencing a perinatal bereavement/fetal loss?",
+  "o": [
+   "Mailing items 6 months later without permission",
+   "Creating a memory box containing infant lock of hair, plaster hand/footprints, tape measure, crib card, and photos",
+   "Discarding all infant items immediately",
+   "Giving the memory box only if the family insists"
+  ],
+  "r": "Memory boxes containing tangible keepsakes (footprints, photo, ID band, blanket) provide comfort and support the tangible grieving process for bereaved parents.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 197,
+  "s": "A postpartum patient who is completely deaf is preparing for discharge. What action best ensures thorough comprehension of discharge instructions?",
+  "o": [
+   "Shouting loudly using exaggerated lip movements",
+   "Providing a professional certified medical sign language interpreter, complemented by written materials and closed-captioned videos",
+   "Explaining instructions solely to her hearing spouse",
+   "Handing her a pamphlet without discussion"
+  ],
+  "r": "Deaf patients have a legal right to effective communication via certified medical sign language interpreters, supported by written materials for confirmation.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 198,
+  "s": "What health issue represents the leading health problem for female adolescents aged 15 to 19 years?",
+  "o": [
+   "Arthritis",
+   "Unintended pregnancy, eating disorders, mental health issues/sadness, and STIs",
+   "Osteoporosis",
+   "Early menopause"
+  ],
+  "r": "Adolescent female health risks center on reproductive health (unintended pregnancy/STIs), nutritional vulnerabilities/eating disorders, and mental health challenges.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 199,
+  "s": "A 48-year-old female patient reports irregular menstrual cycles, hot flashes, night sweats, mood swings, and vaginal dryness over the past 8 months. The nurse identifies these symptoms as:",
+  "o": [
+   "Premature ovarian failure",
+   "Perimenopause (climacteric transition)",
+   "Postmenopause",
+   "Acute pyelonephritis"
+  ],
+  "r": "Perimenopause is the transitional phase preceding menopause (lasting 4–8 years) marked by fluctuating estrogen, irregular cycles, vasomotor instability (hot flashes), and mood changes.",
+  "c": [
+   1
+  ]
+ },
+ {
+  "n": 200,
+  "s": "How is MENOPAUSE clinically defined?",
+  "o": [
+   "Absence of menses for 3 consecutive months",
+   "Complete cessation of menses for 12 consecutive months without other pathological causes",
+   "Onset of hot flashes regardless of menstrual bleeding",
+   "Surgical removal of one ovary"
+  ],
+  "r": "Menopause is officially diagnosed retrospectively after a woman has experienced 12 consecutive months of amenorrhea, signaling the end of ovarian follicular function.",
+  "c": [
+   1
+  ]
+ }
+]

@@ -1,0 +1,80 @@
+{
+  "title": "Maternal-Newborn Final Drill",
+  "eyebrow": "Maternal-Newborn Nursing \u00b7 Final exam \u00b7 Units 1-4",
+  "storage_key": "mb-final-v1",
+  "units": [
+    "Contemporary MN nursing",
+    "Newborn care",
+    "Postpartum care",
+    "Maternal & newborn nutrition",
+    "Breastfeeding",
+    "Pregnancy changes",
+    "Fetal development",
+    "Fetal monitoring",
+    "Feto-pelvic relationships",
+    "Intrapartum care",
+    "Antepartum care",
+    "High-risk OB",
+    "Women's health",
+    "Special populations",
+    "Sexuality & family planning"
+  ],
+  "out": "../../dist/mbf-drill.html",
+  "readme": "../../engine/readme-study-system.html",
+  "items_module": [
+    "items-mbf.py"
+  ],
+  "explanations": [
+    "explanations-mbf.py"
+  ],
+  "item_overrides": [],
+  "deck": "",
+  "row_stems": [
+    "row-stems-mbf.py"
+  ],
+  "numeric": [
+    "numeric-mbf.py"
+  ],
+  "rationales": [],
+  "concepts": [
+    "concepts-mbf.py"
+  ],
+  "misconceptions": [
+    "misconceptions-mbf.py"
+  ],
+  "keywords": [
+    "keywords-mbf.py"
+  ],
+  "high_roi_units": [
+    "Intrapartum care",
+    "High-risk OB",
+    "Postpartum care",
+    "Newborn care"
+  ],
+  "last_pass": [
+    "last-pass-mbf.py"
+  ],
+  "last_pass_tags": [
+    "(practice quiz)",
+    "(slide practice question)"
+  ],
+  "last_pass_note": "All 200 questions from the MB Final Exam Practice Quiz, every slide practice question, and the Unit 3 and Unit 4 practice tests and quizzes.",
+  "guide": {
+    "title": "Maternal-Newborn Final Mastery Guide",
+    "parts": [
+      "guide-mbf-1-unit1.html",
+      "guide-mbf-2-unit2.html",
+      "guide-mbf-3-intrapartum.html",
+      "guide-mbf-4-antepartum.html",
+      "guide-mbf-5-high-risk.html",
+      "guide-mbf-6-womens-health.html",
+      "guide-mbf-y-hysterectomy.html",
+      "guide-mbf-7-special-needs.html",
+      "guide-mbf-8-family-planning.html"
+    ],
+    "out": "../../dist/mbf-guide.html",
+    "url": "https://claude.ai/artifact/VdnKYepM6FiCE7Hz48sxWr",
+    "drill_url": "https://claude.ai/artifact/RzyNWUbMt8cjhfobL3t96S",
+    "links": "guide-links-mbf.py"
+  }
+}
